@@ -1,0 +1,25 @@
+# Takes for the second trailer (trailer2.py): new movement, the drying Earth, and the Opus.   tools/film_shoot.sh reads film/shots.txt, so see the note in trailer2.py
+# "ink" keeps the drawn light (welds, voices, radar) that a clean take leaves out. set=flag puts the story where that has happened.
+run main | theory=We do not
+take n_opus | line:And this is what | after:She's called the Opus | 24
+take n_zuri | line:And you're the amb | after:And you're the amb | 12
+take n_ascent | act:ascent+32 | done:ascent | 22
+take n_survey | act:survey | done:survey | 45
+cine n_shaft mine shaft | 0 | .9 | 12
+cine n_reveal mine reveal | .1 | .9 | 12
+cine n_portal saturn opening | 0 | 1 | 28 | ink
+cine n_keep proxima swarm | 0 | .8 | 22 | ink
+cine n_ember proxima ember | 0 | .5 | 14 | ink
+cine n_calves orion along | 0 | .8 | 18 | ink set=act.suture
+cine n_veil orion veil | 0 | .7 | 18 | ink set=act.suture
+cine n_port wayport rise | 0 | .9 | 14 | ink
+cine n_chart pulsar beam | 0 | 1 | 14 | ink
+cine n_listen listener listener | 0 | 1 | 10 | ink
+cine n_tree hole orchard | 0 | .7 | 18 | ink
+cine n_coats carina beside | 0 | .7 | 18 | ink
+cine n_nurse house door | 0 | 1 | 12 | ink
+cine n_war twins twins | 0 | 1 | 14 | ink
+cine n_row tidelands dusk | 0 | 1 | 12 | ink
+cine n_barge barge vigil | 0 | .9 | 20 | ink
+cine n_strata earth strata | 0 | 1 | 14 | ink
+cine n_radar earth earthrise | 0 | .8 | 24 | ink

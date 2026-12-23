@@ -20,7 +20,7 @@ class Director(list: String, private val game: Game, private val only: Set<Strin
                 "run" -> runs += Run(w[1], w.getOrElse(2) { "" }, f.getOrElse(1) { "" }.split(';').filter { '=' in it }.associate { it.substringBefore('=').trim() to it.substringAfter('=').trim() }, ArrayDeque())
                 "take" -> { val fl = f.getOrElse(4) { "" }.split(' ').filter { it.isNotEmpty() }; if (only.isEmpty() || w[1] in only) runs.last().takes += Take(w[1], f[1], f[2], f[3].toFloat(), fl.filter { !it.startsWith("see=") }.toSet(), fl.firstOrNull { it.startsWith("see=") }?.drop(4)?.split(',') ?: emptyList()) }
                 // cine name place shot | from | to | secs
-                "cine" -> { val q = l.split('|')[0].trim().split(Regex("\\s+")); if (only.isEmpty() || q[1] in only) runs += Run("cine", "${q[2]} ${q[3]} ${f[1]} ${f[2]} ${f[3]}", emptyMap(), ArrayDeque(listOf(Take(q[1], "now", "never", f[3].toFloat(), f.getOrElse(4) { "" }.split(' ').toSet() + "clean", emptyList())))) }
+                "cine" -> { val q = l.split('|')[0].trim().split(Regex("\\s+")); if (only.isEmpty() || q[1] in only) runs += Run("cine", "${q[2]} ${q[3]} ${f[1]} ${f[2]} ${f[3]}", emptyMap(), ArrayDeque(listOf(Take(q[1], "now", "never", f[3].toFloat(), f.getOrElse(4) { "" }.split(' ').toSet().let { if ("ink" in it) it else it + "clean" }, emptyList())))) }
             } }
         runs.removeAll { it.takes.isEmpty() }
     }
@@ -33,7 +33,7 @@ class Director(list: String, private val game: Game, private val only: Set<Strin
     private fun begin(r: Run) {
         run = r; t = 0f; said.clear(); acts.clear(); chosen.clear(); was = null; path.clear(); pilot.see.clear(); seen = 0
         when (r.how) { "main" -> Unit; "begin" -> game.begin(r.arg); "jump" -> game.jump(r.arg.substringBefore('/'), r.arg.substringAfter('/')); "menu" -> { game.home(); path += r.arg.split('>') }
-            "cine" -> { val f = r.arg.split(' '); game.cine(f[0], f[1], f[2].toFloat(), f[3].toFloat(), f[4].toFloat()) } }
+            "cine" -> { val f = r.arg.split(' '); r.takes.first().flags.filter { it.startsWith("set=") }.forEach { game.rec.flags[it.drop(4)] = 1 }; game.cine(f[0], f[1], f[2].toFloat(), f[3].toFloat(), f[4].toFloat()) } }
     }
     /** Advances the game one frame. False when every take is in the can. */
     fun step(dt: Float): Boolean {

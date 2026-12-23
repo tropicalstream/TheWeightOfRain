@@ -15,18 +15,18 @@ def mine():
     for k, y in enumerate(range(-70, 92, 13)):
         with m.at(0, y, 0, rx=math.pi / 2), m.part('mine.rail'):
             m.torus(27, .8, 72, 6, col=(.30, .30, .33), mat='metal')
-            for x, z, a in ring(6, 24):
+            for x, z, a in ring(6, 24, math.pi / 6):     # between the rails: her radiators, at 0 and 180, pass between them
                 with m.at(x, z, 0, rz=a): m.box(5.5, 2.4, 3.2, col=(.62, .36, .2), mat='metal'); m.box(5.8, .7, 1.0, col=(.95, .7, .1))
         for x, z, a in ring(12, 31, k):
             with m.at(x, y + 5, z, ry=-a), m.part('mine.lamp'): m.box(.5, .5, 2.2, col=DARK); m.box(.7, .3, 1.9, ch=0, col=(1, .62, .22), glow=1, mat='lamp')
-    for x, z, a in ring(6, 26.6): 
+    for x, z, a in ring(6, 27.0): 
         with m.part('mine.rail'): m.beam((x, -75, z), (x, 95, z), .7, 8, col=(.42, .42, .45), mat='metal'); m.beam((x * 1.05, -75, z * 1.05), (x * 1.05, 95, z * 1.05), .25, 6, col=(.6, .3, .15), mat='metal')
     for y in (-42, 10):                          # working galleries
         with m.at(0, y, 0, rx=math.pi / 2), m.part('mine.crane'):
             m.lathe([(27.5, 0), (32.5, 0), (32.5, .4), (27.5, .4), (27.5, 0)], 72, col=(.35, .35, .36), mat='metal')
             for x, z, a in ring(60, 27.7): m.beam((x, z, 0), (x, z, -1.2), .05, 4, col=(.95, .75, .1))
             m.torus(27.7, .06, 90, 5, col=(.95, .75, .1)) 
-    with m.at(0, 62, 0), m.part('mine.crane'):
+    with m.spin((0, 1, 0), (0, 62, 0), 0.), m.at(0, 62, 0), m.part('mine.crane'):   # the gantry, a group of its own: it is run back for a launch
         m.beam((-32, 0, 0), (32, 0, 0), 1.3, 8, col=(.92, .62, .1)); m.beam((-32, 0, 4), (32, 0, 4), 1.3, 8, col=(.92, .62, .1))
         for x in range(-30, 31, 5): m.beam((x, 0, 0), (x + 2.5, 0, 4), .3, 5, col=(.92, .62, .1))
         with m.at(9, -2, 2): m.box(4, 3, 5, col=(.92, .62, .1)); m.beam((0, 0, 0), (0, -13, 0), .12, 5, col=DARK, mat='dark')

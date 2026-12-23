@@ -173,10 +173,10 @@ object Places {
                     objs += Obj("opus", V(0f, 14f, 0f), pitch = PI.toFloat() / 2); objs += Obj("mine", scale = 1.35f, det = 2.2f)
                     lamp(V(17f, -26f, 17f), 30f, V(2.6f, 1.7f, 1f)); lamp(V(-17f, 34f, 16f), 30f, V(2.3f, 1.5f, .9f)); lamp(V(8f, 84f, 10f), 40f, V(.5f, .75f, 1.1f))
                     shot("shaft") { t -> val y = lerp(104f, 40f, t); Cam(V(sin(t * 1.2f) * 27f, y, cos(t * 1.2f) * 27f), V(-6f * t, y - 62f + 20f * t, 0f), 44f) }
-                    shot("lift") { t -> val a = .5f + t * .9f; val y = lerp(34f, -34f, t); Cam(V(sin(a) * 38f, y, cos(a) * 38f), V(0f, y + 3f, 0f), 42f) }
-                    shot("reveal") { t -> val a = 1.6f + t * 1.5f; val y = lerp(-44f, 66f, ease(t)); Cam(V(sin(a) * 40f, y, cos(a) * 40f), V(0f, y * .85f + 6f, 0f), 46f) }
+                    shot("lift") { t -> val a = .26f + t * .53f; val y = lerp(34f, -34f, t); Cam(V(sin(a) * 33f, y, cos(a) * 33f), V(0f, y + 3f, 0f), 42f) }
+                    shot("reveal") { t -> val a = 2.30f + t * .63f; val y = lerp(-44f, 66f, ease(t)); Cam(V(sin(a) * 32f, y, cos(a) * 32f), V(0f, y * .85f + 6f, 0f), 46f) }
                 } else {
-                    objs += Obj("opus").apply { plume = 0f }; for (k in 0..1) objs += Obj("mine", V(0f, 0f, -220f * k), pitch = -PI.toFloat() / 2, scale = 1.35f, det = 2.2f)
+                    objs += Obj("opus").apply { plume = 0f }; for (k in 0..1) objs += Obj("mine", V(0f, 0f, -220f * k), pitch = -PI.toFloat() / 2, scale = 1.35f, det = 2.2f, only = 0)
                     lamp(V(20f, 26f, 30f), 40f, V(1.3f, .7f, .28f)); heroR = 70f; fog = .0032f
                     shot("run") { Cam(V(0f, 17f, 118f), V(0f, 2f, -60f), 42f) }
                 }

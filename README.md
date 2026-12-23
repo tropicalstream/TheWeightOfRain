@@ -2,7 +2,7 @@
 
 A story tour of the galaxy for RayNeo X3 Pro glasses, and the sequel to AstraX3Tour. By gomie.
 
-**[Watch the trailer](film/trailer/The%20Weight%20of%20Rain%20-%20trailer.mp4)** (98 seconds, with sound)
+**[Watch the trailer](film/trailer/The%20Weight%20of%20Rain%20-%20trailer%202.mp4)** (96 seconds, with sound)
 
 Forty-one dark objects are falling toward Earth. Six people leave from a ship built in secret under the North Sea to find out who sent them, and why. You are the ambassador.
 
@@ -129,6 +129,8 @@ If you move a cut in `make.py`, move the times in `story.txt` too. `make.py` and
 `film/trailer/The Weight of Rain - trailer.mp4` is 98 seconds long (1920×1080, 30 fps). It tells the opening up to Zuri's introduction, then shows 27.5 seconds of other scenes and the title card.
 
 `film/trailer/trailer.py out.mp4` cuts it from the opening film's clips and `film/takes`. `film/trailer/music.py` composes its score on the instruments in `tools/score.py`. Both work to the same beat: 120 a minute, with a downbeat on every even second. The words on the title card are at the top of `trailer.py`. It needs Python with numpy, scipy, soundfile and Pillow, and ffmpeg on a Mac.
+
+`film/trailer/The Weight of Rain - trailer 2.mp4` (96 seconds) keeps only the rooftop and the asteroids from the opening film. The rest is the game: the Opus and Zuri, the drying Earth, the road opening, and each people moving. `trailer2.py out.mp4` cuts it, `music2.py` composes its score, and `film/trailer/shots.txt` lists its takes.
 
 ## A drying world
 
