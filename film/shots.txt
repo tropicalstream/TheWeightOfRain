@@ -1,0 +1,119 @@
+# The shot list for SOMEONE IN THE GARDEN. One player goes through the whole game; the camera only rolls for these.
+# run how arg | choice=answer; ...      take name | starts | stops | longest seconds | clean (no display) see=parts to look at
+# cine name place shot | from | to | seconds     a slow move through one of the game's own shots
+run main | theory=We do not; varga=You ordered; keeper=You kept; listener=What do; choir=Among us; harbor=This world; chart=I am who; copy=You carried; one=One maker; who=Someone here; sorrow=silent; where=Mars
+take p_menu | now | chapter:halite | 8
+take a_ruth | line:They told | after:They told | 14
+take a_opus | line:And this is what | after:She's called the Opus | 22
+take a_pre | act:preflight | done:preflight | 60
+take a_route | line:Reactor is cold | done:ignition | 60
+take a_aim | line:Find out who | after:Find out who | 14
+take a_chair | act:bridgewalk | done:bridgewalk | 16 | see=br.chair
+take a_ascent | act:ascent+32 | done:ascent | 22
+take a_rise | line:Everyone you've | after:And not one | 14
+take b_app | line:Object One. Three | after:Object One. Three | 14
+take b_debris | act:debris+10 | never | 16
+take b_tune | act:heartbeat+1 | after:Rocks do not | 45
+take b_autopsy | act:autopsy | done:autopsy | 17
+take b_water | line:It's water. Clean | after:You'd not wrap | 20
+take b_core | act:core+3 | never | 10
+take b_theory | line:Then we have an object | after:Thank you. Those are | 40
+take c_yard | line:Oh, look at her | after:Oh, look at her | 14
+take c_dock | act:berth+12 | done:berth | 48
+take c_case | case:eraser | after:Eleven thousand pillows | 22
+take c_varga | line:Eleven thousand sleepers | after:The pillows. All | 80
+take d_saturn | line:Ten metres thick | after:Ten metres | 14
+take d_key | act:gatekey | done:gatekey | 22
+take d_rail | act:transit+8 | never | 18
+take d_rail2 | act:transit+38 | never | 14 | clean
+take d_swarm | line:Machines. Eleven | after:Machines. Eleven | 14
+take d_list | line:You are not on the list. Things | after:You are not on the list | 14
+take d_flare | act:flare | done:flare | 32
+take d_safe | line:The makers instructed | after:Then one maker | 80
+take e_rise | line:Oh, my | after:That's no station | 16
+take e_walk | act:portwalk | done:portwalk | 17
+take e_listener | line:It's one person | after:The whole city is told | 60
+take e_want | choose:listener | after:Turns. All this time | 60
+take f_nursery | line:A nursery. Every | after:We are here. We | 34
+take f_ship | act:choirship | done:choirship | 15
+take f_suture | act:suture+4 | after:They've no word | 45
+take f_duet | act:duet | done:duet | 40
+take f_one | choose:choir | after:We will carry this | 40
+take g_blue | line:I promised myself | after:I promised | 9
+take g_lines | act:airlines | after:Something's breathing | 45
+take g_descent | act:descent+8 | never | 15
+take g_shore | line:Mats of green | after:They are slime | 44
+take g_one | choose:harbor | after:Not yet. That's what | 30
+take h_beam | line:A star the size | after:And some daft | 18
+take h_plot | act:approach | done:approach | 36
+take h_copy | line:May I trouble you | after:Congratulations | 80
+take h_varga1 | line:There's Varga! | after:There's Varga! | 9
+take h_wreck | act:wreck+6 | never | 14
+take h_berth | line:There is a woman | after:She was too sick | 24
+take h_carry | choose:copy | after:Commodore, that's the most | 45
+take i_hole | line:I had a speech | after:I had a speech | 18
+take i_sling | act:sling | done:sling | 36
+take i_inspect | act:orchard | done:orchard | 16
+take i_ask | line:You asked for rain | after:They thought we were | 80
+take i_one | choose:one | after:One. A garden | 50
+take i_who | choose:who | after:Mars. Of course | 120
+take j_turn | line:They're turning | after:They're turning | 14
+take j_calls | line:Then we catch | act:catch | 60
+take j_catch | act:catch+12 | done:catch | 50
+take j_missed | line:It missed. | after:It missed. | 20
+take j_mars | line:Four billion years | after:Fifty six. | 60
+run begin politewar | politewar=Tell both
+take c_polite | line:Good morning. We regret | after:Good morning. The Oru | 24
+take c_twins | line:Those are recordings | after:They've been frightened | 45
+take c_supper | line:Nobody? There was | after:Ours too | 28
+run begin house | house=You can grieve
+take d_house | line:Please keep your voices | after:I am aware | 34
+take d_table | act:house | done:house | 17
+take d_grieve | line:I have two rules | after:They died | 75
+run begin nine | nine=Read it
+take h_nine | line:You're the ambassador | after:I'm the man in cabin | 24
+take h_letter | line:There's a letter | after:He cried | 45
+run begin unnamed | unnamed=Take mine
+take e_child | line:This one washed | after:This one washed | 14
+take e_give | choose:unnamed | after:Then I speak to you | 40
+run begin barge | barge=Go aboard
+take e_barge | line:Unknown vessel | after:Unknown vessel | 18
+take e_hands | choose:barge | after:You've no gloves | 32
+run jump harbor/harbor | harbor=A small
+take g_two | choose:harbor | after:Domes. And | 26
+run jump harbor/harbor | harbor=Eleven
+take g_three | choose:harbor | after:And I'll remember | 32
+run jump choir/choir | choir=We lose
+take f_ellen | line:Then you know the hole | after:She is in it now | 34
+run begin ending.exodus
+take j_exodus | line:One got through | after:The first boats or after:There is no second | 40
+run begin ending.catch
+take j_long | line:Forty one falling | after:Take your time | 50
+run menu THE MUSEUM>The Opus
+take m_opus | act:museum | never | 17 | see=hab.window,tank.water,nav.beacon,stow.duck
+run menu THE CASEBOOK
+take m_case | menu:THE CASEBOOK | never | 7
+cine p_hole hole horizon | 0 | .7 | 18
+cine a_shaft mine shaft | 0 | .9 | 12
+cine a_reveal mine reveal | .1 | .9 | 14
+cine b_orbit umbra orbit | 0 | 1 | 14
+cine b_far umbra approach | 0 | 1 | 14
+cine c_arrive yard arrive | .1 | 1 | 10
+cine c_habitats twins twins | 0 | 1 | 14
+cine d_prox proxima swarm | 0 | 1 | 14
+cine d_door house door | 0 | 1 | 12
+cine e_port wayport rise | 0 | 1 | 16
+cine e_dark listener listener | 0 | 1 | 12
+cine e_quiet barge barge | 0 | 1 | 9
+cine f_cloud orion clouds | 0 | 1 | 14
+cine g_harbor harbor blue | 0 | 1 | 12
+cine g_green shore shore | 0 | 1 | 14
+cine h_pulsar pulsar beam | 0 | 1 | 12
+cine h_liner liner promenade | 0 | 1 | 9
+cine h_cold coldhall varga | 0 | 1 | 9
+cine i_orchard hole orchard | 0 | 1 | 16
+cine j_arc homefall arc | 0 | 1 | 14
+cine z_mars marsrain rainwalk | 0 | 1 | 34
+cine z_earth earthsafe over | 0 | 1 | 18
+cine z_home earthsafe home | 0 | 1 | 16
+cine a_seat bridge seat | 0 | 1 | 12

@@ -1,0 +1,1 @@
+in vec2 vU; in vec3 vL; uniform float uPow; uniform vec3 uTintP; out vec4 o; void main(){float z=vU.y;float n=n3(vec3(vL.xy*.8,z*1.6-uTime*2.7));float d=1.-abs(sin(z*30.-uTime*3.))*.25*exp(-z*4.);float a=exp(-z*3.4)*(.35+1.1*n)*smoothstep(0.,.03,z)*d;vec3 c=mix(vec3(.75,.9,1.),uTintP,smoothstep(0.,.35,z));o=vec4(c*a*uPow*.55,0.);}

@@ -1,0 +1,2 @@
+layout(location=0) in vec4 aP; uniform mat4 uVP; uniform vec3 uEye,uBox,uMove,uStretch,uTintP; uniform float uSizeP,uFadeP; out vec4 vC;
+void main(){vec3 p=mod(aP.xyz*uBox-uMove,uBox)-uBox*.5;float e=step(.5,aP.w);float k=fract(aP.w*2.);float r=length(p/uBox)*2.;p+=uStretch*e;vC=vec4(uTintP*(.35+.65*k)*(1.-e*.85),1.)*smoothstep(1.,.55,r)*smoothstep(.03,.12,r)*uFadeP;gl_Position=uVP*vec4(p+uEye,1.);gl_PointSize=clamp(uSizeP*(.5+k)/max(gl_Position.w,.01),1.,7.);}

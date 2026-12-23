@@ -1,0 +1,242 @@
+# Every part any model may contain. The forge refuses to build geometry whose key is not listed here.
+# key | name | system | what it does | thread: a trace, for the Casebook (optional)
+[opus]
+shield.nose | Whipple stack | armour | Five thin sheets with gaps between them. Grit hits the first, turns to vapour, and spreads its punch over the rest.
+sense.lidar | Lidar brow | sensors | Paints the road ahead with infrared pulses and times the echoes. It sees a gravel chip at 900 kilometres.
+sense.dish | High-gain dish | comms | Focuses a radio whisper into a beam. Doubling the dish makes home sound four times louder.
+sense.boom | Magnetometer boom | sensors | Holds the compass far from the ship, because the ship is the loudest magnet for a million kilometres.
+sense.tele | Survey telescope | sensors | A one metre mirror in a sunshade. Splits starlight into a barcode that names every gas it passed through.
+hab.ring | Habitat ring | crew | Turns so your feet press outward on the floor. At this width, five turns a minute feels like Mars.
+hab.spoke | Spoke lift | crew | A ladder and a lift. You weigh nothing at the hub and gain weight all the way down.
+hab.window | Cabin window | crew | Four panes: scratch, pressure, spare, and a film of gold that turns back infrared.
+hab.hub | Bearing hub | structure | Magnetic bearing. Ring and spine never touch, so nothing wears and no vibration reaches the telescope.
+hab.counter | Counter-rotor | attitude | A heavy wheel turning the other way. Without it, spinning the ring would slowly spin the ship.
+bridge.dome | Bridge cupola | crew | The bridge sits in the storm shelter, ringed by drinking water. The windows are for morale. Morale is a system.
+dock.collar | Docking collar | structure | Twelve latches and two rubber seals. It is the same on both sides, so any two ships can hold hands.
+dock.light | Approach lights | sensors | Red is port, green is starboard, as at sea. The crossed target tells a pilot when they are straight.
+rcs.quad | Thruster quad | attitude | Four small nozzles. Fired in pairs they turn the ship. Fired together they slide it sideways.
+truss.spine | Spine truss | structure | Triangles cannot fold without stretching a side. Everything on the ship hangs from these.
+truss.duct | Cable tray | power | Power runs on one side and data on the other, so a single stone cannot cut both.
+truss.rail | Handrail | crew | Yellow rail on every metre of hull. The rule is one hand for the ship, one for yourself.
+tank.fuel | Deuterium tank | fuel | Liquid at 20 kelvin. Round because a ball holds the most fuel for the least skin.
+tank.gas | Helium-3 bottle | fuel | The other half of the fire. Helium-3 burns with few neutrons, so the ship stays clean enough to touch.
+tank.water | Water bladder | life | Drinking water first, radiation shield second, spare rocket mass third.
+tank.valve | Feed manifold | fuel | Every line has two valves in a row, because one of them will stick.
+foil.wrap | Foil blanket | thermal | Thirty layers of film with nothing between them. The nothing does the work.
+rad.panel | Radiator wing | thermal | Heat leaves as infrared light from both faces. Set edge-on to the Sun so they shed heat and gather none.
+rad.loop | Coolant loop | thermal | Liquid sodium carries heat from the reactor. You can watch it cool from orange to black along the wing.
+rad.hinge | Wing hinge | thermal | Folds the radiators for the mine shaft and turns them away from sunlight in flight.
+shield.shadow | Shadow shield | armour | Lithium hydride and tungsten. It only covers a cone, so the whole ship is built to fit inside its shadow.
+reactor.core | Fusion bottle | power | Magnetic fields hold a gas at 600 million degrees. Nothing solid could. The walls only watch.
+reactor.coil | Field coil | power | Superconducting tape carrying forty thousand amps. It must stay colder than Pluto, three metres from a star.
+reactor.inject | Beam injector | power | Fires neutral atoms through the magnetic wall. Charged ones would bounce off.
+reactor.turbine | Brayton turbine | power | Hot gas spins it at 45,000 turns a minute. This is the hum you hear in the floor.
+drive.nozzle | Magnetic nozzle | thrust | A nozzle made of field lines. The exhaust would melt any metal that touched it.
+drive.ring | Nozzle ring | thrust | Squeezes the plume, then lets it widen. The widening is where the push comes from.
+drive.gimbal | Thrust gimbal | thrust | Tilts the engine two degrees either way so the push always runs through the centre of mass.
+bay.door | Hangar door | crew | Opens to the skiff bay. The yellow bars mark the arc it swings through.
+bay.arm | Handling arm | structure | Seven joints, like yours. Reaches any part of the hull for repairs.
+hull.panel | Hull tile | armour | Each tile has a number and hangs on its own bolts. Damage one and you replace one.
+hull.vent | Pressure vent | life | Lets trapped gas out slowly. A sealed box on a rocket is a bomb with patience.
+hull.hatch | Service hatch | structure | Opens on a valve or a junction. The stencil says which, in three languages.
+hull.text | Registry | structure | OPUS 56. Fifty-five earlier drawings hang on the wall in the engine hall.
+power.battery | Battery bank | power | Restarts the reactor from cold. One try, so nobody forgets to charge it.
+nav.beacon | Running light | sensors | Flashes the ship's number in Morse. Old habits are robust ones.
+nav.star | Star tracker | sensors | Finds three stars it knows and works out which way the ship is facing, to a hair's width at a kilometre.
+
+[mine]
+mine.shaft | Launch shaft | structure | Cut for salt in 1968, widened in secret. Salt creeps shut a few millimetres a year, so they shave it back.
+mine.rail | Launch cradle | thrust | Magnets lift the ship up the shaft so the engine is never lit underground.
+mine.lamp | Work lamp | power | Sodium orange. It does not disturb the light detectors down the hall.
+mine.crane | Gantry crane | structure | Set the ring on the ship in one lift, with eleven millimetres to spare.
+mine.detector | Xenon detector | sensors | Seven tonnes of liquid xenon, waiting in the dark for one flash. It never saw dark matter. | stones: The detector's last log is a click every eleven seconds. It began the week the first object appeared.
+mine.desk | Watch desk | crew | Somebody has sat here every hour since 1996. The mugs are not all theirs. | eraser: The survey login on this screen was last used from Ceres. Nobody at Halite has a Ceres account.
+mine.crate | Supply crate | crew | Tea, tape, insulin, and a violin string. Muir packs for the journey that goes wrong. | eraser: One crate is stamped for the Second Dawn: eleven thousand pillows. It was ordered in August.
+mine.pump | Sump pump | life | Water always finds a mine. This has run since before most of the crew were born.
+
+[bridge]
+br.window | Forward glass | crew | A real window. The instruments are better. People steer better with a window.
+br.helm | Helm yoke | attitude | Your head turns the ship and your finger sets the speed. The yoke moves by itself to show you what the ship heard.
+br.console | Systems desk | power | Each strip of light is one system. Dark means healthy. The crew learns to like the dark.
+br.seat | Acceleration seat | crew | Gel shell on shock struts. Turns to keep the push in your chest and out of your neck.
+br.science | Science station | sensors | Spectrum on top, spin below. Vael has removed the chair cushion. | varga: Vael has kept a clip of Varga at the Yard. She signs her name with the wrong hand.
+br.comms | Comms station | comms | Forty receivers. Zuri keeps one tuned to nothing, to remember what nothing sounds like. | heard: Zuri's log: every faction out here uses the same old word for us. It means the thirsty ones.
+br.engine | Engine desk | power | Magnets, pumps, heat. Muir has taped a photograph over the one gauge that worries people.
+br.medical | Medical locker | life | Blood, bone glue, and bourbon. The bourbon is listed as a solvent.
+br.pipe | Air main | life | The green stripe is oxygen and the grey is nitrogen. You can read a ship by its stripes.
+br.cable | Data trunk | comms | Fibre, bundled and laced by hand. Lacing cannot shake loose the way a clip can.
+br.rib | Pressure rib | structure | Holds back ten tonnes of air on every square metre.
+br.light | Panel light | crew | Red after ship's midnight, so tired eyes keep their night vision.
+br.chair | Ambassador's chair | crew | Turns to whoever is speaking. It is the only seat on the ship with no controls in front of it.
+
+[umbra]
+ice.crust | Soot mantle | thermal | Two metres of black carbon dust, sintered to a shell. It drinks the sunlight at the surface and keeps the inside at 40 kelvin. | stones: The crust is thickest on the side that faced the Sun. Someone turned it, like a cook.
+ice.core | Ancient ice | cargo | Water, 99.99 percent pure. Its heavy hydrogen says it froze before the Sun was born. | stones: There is no salt in it, no iron, nothing sharp. Whoever chose it threw away the bad pieces.
+ice.void | Melt chamber | thermal | A bubble left for the ice to expand into, so the shell never cracks.
+gard.spindle | The spindle | control | Grown, not machined. It turns the mass by shifting its own weight and clicks when it does. | root: Cut it across and there are rings inside, like a tree. It is 41 thousand years old.
+gard.root | Holding fibre | structure | Threads finer than hair, all through the ice. They hold it together in flight and dissolve in warm water. | root: The fibres taper toward the Rail. They broke off from something larger.
+gard.jet | Sublimation pore | thrust | Lets out a breath of vapour too thin to see. This is how a rock steers.
+ice.crater | Old scar | structure | Healed over from the inside. Rocks do not heal.
+
+[yard]
+spin.ring | Yard wheel | crew | Two kilometres around. One turn a minute gives a third of Earth's weight, enough to raise children in.
+spin.bearing | Slip bearing | structure | The wheel turns and the docks stay still. A ring of liquid gallium carries the power across.
+spin.spoke | Trunk spoke | crew | Lifts, sewage, and a slide. The slide is not on the drawings.
+farm.ring | Algae galleries | life | Green water under pink lamps. Each square metre breathes for one person for half a day.
+dock.slip | Building slip | structure | Ships are assembled here in free fall, where a man can push a forty tonne beam with one finger, slowly.
+dock.crane | Yard crane | structure | Two arms, so the push of one cancels the push of the other.
+dock.berth | Berth light | sensors | Green is open, amber is held, blue is a burial. | varga: Slip nine has shown blue since June. Nobody at the Yard will say for whom.
+slag.launch | Mass driver | thrust | Throws slag at eight kilometres a second. It fires both ways at once, so the Yard stays put.
+ore.hopper | Ore hopper | cargo | Clay from Ceres. Bake it and it gives water, then oxygen, then brick.
+solar.wing | Mirror wing | power | Sunlight is eight times weaker here, so the mirrors are eight times wider.
+hull.dome | Garden dome | life | Two metres of water in the roof stops the radiation. The fish in it are a bonus.
+yard.window | Lit cabin | crew | Four thousand people. The dark ones are on night shift, or gone to the Second Dawn.
+yard.sign | Slip board | comms | Arrivals and departures. | eraser: One sailing is marked with a line through it, and no destination. The clerk's initials are I. V.
+yard.tank | Tank farm | fuel | Hydrogen and oxygen, made with sunlight from the clay below.
+yard.truss | Keel girder | structure | Drawn from Ceres steel, rolled in vacuum. It has never rusted, having never met rain.
+
+[yardhall]
+hall.arch | Concourse arch | structure | Curves up at both ends. In a wheel, the horizon is a hill in both directions.
+hall.lamp | Day strip | life | Goes from dawn to dusk for people who have never had either.
+hall.shop | Kiosk | crew | Noodles, seals, prayer beads, valve grease. | varga: The noodle man says the Commodore used to sing while she waited. She has not since June.
+hall.manifest | Boarding wall | comms | The name of every sleeper. | varga: Berth 4002 is drawing power for a sleeper whose name has been painted out.
+hall.crate | Seed vault | life | Forty thousand kinds of seed at minus eighteen. The rice alone is nine thousand.
+hall.door | Pressure door | life | Falls shut by itself if the air moves faster than a person can run.
+
+[gate]
+rail.throat | The throat | road | A place where near and far have been stitched together. You do not go through it so much as around it.
+rail.anchor | Tension horn | road | Holds the fold open against its own wish to close. It weighs as much as a mountain and pushes instead of pulling. | root: The horns are not all one age. The oldest is at the base, and the newest is still growing.
+rail.tally | Address marks | control | One mark for every place the road goes. | heard: The newest mark is the exact frequency of our old deep space relay. The one that carried a microphone left on by mistake.
+rail.lamp | Hum light | sensors | It brightens as the fold tightens. When all are steady the road is safe.
+rail.collar | Growth collar | structure | Where one horn joins the next. | root: There are no bolts, no welds and no seams. Muir says nobody made this. He says it as an accusation.
+rail.dust | Swept lane | road | The ring ice has been cleared for ninety kilometres, very gently. Not one shepherd moon was moved.
+rail.thread | The thread | road | Under the light it is thinner than an atom, and it goes on for 26,000 light years.
+
+[keeper]
+keep.hands | Tending arms | repair | Six arms, twenty four kinds of finger. All of them face outward, to mend its neighbours. It cannot reach itself.
+keep.ledger | The ledger | memory | Etched platinum, one line for every maker who ever lived. | port: The last line in the ledger is not a maker. It is a guest who came to help, and went to the Port, and did not leave.
+keep.cradle | Empty cradle | crew | Padded, warm, and the right size for someone small. Heated without pause for four hundred thousand years.
+keep.sail | Flare sail | power | Drinks the star's light. Folds shut in half a second when it flares.
+keep.eye | Inspection eye | sensors | Sees cracks a thousandth of a millimetre wide. It has no setting for beauty. It has tried to find one.
+keep.shell | Mended shell | armour | Nothing here is original. Every plate has been replaced so often that only the shape remains.
+keep.lamp | Status lamp | comms | Amber for working, white for needed. | stones: They logged Object One going past. Their note reads: tended, not thrown.
+keep.joint | Coupler | structure | Any Keeper can lock to any other. A wall of them can stop a flare.
+
+[wayport]
+port.spire | Harbour spire | structure | Forty peoples each built their own floor, in their own taste, on top of the one below.
+port.berths | Grasping berth | structure | A ring of soft fingers that feels the shape of a hull, then becomes the other half of it.
+port.lungs | Air locks of the quarters | life | Nine kinds of air, held apart by curtains of charged mist. The methane quarter has the best music.
+port.listener | The quiet room | comms | The only dark window in the port. Every voice passes through it. | port: The door has no handle on the inside. It has no handle on the outside either. It was only ever closed.
+port.light | Quarter lights | crew | Each people lights its streets for the eyes it was born with. A third of this is invisible to you.
+port.ring | Resonance ring | power | Tides from seven worlds flex it in turn. The whole port runs on the squeeze.
+port.sign | Trade board | comms | Prices for ice, song, rope, and apologies. | heard: The most copied recording in the port is listed as The Asking. Nobody knows who is asking. It sounds like tapping.
+port.crane | Lighter crane | cargo | Unloads ships that must not be touched.
+port.bridge | Market bridge | crew | Neutral air, neutral gravity. All treaties are signed here, near the food.
+port.flower | Offerings | crew | Flowers, on the outside of a door. | port: Every bunch has a card. Every card says thank you, and none of them says sorry.
+port.mast | Beacon mast | sensors | Beats in time with the seven worlds. Ships set their clocks by it.
+port.hull | Settled hulls | structure | The oldest floor is made of warships. Look for the guns, filled with soil. | root: The port was built where three Rails cross. The founders wrote: we found the crossing already here, and warm.
+
+[choir]
+choir.sail | Field fins | thrust | Webs that push on charged gas, as a whale's tail pushes water. Each beat takes an hour.
+choir.throat | Singing coil | comms | A loop of living superconductor. Its song is a ripple in the magnetic field, heard across a light year.
+choir.scar | Dark lobe | life | No current flows here. The others lie close around it and keep it warm.
+choir.lantern | Memory lantern | memory | One for each who has died. They are still included in the vote. | heard: One lantern repeats a sound they were given by the road. A small wet drumming. They think it is a lullaby.
+choir.spine | Long keel | structure | Eleven kilometres of grown glass, flexible as a reed.
+choir.gut | Dust bowls | life | Sifts carbon and ice from the nebula. A meal takes a decade.
+choir.young | Calves | life | They ride in the wake, where the singing is loudest. | root: The calves will not swim across the road. They say it is asleep, and has a pulse.
+
+[chart]
+chart.loom | Forecast loom | memory | Strings of cold atoms, each one a possible history. It plucks them all and listens for the loudest. | root: One string is labelled ROAD, CAUSE OF. It has been marked: alive, therefore unpredictable.
+chart.clock | Pulse collector | sensors | Catches the pulsar's beat, thirty a second, steadier than any clock ever built by hands.
+chart.window | The window | crew | Plain glass, looking outward. It serves no function. The Chart has filed eleven objections to its removal.
+chart.keel | Tide keel | structure | The star pulls harder on its feet than its head. This holds it upright and in one piece.
+chart.lamp | Road lamp | comms | Tells ships where the Rail runs close to the beam. It has saved nine thousand vessels. It mentions this rarely.
+chart.shield | Beam shutter | armour | Closes thirty times a second, just as the beam goes by.
+chart.shelf | Shelf of errors | memory | Each forecast that failed is kept, polished and lit. | varga: The newest reads: Commodore I. Varga, died in June. Observed walking in August. Unresolved.
+chart.stair | Visitors' stair | crew | Built for legs. It has not had legs on it for six hundred years. It is swept daily.
+
+[dawn]
+dawn.hull | Ark hull | armour | A mile of plate rolled at the Yard. Under the paint you can still read the names of the older ships it came from.
+dawn.berth | Sleeper ring | life | Eleven thousand beds at four degrees. Hearts beat twice a minute.
+dawn.seed | Seed drum | life | Turns once a day so the seeds never forget which way is down.
+dawn.engine | Pulse drive | thrust | A plate, a spring, and four hundred small explosions. Old, loud, and it works.
+dawn.shield | Ice prow | armour | Forty metres of ice to meet the dust. They bought it cheaply. | stones: The invoice for the prow says one Object, captured, dark. She has carried one of them on her nose all along.
+dawn.wound | Torn frames | structure | Opened like a tin by the stellar wind. The berths behind are still lit.
+dawn.lamp | Berth lamps | power | One for every sleeper. Count them and you know who is alive.
+dawn.bridge | Command deck | crew | One chair is worn. | varga: There are two toothbrushes in the Commodore's cabin. One is dry.
+dawn.radiator | Heat fins | thermal | Keeping things cold makes heat. This is where it goes.
+
+[coldhall]
+cold.bed | Sleeper berth | life | Glass, gel, and a slow pump. The hand-hold inside is there because people asked for one.
+cold.pump | Blood pump | life | Turns the blood slowly and keeps it from freezing with sugar, a trick borrowed from frogs.
+cold.pipe | Chill line | thermal | Carries the cold the way a radiator carries heat.
+cold.rack | Berth rack | structure | Four high and a hundred deep. Families are kept on one level.
+cold.plate | Name plate | comms | Berth 4002 reads VARGA, INES. The dust on it has been wiped off, often, by a small hand.
+
+[orchard]
+gard.branch | Light branch | power | Drinks the glow of the falling gas. Each is longer than the distance from Earth to the Moon.
+gard.cistern | Ice cistern | cargo | Eleven thousand more, cleaned, wrapped and waiting. | stones: Each one has a mark. It is always the same mark. It says, for the thirsty ones.
+gard.seat | The attending | sensors | It has no face. It has a direction. It is turned toward you.
+gard.trunk | The trunk | structure | It has been growing since before there were planets with names. | root: Every Rail in the galaxy ends here, and goes into the ground, so to speak.
+gard.leaf | Slow leaf | memory | One thought runs along it in about a year.
+gard.seedling | Nursery | life | Small worlds in jars of night, each being warmed. | heard: One jar has no world in it. It holds a sound. It has been given the best of the light.
+gard.fall | Shed bark | structure | Old thoughts that it no longer needs. They fall in and make the ring a little brighter.
+
+[house]
+house.shell | House shell | armour | Patched three hundred times. Each patch has been painted to match.
+house.table | Laid table | crew | Four places. The smallest cup has a bear on it, and a crack that has been mended with gold.
+house.lamp | Children's lamp | power | Throws stars on the ceiling. It has been switched on at dusk 75,240 times.
+house.porch | Porch light | crew | On for anyone late home.
+house.arm | Kitchen arms | repair | They cook every meal and throw it away again.
+house.cold | Sleeping room | life | Four degrees. The door is kept ajar, as they liked it.
+house.garden | Window box | life | The soup is real. The herbs are real.
+house.tank | Air tank | life | Full. It has never been needed.
+
+[town]
+town.roof | Flat roof | structure | Laid to keep the rain out of six families. On clear nights it is the only place in the street with a whole sky.
+town.scope | Second-hand telescope | sensors | A mirror the width of a dinner plate. It gathers six hundred times the light of an eye, and it has never once been asked to keep it light.
+town.tank | Water tank | life | Four tonnes of water, held up high so that every tap below runs without a pump.
+town.dish | Rooftop aerials | comms | Every one of them is pointed at the same broadcast tower. None of them is pointed up.
+town.block | Tower block | structure | Two hundred front doors. Behind each one, somebody's whole world.
+town.window | Lit window | crew | They flicker together, because everyone is watching the same thing.
+town.screen | The big screen | comms | Four million lamps, eleven storeys high. You can see it from the river. From here it hides most of Orion.
+town.lamp | Street lamp | power | It keeps the pavement safe. It also hides all but the brightest two hundred stars.
+town.candle | Wishing candle | power | Beeswax and string, for the nineteenth night. The box says: one wish per household, please.
+[traffic]
+ship.beacon | Quiet beacon | repair | A lamp, a battery and one sentence in forty languages. Whoever left it here will never know if it helped.
+ship.hull | Pressure hull | structure | A shape that has forgotten its designer. Trade does that.
+ship.drive | Drive bell | thrust | Hot, bright and overdue for service.
+ship.cargo | Cargo pods | cargo | Sealed, stamped, and in two cases, humming.
+ship.light | Running lights | sensors | Forty peoples agreed on exactly one rule of the road. Keep your lights on.
+ship.sail | Light sail | thrust | Pushed by lasers from the port. No fuel, no noise, no hurry.
+ship.window | Crew window | crew | Someone is looking back at you.
+ship.arm | Grapple | cargo | For cargo, rescue, and greeting.
+
+[stowaway]
+stow.teapot | A teapot | stowaway | It was proposed that nobody could prove one was orbiting the Sun. Someone on the build crew took this personally.
+stow.duck | A rubber duck | stowaway | Muir explains each fault to the duck before he fixes it. The duck has solved eleven.
+stow.mailbox | A mailbox | stowaway | Bolted to the hull. The flag is up.
+stow.gnome | A garden gnome | stowaway | He belongs to the ones who tend. They found him on the road. They think he is an ambassador.
+stow.record | A gold record | stowaway | Greetings in fifty five languages, music, whale song. Someone out here has worn the groove smooth.
+stow.bicycle | A bicycle | stowaway | Locked to a railing at the Wayport by a visitor who never came back. It is oiled every week.
+stow.piano | A toy piano | stowaway | The Keepers cannot find what is wrong with it. They tune it anyway.
+stow.whale | A very small whale | stowaway | Next to it, a bowl of petunias. The Chart declines to comment.
+
+[skiff]
+skiff.tile | Belly tile | thermal | Silica foam, nine tenths air. Glowing on the outside, cool enough to hold on the inside.
+skiff.hull | Lifting body | structure | The whole hull is the wing. A blunt shape pushes the hottest air away before it can touch.
+skiff.canopy | Landing window | crew | Fused quartz, because glass would sag. Tilted so the pilot sees the ground arrive.
+skiff.wing | Stub wing | structure | Small, because at first there is no air to use, and later there is far too much.
+skiff.elevon | Elevon | attitude | Steers once the air is thick enough to push against. Before that it only waits.
+skiff.fin | Canted fin | attitude | Leaned outward to stay in clean air when the belly takes the wind.
+skiff.engine | Methane engine | thrust | Burns methane and oxygen, which almost any world with ice and carbon can make more of.
+skiff.gimbal | Engine actuator | thrust | Swings the bell six degrees in a tenth of a second. That is how a falling thing stands up straight.
+skiff.tank | Header tank | fuel | Holds only the landing burn, kept apart so it cannot slosh away at the worst moment.
+skiff.pipe | Feed line | fuel | Cold fuel runs round the engine bell first. It cools the metal and arrives already warm.
+skiff.leg | Landing leg | structure | Honeycomb inside crushes once, on purpose, if the ground comes up too fast.
+skiff.rcs | Cold jet | attitude | Puffs of nitrogen. Clean gas, so the first breath of a new world is not our exhaust.
+skiff.ramp | Cargo ramp | crew | The last thing between you and somewhere nobody has stood. It seals from inside the airlock.
+skiff.lidar | Ground radar | sensors | Reads boulders through dust at night and picks the flattest place it can still reach.
+skiff.mast | Whip aerial | comms | Bends in the wind and never stops talking to the ship overhead.
+skiff.light | Running light | sensors | Red to port, green to starboard. Agreed at sea, long before there was a sky to cross.
+skiff.chute | Drogue canister | life | A small parachute that needs nothing to work but air. Doc asked for two.

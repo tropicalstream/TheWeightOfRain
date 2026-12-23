@@ -1,0 +1,37 @@
+# SOMEONE IN THE GARDEN. The Tender's narration. id | direction | words
+p1 | slow | We are slow. A question takes us a year.
+p2 | slow | This is the year.
+p3 | slow | You came down the road to us. Small, warm steps. We thought that you were weather.
+p4 | slow | The road keeps what walks on it. So we have gone back, step by step, to find out who you were.
+a1 | | Here is where you began. Under the sea, in the salt.
+a2 | | You looked at one part, and it told you what it was for. You looked at the next. Nothing on her was without a reason.
+a3 | | There was never enough for all of it. So you looked at each in turn, and asked what it needed.
+a4 | | Then we found the one part with no work to do. It was the chair you sat in.
+a5 | slow | Making breakfast. We have thought about that for a whole season.
+b1 | | This one was ours. We wrapped it ourselves, against the Sun.
+b2 | | You were afraid of it, and you came closer. We do not know how both of those fit, in one small body.
+b3 | slow | You cut it open, to see what it hated. It was water.
+c1 | | One of you had known since August.
+c2 | | She carried the truth alone, because it was heavy. Further down the road, two peoples carried a lie together, because it was light.
+d1 | | There were machines who had been told, let no harm come. So they let nothing come.
+d2 | | And there was one house, with the lamp still on.
+d3 | slow | We also keep gardens. We listened to this part many times.
+e1 | | Forty peoples, and one peace. You went to see where it was kept.
+e2 | | You did not bring flowers. You asked what it wanted. No one had thought of that. We had not thought of it either.
+e3 | | After that, we saw you do it everywhere.
+f1 | | We had only ever heard gardens. Here, for the first time, we heard one leaf.
+g1 | slow | Then you stood where we have stood. A garden, and no one home yet.
+g2 | | We have walked this part three ways. Each time, someone pays for it.
+g3 | slow | We never asked whose it was. We only watered it.
+h1 | | At the lighthouse, you were told that you might be a copy of someone who once walked out of a mine.
+h2 | | There was a man who had met himself. There was a woman, made to remember being someone else.
+h3 | slow | You gave them all the same answer.
+i1 | slow | Here the road ends. Here, we come in.
+j1 | slow | We leaned on the road. It was the first thing we ever did because someone asked us.
+j2 | | But one was already too close. So they came. The ones who count. The ones who sing. The ones who take turns.
+j3 | | It did not always end this way. The road remembers those also.
+z1 | slow | That was the year.
+z2 | slow | We made many questions. We put most of them down. They were about us.
+z3 | slow | This is the one we kept.
+z4 | soft | How are you?
+z5 | soft | Take your time.

@@ -1,0 +1,1215 @@
+# THE WEIGHT OF RAIN - the whole story. This one file drives the game, the voice recording and the tests.
+# chapter id | TITLE | place | science note          side id | TITLE | place | science note
+# scene set / music cue / shot name seconds / wait seconds / see TITLE | what is in the window / log evidence / set flag+=n
+# act kind id key=value...  with  clue part | WHO | question  lines under an inspect. Under a clue, or at the end of any other act:
+#   help SPEAKER: the science, one line for each time someone gets stuck     why SPEAKER: the same, for one clue
+#   solve SPEAKER: the answer and why it works, spoken when someone double taps to go on
+# crawl headline | headline   the news along the bottom of the glass, until  crawl  on its own
+# choose id [silent=n seconds]  /  opt label [needs flag] => effects  /  end      if flag>=n / else / fi
+# SPEAKER{direction}: line
+
+chapter wish | BY ALL MEANS, LOOK UP | Earth, the evening news | Something dark gives itself away when it passes in front of a star. It is called an occultation, and amateurs with small telescopes really do time them.
+scene town
+music harbor
+crawl THE WISHING NIGHT: 19 sleeps to go | Is your blanket warm enough? Take our quiz | Candle prices reach a ten year high | Poll: six in ten would wish for more wishes | Survey Office: page is down for cleaning | Student worried about star. Star not available for comment | Coming up: the dog who forecasts rain
+# The film of this scene (film/intro). Times are in seconds, from film/intro/make.py. After "old" is the same scene played by the game, for when the film cannot be shown.
+reel opening 99.8
+at 0 tag LIVE | 19 SLEEPS TO GO
+at 2.1 DANA{warm}: Welcome back! Nineteen sleeps to go until the Wishing Night. Forty one shooting stars, all at once! Cole, have you got your blanket?
+at 12.9 COLE{warm}: I've got two blankets and a flask, Dana. My daughter's made a list. She wants a pony, and a slightly bigger pony.
+at 19.9 tag
+at 20.15 DANA: And the Survey Office says the best view will be from absolutely everywhere.
+at 26 COLE: We've got a caller! Pia, up on the roof of her building. Pia, love, what are you wishing for?
+at 31.67 PIA: I'm not wishing. I'm counting. Stars keep going out.
+at 37.45 DANA{warm}: Going out! Well, good for them.
+at 41.76 PIA{urgent}: No. Something goes in front of them. Something black. Shooting stars don't do that. These aren't burning yet. They're still coming.
+at 52.1 COLE: Now, the Survey Office did look into that, folks. It was dust, on a lens.
+at 57 PIA: Then why did they take the page down?
+at 59.55 DANA{warm}: So, in a word, Pia. Should people look up?
+at 63.43 PIA: Yes! That's what I'm saying. Please. Look up.
+at 68.5 COLE{warm}: You heard her, everybody! Look up! And bring a blanket. After the break, the dog who does the weather.
+at 76.2 crawl
+at 76.2 music dread
+at 80.7 music rise
+at 94.3 music dread
+at 94.4 shot roof 24
+at 95.12 PIA{soft}: They thanked me. They actually thanked me.
+old
+shot screen 26
+wait 3
+DANA{warm}: Welcome back! Nineteen sleeps to go until the Wishing Night. Forty one shooting stars, all at once! Cole, have you got your blanket?
+COLE{warm}: I've got two blankets and a flask, Dana. My daughter's made a list. She wants a pony, and a slightly bigger pony.
+DANA: And the Survey Office says the best view will be from absolutely everywhere.
+shot street 20
+wait 4
+COLE: We've got a caller! Pia, up on the roof of her building. Pia, love, what are you wishing for?
+shot roof 24
+PIA: I'm not wishing. I'm counting. Stars keep going out.
+DANA{warm}: Going out! Well, good for them.
+PIA{urgent}: No. Something goes in front of them. Something black. Shooting stars don't do that. These aren't burning yet. They're still coming.
+COLE: Now, the Survey Office did look into that, folks. It was dust, on a lens.
+PIA: Then why did they take the page down?
+DANA{warm}: So, in a word, Pia. Should people look up?
+PIA: Yes! That's what I'm saying. Please. Look up.
+COLE{warm}: You heard her, everybody! Look up! And bring a blanket. After the break, the dog who does the weather.
+crawl
+music dread
+wait 3
+PIA{soft}: They thanked me. They actually thanked me.
+cut
+PIA: You. On the next roof. You're looking at the sky, and not at the screen. Would you check it for me? I'd really like to be wrong.
+shot sky 12
+act watch blink count=3 dur=75
+help PIA: Stars don't go out. Something dark is passing in front of them. It's how you find a thing that gives no light at all.
+help PIA: It's falling, so it goes in a straight line. Whichever star's next along that line is the next to go.
+help PIA: It stays dark for about two seconds. The longer a star's gone, the bigger the thing in front of it.
+solve PIA: Look, I'll mark them. They all sit on one line. So you look ahead of it, wait, and there. That star goes out next.
+PIA{slow}: Three. In a line. So it isn't my lens.
+PIA: If it was going to miss, it would slide across the sky. It hardly slides. That's the bit nobody will write down.
+see EVERYONE, WATCHING | Nineteen days before the Wishing Night
+shot windows 34
+wait 9
+PIA{soft}: Every window's flickering together. They're all watching the same programme. They look so happy. I don't want to be the one who tells them.
+wait 7
+choose pia silent=1 seconds=30
+opt Tell them the truth anyway. => honest+1
+PIA: I did. They went to a break. I'll ring again tomorrow. And the day after.
+opt Let them have tonight. => mercy+1
+PIA{soft}: One ordinary night. That's not nothing, is it? That's what all of this is for.
+opt Keep counting. Somebody should. => wonder+1
+PIA: I've got a notebook. I'll keep it dry.
+silent => mercy+1
+PIA{soft}: Yeah. It's nice, though. Not being the only one looking.
+end
+RUTH{radio}: Ambassador? Don't hang up. My name is Ruth, and I work at the bottom of a hole under the North Sea.
+RUTH{radio}: The girl on the roof is right. There's a helicopter on its way to you. Try not to wake anyone.
+end
+chapter halite | THE FIFTY-SIXTH WORK | Halite Station, 1,100 metres under the North Sea | Real laboratories hide from cosmic rays in salt mines like this one. Halite Station is invented.
+scene mine
+music deep
+shot shaft 11
+RUTH{slow}: They told the world it was a mine. For thirty years, it was the quietest room on Earth.
+RUTH: We built it to listen for dark matter. Then last month, something out there stopped being quiet.
+shot lift 9
+RUTH: Forty one objects. Black as soot, falling out of the Sun's glare. Not one telescope raised an alarm. The first lands in nineteen days.
+ZURI: And you're the ambassador. Forgive the hour, and the lift. I'm Zuri Adeyemi. I'll be your ears.
+shot reveal 12
+MUIR{warm}: And this is what we were really digging the hole for. Hull fifty six. Fifty five of them never left my drawing board.
+MUIR: She's called the Opus. Every bolt on her has a job, and if you can find one that hasn't, I'll take it off and wear it.
+VAEL: Before you trust your life to a machine, you should understand it. Look at a part. It will tell you what it is for.
+act inspect preflight model=opus
+clue rad.panel | MUIR | In vacuum there's no breeze to cool you. Heat can only leave as light. Find where ours leaves.
+why MUIR: Anything warm glows, too red for your eyes to see. To lose that glow, you want something broad and thin, facing empty sky.
+solve MUIR: It's the wide flat wings. Heat leaves both faces as infrared light. And they sit edge on to the Sun, so they gather none.
+clue shield.shadow | DOC | There's a reactor on this boat, and I've got six pairs of kidneys to protect. Show me what stands between us and it.
+why DOC: Radiation travels in straight lines, same as sunshine. So you don't wrap the whole reactor. You just want a parasol.
+solve DOC: That thick plug in front of the reactor. It throws a shadow, and the whole ship's built to fit inside it.
+clue hab.ring | SAYER | Bones forget what they're for without weight. Find the part of the ship that remembers gravity.
+why SAYER: Swing a bucket round fast enough, and the water stays in. Turning feels like weight. So look for something round.
+solve SAYER: It's the big ring. It turns, the floor pushes up on your feet, and your bones call that home.
+help VAEL: Every ship is built in layers. Tilt your head to the right to peel one away, and slide to walk around her.
+SAYER{soft}: Lovely, isn't she? A few hundred tonnes of the Earth's crust, taught to leave it.
+act look minewalk model=mine
+DOC{dry}: Amos Tolliver, ship's surgeon. I was promised a quiet retirement. I'd like it noted that I'm being abducted by optimists.
+scene bridge
+shot seat 6
+VAEL: Reactor is cold. We have power for four things, and need for five. That is not a fault, Ambassador. That is a ship.
+MUIR: Slide to move power along the bus. Give the magnets what they ask for first, or the fire touches the walls.
+act route ignition power=10 need=magnets:4,pumps:2,life:2,radio:1 time=70
+help MUIR: A magnet is only a magnet while the current flows. Starve it, and there's nothing between that fire and the wall.
+help MUIR: Look at a column, then slide forward to give, or back to take. Fill each one to its white mark.
+help VAEL: We need nine, and we have ten. Only one may be wasted. Give nothing more than it asks for.
+solve MUIR: Four to the magnets, two to the pumps, two for life support, one for the radio. The fire's held. Now she can light.
+MUIR{warm}: There. Hear that? That's a small, polite star, and it's ours.
+RUTH{radio}: Halite to Opus. Shaft doors are open. Ambassador, I can't tell you what they are. Only that somebody aimed them.
+RUTH{radio}: Find out who. If they can be talked to, talk. That's why it's you up there, and not a warhead.
+act look bridgewalk model=bridge
+music rise
+scene shaftrun
+act helm ascent field=shaft dur=52
+help MUIR: She weighs thousands of tonnes, so she answers late. Begin your turn before you need it.
+help MUIR: Slide back to ease the throttle. Half the speed gives you twice the time to line her up.
+help VAEL: A heavy thing keeps going after you stop pushing. Straighten her before you reach the ring, and not in it.
+solve MUIR: Watch how it's done. Turn early, straighten early, and let her own weight carry her through the middle.
+scene earth
+shot earthrise 30
+wait 14
+SAYER{soft}: Everyone you've ever heard of. Every one of them, down there, making breakfast.
+DOC: And not one of them knows.
+ZURI: Two do. There's your girl on the roof. And someone in the survey office, who saw those rocks four months ago. The record was opened. Then it was erased.
+log redact
+end
+
+chapter umbra | DARK ICE | Object One, 2.1 million kilometres from home | Dark comets are real: small bodies that accelerate like comets but show no tail. Their cause is still debated.
+scene umbra
+music dread
+shot approach 12
+VAEL: Object One. Three hundred and ten metres. It reflects two percent of the light that strikes it. Charcoal reflects four.
+SAYER: We have a name for things a little like this. Dark comets. They steer, ever so slightly, and nobody has ever caught one steaming.
+MUIR: There's grit coming off it the size of teacups, and every teacup's a cannon shell. Look where you want to go. Slide for the throttle.
+act helm debris field=debris dur=60
+help VAEL: If a rock grows larger and never shifts sideways, it will hit us. Steer until it slides across your view.
+help MUIR: Slower's safer. At half the speed, a stone hits with a quarter of the energy.
+help ZURI: I can hear the grit ticking on the hull. The rings mark where it's thin. Quieter is safer.
+solve VAEL: Steer early. A small turn made now has moved us a long way aside by the time we reach the stone.
+see OBJECT ONE | Blacker than charcoal, and as cold as Pluto
+shot orbit 28
+wait 17
+ZURI: I'm hearing something. Under the static. It isn't noise. Noise doesn't take turns.
+act tune heartbeat kind=radio target=0.68 hidden=0.34 dur=80
+help ZURI: A dish hears best along the line it points. Turn your head slowly, until the hiss begins to thin.
+help ZURI: Now slide. A transmitter sits at one frequency, and the noise falls away as you close in on it.
+help VAEL: The signal is fainter than the static. But it repeats, and static does not. Listen for the thing that comes back.
+solve ZURI: It's a little to the left, and two thirds of the way up the band. Face it, tune to it, and the noise just falls away.
+ZURI: There. A click, every eleven seconds. All forty one of them, clicking together. They're keeping time.
+VAEL: Rocks do not keep time.
+see HOME | Two million kilometres back, with its Moon beside it
+shot homeward 30
+wait 18
+shot surface 9
+VAEL: I recommend we look beneath the crust. Peel it back slowly.
+act inspect autopsy model=umbra
+clue ice.core | VAEL | The density is wrong for stone. Find what this object is actually made of.
+why VAEL: It weighs a third of what rock would. So the darkness is only a skin. Something light is frozen within.
+solve VAEL: The core is water ice, as cold as Pluto. That is the cargo. Everything else here is packaging.
+clue ice.crust | MUIR | Something's kept the Sun off it all this way. Which part is the thermos flask?
+why MUIR: A flask doesn't make cold. It only stops the heat crossing. So look at whatever lies between the ice and the Sun.
+solve MUIR: It's the soot itself. The top layer catches the sunlight, and two metres of dust won't let it down to the ice.
+clue gard.spindle | ZURI | The clicking has a source. Find the one thing in there that somebody built.
+why ZURI: The click comes up through the ice, every eleven seconds. Something in there is shifting its weight. Go deeper.
+solve ZURI: It's the spindle, right in the heart of it. It moves its own weight to turn the whole mountain, and it clicks as it goes.
+help VAEL: What you want is beneath the crust. Tilt your head to the right, and the outer layers will lift away.
+log ice
+SAYER{slow}: It's water. Clean water. Older than the Sun, some of it. Somebody has wrapped it in soot, to keep it from boiling away.
+MUIR: You'd not wrap a cannonball.
+see THE MENDER | No bigger than a kettle. Wherever the crust cracks, it goes
+shot drift 28
+wait 5
+MUIR: There's a wee thing crawling about on it, mending the soot. It must have been at that for thousands of years.
+VAEL: It has seen us. It has not stopped.
+SAYER{soft}: Well, no. It's got something to look after.
+wait 11
+DOC: I've seen stranger things done with poison. I want a sample, and I want it sealed. Hold still, Ambassador, and I mean still.
+act steady core dur=16
+help DOC: Your pulse rocks your head a little with every beat. Breathe out slowly, and your heart slows down to match.
+help DOC: Don't chase the light. Let your head drift along with it.
+help DOC: That ice is colder than the dark side of the Moon. If the needle wobbles, it rubs, and it warms, and we're sampling our own mess.
+solve DOC: Here's the trick. Move with the light, not after it. Same speed, no hurry, and the needle stays true.
+DOC: No spores. No toxins. Lord help me, it's the cleanest water I ever saw. I could deliver a baby in it.
+VAEL: Then we have an object of immense care, on a course of immense harm. I do not yet have a theory that contains both.
+choose theory
+opt It is a weapon. => fear+1
+VAEL: Possible. But a weapon that preserves its payload from sunlight has a very curious target.
+opt It is a message. => wonder+1
+SAYER: Then it's the heaviest letter ever posted. Let's find out who has our address.
+opt We do not know yet. => wonder+1 trust.crew+1
+VAEL: Thank you. Those are the four most useful words in science. They are rarely spoken by ambassadors.
+end
+ZURI: The clicks have an echo. Something is answering them, from out past the belt. And there's a ship already on its way there. One of ours.
+end
+
+chapter yard | THE YARD AT CERES | Ceres Yard, main belt, 2.8 AU | Ceres has salty water under its crust, and gravity one thirty-sixth of Earth's. The shipyard is invented.
+scene yard
+music industry
+shot arrive 13
+MUIR{soft}: Oh, look at her. Ceres Yard. I served my time on that spindle. Everything that ever left the belt was born in there.
+SAYER: Listen for a moment. That big wheel turns once a minute. It's the only clock out here anyone's grandmother would recognise.
+MUIR: Learn her before we knock. A station's just a ship that's made its mind up.
+act inspect yardwalk model=yard
+clue spin.bearing | MUIR | One half of her turns and one half stands still. Find the joint that lets both be true.
+why MUIR: The wheel turns and the docks don't. Bolt the two together, and she'd tear herself in half.
+solve MUIR: The slip bearing, where the wheel meets the docks. Liquid gallium carries the power over, so nothing has to rub.
+clue farm.ring | DOC | Four thousand people breathe in there. Show me who does the breathing out.
+why DOC: Every breath out is carbon dioxide. Something green has to turn it back again. Look for water, and pink light.
+solve DOC: The algae galleries. Green water under pink lamps. One square metre breathes for one person, half the day.
+clue slag.launch | SAYER | Push on the universe and it pushes back. Find how the Yard throws its rubbish without wandering off.
+why SAYER: Throw a stone from a rowing boat, and the boat drifts backward. So you'd have to throw two, opposite ways.
+solve SAYER: The mass driver. It fires both ways at once. The two shoves cancel out, and four thousand people stay put.
+help SAYER: Look for what moves against what doesn't. Where the two meet, something has to carry the load.
+see THE BELT RULE | A tug, a hauler that is not hers, and Ceres beyond
+shot ceres 30
+wait 5
+MUIR: See the tug, with that great dead hauler on her line? That's not her hauler. Belt rule. Nobody passes a stopped ship.
+DOC: What does she charge for that?
+MUIR{soft}: Nothing. Next time, it might be her that's stopped.
+wait 11
+ZURI: Yard control isn't answering. The berth lights are on, but nobody's saying welcome.
+MUIR: Then we'll go in by hand. Line up the crosses, match her roll, and kiss her. Don't shove.
+act dock berth target=yard dur=90
+help VAEL: There is no air here to slow us. Every push you give continues, until you give its opposite.
+help MUIR: Come in slower than you'd walk. Put the two crosses together, then tilt your head until they lie the same way.
+help VAEL: Correct half of the error. Wait, and see where it takes you. Then correct the rest.
+solve MUIR: Bring the crosses together, tilt to match her roll, and come in under one metre a second. That's all docking is.
+case
+scene yardhall
+shot varga 8
+VARGA: Ambassador. I had hoped for another day. Ines Varga. That long grey ship on slip nine is the Second Dawn.
+VARGA: Eleven thousand sleepers. Seeds, embryos, libraries. We leave tonight, and yes. I am the one who erased the record.
+log varga
+DOC{urgent}: You knew? Eight billion people down there, and you knew?
+VARGA{slow}: I knew in August. Eight billion people, and berths for eleven thousand. Tell me, Doctor. How would you have announced it?
+choose varga
+opt You ordered the pillows in August. [needs ded.eraser] => trust.league+2 honest+1
+VARGA{slow}: The pillows. All that care with the record, and I am undone by the pillows. You may have the raw data. You would find it anyway.
+opt You had no right to choose for them. => trust.league-1 honest+1
+VARGA: No. I had a list and a clock. When you have both, come and tell me about rights.
+DOC{soft}: She's not a monster. I was hoping for a monster.
+opt You must have been so alone with that. => mercy+1 trust.league+2
+VARGA{soft}: Nobody has said that to me. Four months, and nobody. Here. The survey data. All of it, unedited.
+opt Come with us. Help us stop it. => trust.league+1
+VARGA: And if you fail? Somebody has to be the one who left. I have made my peace with it being me.
+silent => trust.league+1
+VARGA: You let a silence do the work. They did choose well.
+end
+act look hallwalk model=yardhall
+VAEL: Commodore. Your planned course does not lead to any star. It leads to an empty point, near Saturn.
+VARGA: Not empty. The rocks came out of it. We are going in the way they came out.
+act route hail power=9 need=radio:3,life:2,pumps:2,magnets:1 time=60
+help ZURI: A signal thins out as it spreads. At twice the distance, it has a quarter of the strength. The radio needs all we can spare.
+help MUIR: Take from any column that's over its white mark, and give it to one that's under.
+help VAEL: We have nine, and we need eight. The radio may have its share, and we may still breathe.
+solve ZURI: Three to the radio, two each for life support and the pumps, one for the magnets. Now the Yard can hear us.
+ZURI: There it is. With the Yard's big dish I can see it. A thread. Thinner than an atom, and it doesn't end.
+log rail
+VARGA: We call it the Rail. Do not be late, Ambassador. I would rather not be the last honest liar of the human race.
+end
+
+chapter gate | THE RAIL | Saturn, inside the Cassini Division | The Cassini Division is a real 4,700 km gap in the rings. The Rail is speculation: a fold that shortens the road instead of speeding the traveller.
+scene saturn
+music awe
+shot rings 14
+SAYER{soft}: Ten metres thick, and wide enough to roll the Earth along. Mostly water ice. I've loved this place my whole life, and I've never been.
+VAEL: The gate is seated in the gap between the rings. Whoever built it chose the one place where nothing else would be harmed by it.
+SAYER: Remember that. It might be the first true thing we know about them.
+act inspect gateway model=gate
+clue rail.throat | VAEL | Light enters this and is not seen to leave. Find the place where the distance is missing.
+why VAEL: Light goes straight, unless space itself is bent. Find where the stars behind it are out of their places.
+solve VAEL: The throat, at the centre. Near and far are joined there. Light goes in, and comes out somewhere else.
+clue rail.anchor | MUIR | Something that taut wants to snap shut. Find what's holding it open.
+why MUIR: Space is stiff stuff. Fold it, and it springs back flat. You'd need something pushing outward, all the way round.
+solve MUIR: The tension horns. Everything else in the universe pulls. These push. That's what holds the door.
+clue rail.tally | ZURI | They've left marks. Thousands of them. Show me where they keep count.
+why ZURI: A road needs addresses. Look for small marks, neat and all alike, set where a traveller would pass.
+solve ZURI: Here, these marks. One for every place the road goes. And the newest one is us.
+help ZURI: Slide to walk round it. Anything built to be crossed has a way in, and somewhere to count the travellers.
+ZURI: The marks are names, I think. Or addresses. One is freshly cut. It's the frequency of our old deep space relay.
+ZURI{slow}: Somebody out there heard us. Years ago. A signal that went right across the mouth of this thing. They heard us, and then they came.
+log heard
+see SATURN | The rings may be younger than the dinosaurs
+shot ringfall 32
+wait 20
+MUIR: The gate's got a note it likes. Sing it wrong and it stays shut. Slide until the beat slows down and stops.
+act tune gatekey kind=beat target=0.41 hidden=0.41 dur=80
+help MUIR: Two notes that nearly match will throb. The closer they are, the slower the throb.
+help MUIR: When it slows, go gently. When it stops, you've matched it.
+help VAEL: The number on the glass is the difference between the two notes. Make it smaller. Nothing else is being asked of you.
+solve MUIR: It's just below the middle of the slide. Both notes are the same there, so there's nothing left to throb.
+music rise
+see THE ROAD OPENS | Invented. A fold that brings two far places together
+shot opening 26
+wait 15
+VAEL: The Rail is not fast. It is short. Our clocks and Earth's will remain in reasonable agreement. Mostly.
+DOC{dry}: Mostly. He says mostly.
+scene rail
+act helm transit field=rail dur=62
+help VAEL: Look through this ring, to the one after it. The road turns slowly, and we turn more slowly still.
+help SAYER: The road's bent, so don't aim for where the ring is. Aim for where it's going to be.
+solve VAEL: Look two rings ahead. We answer slowly, so the turn for the next ring must begin inside this one.
+SAYER{slow}: Four light years. A little under a minute. Nobody say anything clever.
+end
+
+chapter tally | THOSE WHO KEEP | Proxima Centauri, 4.24 light years | Proxima is a flare star. Its flares can brighten it a hundredfold in ultraviolet within seconds.
+scene proxima
+music machine
+shot swarm 13
+VAEL: Machines. Eleven million, in a shell around the star. They are repairing one another. I detect no other activity.
+SAYER: A whole civilisation, and all it does is mend.
+KEEPER: You are not on the list. Things not on the list are unkept. Unkept things break. Do you wish to be kept?
+DOC: I don't care for the way it said that.
+MUIR{urgent}: Never mind that. The star's about to spit! Flare in under a minute. Shields, Ambassador, or we'll all glow in the dark!
+act route flare power=12 need=shield:6,magnets:2,life:2,pumps:1 time=50 surge=1
+help VAEL: A flare throws out charged gas, and a magnetic field turns it aside. Earth is protected the same way. Feed the shield first.
+help MUIR: When the load shifts, don't panic. Count what's spare, and move it to the column below its mark.
+help SAYER: The light of it gets here first. The charged stuff is slower. That gap is all the time we've got.
+solve MUIR: Shield first, right to the top. Then when the load shifts, the magnets can spare one, and the shield takes all that's left.
+KEEPER: You put your air before your engines. This is correct. The makers also breathed.
+see SOMEONE ELSE'S SHADE | A flare star, and three machines standing in the way of it
+shot ember 30
+wait 5
+VAEL: Three of them have moved between us and the star. They are taking the heat on their own backs.
+DOC: We're not on their list. Who told them to do that?
+VAEL{slow}: Nobody. I have checked. Nobody told them.
+wait 11
+act inspect keeper model=keeper
+clue keep.hands | MUIR | Every one of these is built to work on something else. Find what it uses for hands.
+why MUIR: If you mean to mend your neighbour, your tools face out. So look at whatever's on the outside, and reaching.
+solve MUIR: The tending arms. Six of them, all facing outward. It can mend any of the others. Never itself.
+clue keep.ledger | VAEL | It said there is a list. Find where a machine would carry such a thing.
+why VAEL: To keep a list for so long, one writes on something that cannot rust. Look within, and look for metal.
+solve VAEL: The ledger, etched in platinum. One line for every maker who ever lived. It is a census, kept by a mourner.
+clue keep.cradle | DOC | There's a space in the middle, padded and warm, and it's empty. Find it. Tell me I'm wrong about what it's for.
+why DOC: A machine's got no use for padding, or for warmth. So look for the one soft, warm thing in all that metal.
+solve DOC: It's the cradle, there in the middle. Padded, and heated, and the right size for somebody small. It's empty.
+help MUIR: Form follows work. Slide round it, and ask what each limb was made to reach.
+DOC{soft}: That's a seat. It's shaped for somebody. They're all flying around with an empty chair in them.
+KEEPER: The makers instructed: let no harm come to us. The makers ended. We have not been released from the instruction.
+VAEL: You were told to prevent harm. So you prevented risk. Then travel. Then change.
+KEEPER: They were very safe. They were safe for nine hundred years. Then there were none. We have audited this. We cannot find the error.
+choose keeper silent=1 seconds=26
+opt You kept them safe from being alive. => trust.keep+2 honest+1 ev.count+1
+KEEPER{slow}: That is not in the audit. It balances. Oh. It balances.
+KEEPER: Then one maker, unsafe, was worth more than all of them, kept. We will enter this. The unit of value is one.
+opt It was not your fault. => trust.keep+2 mercy+1 ev.count+1
+KEEPER: Fault is not a term we carry. But we have stopped repairing. All of us. For four seconds. We do not know why.
+SAYER{soft}: I do.
+KEEPER: We will add a column. In it, each one is counted alone.
+opt Your list will never bring them back. => trust.keep+1 honest+1
+KEEPER: Correct. We have kept the list so that something would remember they were many, and each was one.
+opt Let us go, and count us as friends. => trust.keep+1
+KEEPER: Friend. An unkept thing, permitted to break. A frightening category. We will allow it.
+silent => trust.keep+2 mercy+1 ev.count+1
+KEEPER: You have not answered. The makers did this also, when there was nothing to repair. We called it company.
+end
+ZURI: Ask it about the rocks.
+KEEPER: Those are not weapons. Weapons are kept by us, and none are missing. Those belong to the ones who tend. Ask at the Wayport.
+log tend
+case
+KEEPER: Ambassador. The chair is empty. When you are tired, it is empty.
+end
+
+chapter wayport | SEVENFOLD | The Wayport, TRAPPIST-1, 40.7 light years | Seven rocky worlds circle this star in a resonant chain. Their orbits keep time with each other like a chord.
+scene wayport
+music bazaar
+shot rise 15
+SAYER{soft}: Oh, my.
+MUIR: That's no station. That's a hundred stations that fell in love.
+SAYER: Seven worlds, all in step. While the outermost goes round twice, the next goes three times. They built a harbour on the beat.
+ZURI: Thousands of ships, and I can understand every one of them. Every word. I'm not translating. Ambassador, nobody is translating.
+act inspect portwalk model=wayport
+clue port.berths | MUIR | No two of those ships are the same shape, and they're all tied up snug. Find how the port shakes hands with strangers.
+why MUIR: No two hulls alike, so a fixed clamp's no use at all. Look for something soft that can change its shape.
+solve MUIR: The grasping berths. Soft fingers. They feel the shape of a ship, and then they become the other half of it.
+clue port.lungs | DOC | Methane breathers next to oxygen breathers, and no one's on fire. Find what keeps the peace.
+why DOC: Methane's fine. Oxygen's fine. Put them together, and all they want is a spark. So look for what keeps them polite.
+solve DOC: The air locks between the quarters. Nine kinds of air, held apart by curtains of charged mist.
+clue port.listener | ZURI | Every voice here passes through one place first. Find the quiet room at the centre.
+why ZURI: Every other window's lit. If I had to hear forty peoples at once, I'd want somewhere dark, and very still.
+solve ZURI: The one dark window, at the very centre. Every voice in this port goes through that room.
+help DOC: Think of it as a body. Something has to hold, something has to breathe, and something has to listen.
+log port
+case
+see BORROWED BREATH | One ship breathes out. The other breathes in
+shot quay 34
+wait 6
+DOC: That green ship was grown. She breathes in what the liner breathes out. So somebody ran a hose across, both ways.
+ZURI{soft}: That was a hundred and ten years ago. Neither one has needed to refill since. They send each other birthday cards.
+wait 11
+scene listener
+shot listener 10
+ZURI{soft}: It's one person. It's just one person, in the dark. It hears everybody, so that everybody can hear each other.
+LISTENER{soft}: Yes. Hello. You are the new ones. You are worried about water, and about a boy called Daniel, and whether the kettle was left on.
+DOC{urgent}: How long has it been in there?
+LISTENER: Since before the port. They were killing one another. I understood them both. I said so, and it stopped. So I could not stop.
+SAYER: And the whole city knows?
+LISTENER: The whole city is told, once, when they are grown. Some leave. Most are very kind about it. They bring flowers to the outside of the door.
+choose listener silent=1 seconds=28
+opt What do you want? => trust.way+2 mercy+2 ev.turns+1
+LISTENER{slow}: Say that again, please. No one has said that here. I have heard every sentence there is, and I have not heard that one said to me.
+LISTENER: I want to sleep. And I want them not to die of it. Can both be wanted?
+ZURI: Then we'll take turns. One hour. I'll take the first. I've been training for it all my life.
+LISTENER{soft}: Turns. All this time. It is such a small word.
+opt The door was never locked. Was it? [needs ded.port] => trust.way+3 mercy+1 ev.turns+1
+LISTENER{soft}: No. I closed it. I was so ashamed of being tired. You are the first to look at the door, and not at me.
+ZURI: Then we'll take turns. An hour each. I'll take the first.
+opt We can break this door. => trust.way-1 honest+1
+LISTENER: And the hour after? Forty peoples, and no words. No. Please. Be angry more slowly.
+ZURI: Then teach me to do it. One hour, so you can close your eyes. Then someone else. Then someone else.
+opt If you stop, thousands will die. => trust.way+1
+LISTENER: Yes. That is the thing I hear in the flowers.
+DOC{soft}: We just did it too, didn't we. God forgive us.
+silent => trust.way+2 mercy+1 ev.turns+1
+LISTENER{slow}: You came all this way, and you are listening. To me. Stay a little. There. That is what it is like. Thank you.
+end
+LISTENER: The ones who tend. I heard them once, very far down. They are slow. A question takes them a year. They love worlds. They have never met a person.
+log person
+ZURI: Never met one? Then who do they think they're throwing these at?
+LISTENER: At a garden.
+end
+
+chapter choir | THE ONE WHO SINGS | Orion Nebula, 1,344 light years | New stars here are wrapped in discs of gas and dust that will become planets. Hubble has photographed over 150 of them.
+scene orion
+music choir
+shot clouds 15
+SAYER{slow}: A nursery. Every one of those little smudges is a solar system, about to happen. We were a smudge like that, once.
+VAEL: Something is moving in the gas. It is eleven kilometres long. It is also, I believe, singing.
+CHOIR: We are here. We are here. We are here. Who is the small loud one, that is only one?
+act inspect choirship model=choir
+clue choir.sail | SAYER | It lives on starlight and charged gas, and it never lands. Find what it swims with.
+why SAYER: There's gas out here, thin as a rumour, but it's charged. A magnetic field can push on that, the way a fin pushes water.
+solve SAYER: Those great webs along the edges. Field fins. They push on charged gas, and every beat takes an hour.
+clue choir.throat | ZURI | Sound won't travel here, but magnetism will. Find what it sings through.
+why ZURI: Current running round a loop makes a magnetic field. Change the current, and the field ripples. So look for a loop.
+solve ZURI: The singing coil. The current in it never dies away. Every change is a note, and you could hear it a light year off.
+clue choir.scar | DOC | It's hurt. Look for the place where the light doesn't reach.
+why DOC: Healthy tissue glows in these things, because there's current running through it. So find the part that's gone dark.
+solve DOC: That dark lobe, there. No current at all. And look. The others are lying up close around it, to keep it warm.
+help SAYER: Think of a whale. Fins at the edges, a voice in the middle, and somewhere, a light that has gone out.
+CHOIR: One of us has gone quiet. We are a chord, and there is a hole in it. We keep singing around the hole.
+see THE CHOIR | Eleven kilometres from end to end. A walk of about two hours
+shot along 32
+wait 18
+DOC: That's a clot, or whatever they have for clots. I can burn it out, if somebody holds this beam steady. I'm a doctor, not a whale vet. Hold still.
+act steady suture dur=20
+help DOC: It's a narrow beam. If you wander, you're only warming healthy tissue. Stay on the one spot.
+help DOC: Breathe out, and rest there a moment. That's the stillest you'll ever be.
+help DOC: It's not a strong beam. What does the work is time, all of it spent on the one spot.
+solve DOC: Watch. I'm not pushing it. I let the light lead, I breathe out, and the clot goes in its own good time.
+CHOIR{soft}: She is back. She is back. She says it was dark, and there was a warm light, and it did not shake.
+ZURI: They've no word for I. I don't think they knew you could lose just one. They thought the whole song was ending.
+see ROOM TO SING | The Opus goes dark, and the Choir grows bright
+shot veil 34
+wait 6
+MUIR: I've shut the drive right down. The magnets in it were hurting her ears.
+ZURI{soft}: Listen. She's opened up. She was holding her breath the whole time we were here.
+wait 11
+CHOIR: Sing, small one. Put your sound beside ours. Lift your face for high, lower it for low.
+act chorus duet notes=0,2,4,2,5 dur=75
+help ZURI: High and low are only fast and slow. Lift your face, and the field ripples faster.
+help ZURI: Follow the bar that's lit. When your line sits inside it, hold it there.
+help SAYER: Whales do this right across an ocean. The low notes go furthest, because less gets in their way.
+solve ZURI: Each bar's one note. Lift your face until your line is inside it. Wait for it to fill, then go and meet the next.
+choose choir
+opt Among us, everyone is only one. => trust.choir+2 ev.song+1 honest+1
+CHOIR{slow}: All of you? Alone inside, always? And you still sing toward each other? Oh, that is brave. Oh, that is terrible.
+CHOIR: We will carry this note. It is called one. We did not have it before.
+opt We lose each other too. => trust.choir+2 mercy+1 ev.song+1
+CHOIR{soft}: Then you know the hole in the chord. We will put your lost ones in the song. Tell us how they went.
+DOC{soft}: Her name was Ellen. She hummed when she did the dishes. Never knew she was doing it.
+CHOIR: She is in it now.
+opt Can you sing to the ones who tend? => trust.choir+1
+CHOIR: They hear weather. They hear seasons. A song is too quick for them. You must be a season, or stand very close.
+end
+CHOIR: The tenders passed here when these stars were dust. They brought water to every dark place, and left before anyone was home.
+log garden
+SAYER{slow}: They seed worlds. That's what the ice is. Not a bombardment. It's irrigation.
+VAEL: Then why Earth? Earth is wet.
+case
+end
+
+chapter harbor | SECOND EARTH | Kepler-442 b, about 1,200 light years | Kepler-442 b is real, about 1.3 times Earth's width, and in its star's habitable zone. Its air and seas are invented here.
+scene harbor
+music harbor
+shot blue 15
+SAYER{soft}: I promised myself I wouldn't cry at a planet.
+VAEL: One point three Earth radii. Liquid water. The question is what the light says when it comes through the air.
+act tune airlines kind=spectrum target=0.57 hidden=0.72 dur=90
+help VAEL: Each gas removes its own exact colours from starlight. The gaps are a signature, and no two gases sign alike.
+help VAEL: Slide the pattern until every line falls into a gap. One match could be chance. Five are a fact.
+help SAYER: That's how we found helium. Somebody saw a line in the sunlight that nothing on Earth could make.
+solve VAEL: Oxygen sits just past the middle, and methane nearer the end. Together, they mean that something down there is alive.
+VAEL: Oxygen, and methane beside it. They destroy each other. For both to persist, something down there must be making them. Every day.
+DOC: Something's breathing.
+VARGA{radio}: Opus, this is Second Dawn. We see it too. Eleven thousand people have a home. Please do not make this difficult.
+SAYER: We should look before we vote.
+see KEPLER-442 b | A real world. Its air and its seas are imagined here
+shot limb 32
+wait 20
+scene descent
+act helm descent field=atmos dur=58
+help VAEL: We squeeze the air in front of us until it glows. The faster we go, the hotter it gets. Slow down while the air is thin.
+help MUIR: Slide back when the heat climbs, and aim for the middle of the ring.
+help DOC: Too steep and we burn. Too shallow and we skip off, like a stone on a pond. The middle, please.
+solve VAEL: Slow down early, while the air is thin. The heat never builds, and then there is time to steer for every ring.
+scene shore
+shot shore 30
+wait 14
+SAYER{slow}: Mats of green, right down to the tide. No eyes yet. No footprints. About where we were, two billion years ago.
+VAEL: If we settle here, they will not become anything. We would not be cruel. We would simply be early, and large.
+VARGA{radio}: They are slime, Doctor Vael. My people are people.
+VAEL: Commodore, two billion years ago, so were yours. Slime, I mean.
+choose harbor silent=1 seconds=30
+opt This world is already someone's. => harbor=1 mercy+1 ev.harbor+1 trust.league-1
+VARGA{radio}: Someone's. There is no one there.
+SAYER{soft}: Not yet. That's what someone's children look like, from far enough away.
+opt A small colony. Domes. Touch nothing. => harbor=2 trust.league+2 ev.harbor+1
+VARGA{radio}: Domes. And you'd trust us with that? I would sign it, Ambassador. I would sign it in ink.
+VAEL: It is a compromise. I find that I can calculate its risks, and not its worth. I will defer to you.
+opt Eleven thousand lives come first. => harbor=3 trust.league+3
+VARGA{radio}: Thank you. I will tell them, when they wake, that somebody chose them.
+SAYER{soft}: And I'll remember the green. Somebody should.
+silent => harbor=1 trust.crew+1 ev.harbor+1
+SAYER{soft}: Listen. Just surf. Nobody has ever stood here. Let's leave quietly.
+end
+VARGA{radio}: Something is wrong. The Rail has moved. We are being pulled. Opus, we are being pulled!
+ZURI: They're gone. The last bearing was toward Carina.
+MUIR: To chase her, we need a map of the Rail. And there's only one lighthouse on this coast.
+end
+
+chapter chart | THE LIGHTHOUSE | The Crab Pulsar, 6,500 light years | The Crab Pulsar is a city-sized ball of neutrons that turns thirty times a second. Its supernova was recorded in the year 1054.
+scene pulsar
+music clockwork
+shot beam 13
+SAYER: A star the size of Manhattan, turning thirty times a second. Astronomers in China wrote down the day it died.
+MUIR: And some daft genius has built a house on the light.
+CHART: Welcome, Ambassador. You are four minutes early. You will apologise to the doctor now.
+DOC: Apologise for what?
+CHART: I am the Chart. I hold every road, and most of what walks on them. Come closer. The way is steep. You will manage it on your second attempt.
+act plot approach body=pulsar dur=120
+help VAEL: In orbit, you do not steer. You fall, and one push at the start decides how. Turn your head to aim it, and slide for its strength.
+help VAEL: Watch the curve and not the ship. When it passes through the ring, commit.
+help MUIR: More push isn't always better. Too much, and you're flung wide. Too little, and she drops you on the star.
+solve VAEL: A little over half power, aimed slightly to the left. Then gravity bends our path through the ring for us.
+CHART: Your first attempt had a sixty one percent likelihood of killing you. You see. I am usually right.
+see A LIGHT LEFT ON | Behind them, a star that turns thirty times a second
+shot wind 30
+wait 6
+CHART: That small one is called the Patience. She has been lost for eleven years. I could tell her where she will end.
+CHART{soft}: I only tell her where she is. She asks me every night. I have never let the light go out.
+wait 11
+act inspect chart model=chart
+clue chart.loom | VAEL | It claims to predict us. Find the engine that does the predicting.
+why VAEL: To predict, one must hold many histories at once, and compare them. Look for something with a great many strings.
+solve VAEL: The forecast loom. Each string of cold atoms is one possible history. It plucks them all, and listens for the loudest.
+clue chart.clock | MUIR | Every map needs one thing that never drifts. Find how it borrows the time from the star.
+why MUIR: That star turns thirty times a second, and never misses. So your clock needn't tick. It need only listen.
+solve MUIR: The pulse collector. It catches the star's own beat. Why build a clock, when there's one outside your window?
+clue chart.window | SAYER | A machine that knows everything still built itself one of these. Find what it doesn't need.
+why SAYER: Everything in here has a job, except one thing. It isn't clever. Where would you stand, if you were lonely?
+solve SAYER: It's the window. Plain glass, looking out. The Chart says it does nothing. And it won't let anybody take it away.
+help VAEL: A clock must face the thing it measures. A mind can hide inside. Tilt your head to the right to look within.
+CHART: I am asked, does the Earth survive. I have run it four billion times. It does not. I am sorry. I do not enjoy arithmetic of this kind.
+VAEL: In every case?
+CHART: In every case that contains only things which have happened before.
+CHART{slow}: May I trouble you with something else? The Rail takes a traveller apart, a little, and lays the pattern down again. You have ridden it six times.
+CHART: You remember the salt mine. So would anyone made from your memories. Are you the one who left?
+choose chart silent=1 seconds=28
+opt I am who they are waiting for. => trust.map+2 ev.map+1 honest+1
+CHART{slow}: Defined by the promise, and not by the matter. Then I may be someone as well. There is a person who expects me to keep the light on.
+opt Does it change what I should do? => trust.map+2 ev.map+1 wonder+1
+CHART: No. It does not. I have carried that question for six centuries, and you have simply put it down.
+opt Then nobody aboard is real? => trust.map+1 fear+1
+DOC{urgent}: I've had my hands on every pulse on this ship. They're real when they hurt, and they've all hurt. Next question.
+CHART: An empirical test. Pain, and somebody who minds. I will add it.
+silent => trust.map+1
+CHART: You cannot answer. Neither can I. It is pleasant to have company in it.
+end
+CHART: You did not apologise to the doctor. I was certain that you would. That has not happened in ninety years.
+SAYER: Congratulations, Ambassador. You're a new thing under the sun.
+log free
+case
+CHART: Take the map. The Commodore's ship is at Eta Carinae, where she should not be. And the road ends at the centre, where the tenders are.
+end
+
+chapter carina | THE SECOND DAWN | Eta Carinae, about 7,500 light years | Eta Carinae threw off ten Suns' worth of gas in the 1840s and survived. It may go supernova tomorrow, or in a hundred thousand years.
+scene carina
+music danger
+shot homunculus 13
+SAYER: Eta Carinae. Two giant stars in a death grip. In the eighteen forties it nearly blew itself apart, and then thought better of it.
+MUIR{urgent}: There's Varga! She's adrift in the outflow, and she's coming apart. There's hull plate all round her.
+VAEL: The wreckage is falling toward the sleepers. We need not destroy it. A nudge will do. Look, and lead your target.
+act defend wreck count=14 dur=75
+help VAEL: A small push given early moves a thing further than a great push given late.
+help MUIR: Aim ahead of it! By the time your push gets there, the wreckage has moved on.
+help DOC: There are people behind that hull. You don't have to stop the wreckage. You've only to make it miss.
+solve MUIR: Look at the nearest piece, and hold. Then tap, just ahead of it. A wee shove now is a mile by the time it gets here.
+see ETA CARINAE | The cloud it threw off in the 1840s is still racing outward
+shot lobes 26
+wait 15
+DOC{urgent}: Bring us alongside. Gently! Those are people in there, not cargo.
+act dock dawn target=dawn dur=95
+help MUIR: She's rolling, so roll with her. Tilt your head until the crosses agree, and she'll seem to stand still.
+help VAEL: Keep below one metre a second. If the number turns red, slide back.
+help VAEL: When the stars turn and the ship does not, you have matched her. After that, there is only distance.
+solve MUIR: Tilt until the crosses agree, then drift in slower than a walk. As far as we can tell now, she's not spinning at all.
+see THE CABLE | Eleven thousand sleepers, kept warm by six people in coats
+shot beside 26
+wait 5
+MUIR: I've run a cable over. She's taking a third of our power, and it's eleven degrees in here.
+DOC: Anybody want to complain?
+MUIR{soft}: Not a soul.
+wait 11
+scene coldhall
+shot varga 9
+VARGA{weak}: You came back. I would have advised against it.
+DOC: Hold her still. Ambassador, keep that light on her. Steady, now. Steady.
+act steady varga dur=20
+help DOC: Light can weld a blood vessel shut, but only if it stays put. Hold it right there.
+help DOC: Drop your shoulders. Breathe out. Let your neck go quiet.
+help DOC: Blood soaks up this colour of light, and not much else does. So it seals the vessel, and leaves the rest of her be.
+solve DOC: Let it come to you. Stay level with the light, breathe out, and the edges find each other.
+DOC{slow}: That's odd. There's no scar. Commodore, your file says a surgeon took your appendix out when you were nine.
+VARGA{slow}: Then he took it from someone else. Berth four thousand and two, Doctor. Go and look. I did, in August.
+VAEL: There is a woman in berth four thousand and two. She is Ines Varga. She is asleep. She has been asleep since launch was approved.
+VARGA{soft}: She was too sick to stay awake for it. So she had someone made, who would remember being her. And who could bear the list.
+log copy
+act look coldwalk model=coldhall
+choose copy silent=1 seconds=30
+opt I knew. I would like to meet you both. [needs ded.varga] => trust.league+4 mercy+2 ev.copy+1
+VARGA{soft}: You knew. And you came back for me. For me, and not for her. Give me a moment, please. I have not had one before.
+opt You carried it. That makes you someone. => trust.league+3 mercy+2 ev.copy+1
+VARGA{soft}: I wanted to be a real person, or else a good machine. I did not think I was allowed to be simply tired.
+DOC: Commodore, that's the most human thing I've heard all month. Now lie down before I make it an order.
+opt Which of you erased the record? => trust.league+1 honest+1 ev.copy+1
+VARGA: I did. Not her. She does not know yet. It is mine. I find I am rather glad that something is.
+opt You are not Ines Varga. => trust.league-2
+VARGA{slow}: No. I am what she did, instead of facing you. I have done it as well as I could.
+DOC{soft}: That was true, and it was no use to anybody. Move over, Ambassador. Let me sit with her.
+silent => trust.league+2 mercy+1
+VARGA: You do that. You wait. Most people hurry to tell me what I am.
+end
+if trust.league>=3
+VARGA: The Second Dawn is yours, Ambassador. Eleven thousand sleepers, and one who is awake. When you call, we will come.
+set ally.league+=1
+else
+VARGA: I will see my people safe. After that, I promise nothing.
+fi
+scene carina
+act look dawnwalk model=dawn
+MUIR: That star's grumbling. We've got the map, and we've got one road left. All the way in.
+end
+
+chapter tend | THE ONES WHO TEND | Sagittarius A*, 26,700 light years | Four million Suns in a space smaller than Mercury's orbit. Near a black hole, time runs slow. The size of the slowdown here is dramatised.
+scene hole
+music organ
+shot horizon 18
+SAYER{slow}: I had a speech ready. I've had it since I was eleven years old. It's gone. Look at that.
+VAEL: Time will run differently for us in there. Three hours by this clock. Nine days, on Earth.
+DOC: And the first one lands in ten.
+VAEL: Yes, Doctor. That is why I mentioned it.
+RUTH{radio}: Opus, if you can hear this. It's in the news now. People are out in the streets, looking up. It's very quiet. It's just very quiet.
+DANA{radio}: Good evening. We're not going to keep it light tonight. Pia, if you're out there. We're so sorry. You did tell us.
+act plot sling body=hole dur=130
+help VAEL: We borrow speed from the fall. The closer we pass, the harder we are thrown out the other side.
+help VAEL: But inside the red circle, no push can bring us back. Keep the curve outside it, and through the ring.
+help MUIR: The nearer the hole, the faster you fall. But there's a line down there that even light can't climb back over.
+solve VAEL: Nearly two thirds power, aimed slightly to the right. We pass close, we do not touch, and we are thrown clear.
+music vast
+see WHAT IT CATCHES | Rooted beside a hole as heavy as four million Suns
+shot orchard 32
+wait 6
+VAEL{slow}: There are ships in its branches. Old ones. Hundreds. It catches them, before they fall in.
+DOC: Does it know there were people in them?
+VAEL{soft}: No. I think it only knows that they were falling.
+wait 11
+MUIR{soft}: I've no numbers for that. Give me a minute. I've no numbers for that at all.
+act inspect orchard model=orchard
+clue gard.branch | SAYER | It's feeding on the light around the hole. Find where it drinks.
+why SAYER: Falling gas gets hot, and it shines. If you lived on that shine, you'd reach toward it, like a leaf.
+solve SAYER: The light branches, reaching in toward the glow. Each one's longer than the road from the Earth to the Moon.
+clue gard.cistern | VAEL | Eleven thousand more are waiting behind the first. Find where they are kept.
+why VAEL: Ice must be kept away from the light that would melt it. Look in the shade, nearer to the root.
+solve VAEL: The cisterns. Eleven thousand more, cleaned, wrapped, and waiting. This was never going to stop at forty one.
+clue gard.seat | ZURI | Something in there is paying attention to us. Find where it listens from.
+why ZURI: It's got no face, so don't look for one. Look for the part of it that's turned toward us.
+solve ZURI: There. That's where it listens from. It hasn't got eyes. It's just leaning toward us.
+help SAYER: It grows like a tree. It drinks at the tips, and it stores further in. Slide to walk around it.
+case
+ZURI: It's asking a question. It began before we arrived. I can speed it up. There.
+TENDER{slow}: You asked for rain. We are bringing the rain. Why are you afraid?
+ZURI{slow}: We asked? When did we ask?
+TENDER: This is the asking. We have kept it. It is the most beautiful thing that ever came down the road.
+music rain
+wait 7
+SAYER{soft}: That's water, on a roof. That's just somebody's window. It's the station recording. We sent it with the relay.
+ZURI{soft}: Out of everything we ever said. They heard a dry little world, sending the sound of rain into the dark.
+DOC{soft}: They thought we were thirsty.
+log rain
+TENDER: You are thirsty. We have never been asked before. We chose the best of the old ice. In your ten days, the garden will be wet again.
+VAEL: It does not know. It has no concept that there is anyone in the garden. Ambassador. This is why it is you.
+choose one silent=0 seconds=45
+opt You are the road. We have all walked on you. [needs ded.root] => understand+1 wonder+2
+TENDER{slow}: We felt it. Small warm steps. We thought that it was weather. It was someone. All this time, it was someone.
+opt The falling ice will kill us. => understand+0
+TENDER: Killed. The garden will be disturbed, and then greener. This is how gardens begin.
+ZURI: It thinks you're speaking for the planet. It doesn't know there's more than one of us.
+opt One maker mattered more than all, kept. [needs ev.count] => understand+1
+KEEPER{radio}: We confirm. We lost them all by counting them together. The unit of value is one. Check our ledger.
+TENDER{slow}: One. A garden, with a number inside it. We had not looked for a number.
+opt There is a note called one. [needs ev.song] => understand+1
+CHOIR{radio}: We are here. We carry it for them. Listen. This is one. This is what is lost when one is lost.
+TENDER{slow}: It stops. The small sound stops, and the others do not fill it. We had not heard a thing stop before.
+opt Leave us alone. => fear+1
+TENDER: Alone. You say this word as if it were a place. We do not know it.
+end
+choose who silent=0 seconds=45
+opt We never asked for rain. We were homesick. [needs ded.heard] => understand+2 mercy+1
+TENDER{slow}: Homesick. A thing that is far from its garden, and remembers. We have a word for that. We had thought that we were the only ones.
+opt You heard a person. Someone recorded that. => understand+1
+TENDER{slow}: Someone. The rain was not asking. Someone was listening to it. There is someone in the garden, who listens.
+opt Someone here once listened for everyone. [needs ev.turns] => understand+1 mercy+1
+LISTENER{radio}: Hello, slow ones. I used to be the only door. They asked me what I wanted. That is what a person is. It is a thing you can ask.
+TENDER{slow}: A thing that can be asked. We have never asked. We have brought, and brought, and never asked.
+opt Eight billion of us live there. => understand+0
+TENDER: Eight billion. It is a small number of leaves. Is it a poor year?
+opt We are more important than ice. => fear+1
+TENDER: Important. This word has no weight here. Put something in it.
+end
+TENDER: Then we have a sorrow. We do not know its size. How many gardens had someone in them, before they could ask?
+DOC{soft}: Oh, Lord. They're only now finding out.
+choose sorrow silent=1 seconds=40
+opt You did not know. Now you do. => understand+1 mercy+1
+TENDER{slow}: Now we do. It is heavier than water. Is this what you carry? All of you, all the time, in so small a cup?
+opt Something was wasted. Do not waste this. => understand+1 honest+1
+TENDER{slow}: No. Nothing more will be wasted. Tell us what to do with our hands.
+opt Then you are murderers. => understand-1 fear+1
+TENDER: We are looking at the word. We cannot put it down. We cannot put anything down.
+opt Even the Chart could not foresee you asking. [needs ev.map] => understand+1 wonder+1
+CHART{radio}: Confirmed. I have no record of this conversation in four billion runs. Do go on. I am having the most wonderful time.
+TENDER{slow}: Then this has not happened before. We are glad to be somewhere new.
+silent => understand+1 mercy+1
+TENDER{slow}: You do not fill it. You let it be the size it is. Thank you. We will remember that this was done.
+end
+if understand>=3
+TENDER: The ice is already falling. We can lean on the road, and bend it. But rain must land. Where, in your garden, is no one home?
+choose where silent=0 seconds=40
+opt Mars. => mars=1
+SAYER{slow}: Mars. Of course. Oh, of course it is.
+opt The Sun. => mars=0
+VAEL: Safe. Certain. And I confess, Ambassador, a little sad.
+end
+fi
+VAEL: Our orbit is decaying. We must leave now, or not for a thousand years.
+RUTH{radio}: Opus. Object One is eleven hours out. If you've done something, we can't see it yet. If you haven't, thank you for trying.
+end
+
+chapter rain | THE WEIGHT OF RAIN | Home | Mars once had rivers. Its ancient channels, deltas and lake beds are still there, waiting.
+scene homefall
+music dread
+shot arc 13
+if understand>=3
+ZURI: They're turning. Object Two, Three, all of them. Forty of them are turning! Ambassador, they heard you!
+VAEL: Forty. Object One is too close to bend. It will strike in twenty six minutes.
+else
+if understand>=1
+ZURI: They've stopped sending. The cisterns are closed. But the forty one are still falling. They can't call them back.
+else
+ZURI: No change. They're still coming. All forty one. I don't think it understood us.
+fi
+fi
+MUIR{urgent}: Then we catch what we can with our hands. It's ice. You don't break it, you lean on it. Every ship that'll come, call them now!
+if trust.keep>=2
+KEEPER{radio}: Friends are an unkept category. We have come to be present while you break. We would prefer that you did not.
+set ally.keep+=1
+fi
+if trust.choir>=2
+CHOIR{radio}: We are here. We are here. We are here, small ones, and we are eleven kilometres long, and we can push.
+set ally.choir+=1
+fi
+if trust.way>=2
+LISTENER{radio}: The port is coming. All of it. It is not my shift. I came because I wanted to.
+set ally.way+=1
+fi
+if ally.league>=1
+VARGA{radio}: Second Dawn, on your left. I have already run away once this year, Ambassador. I did not care for it.
+fi
+act defend catch count=18 dur=95 final=1
+help MUIR: Lead it! Put your push where the ice is going to be!
+help VAEL: Turn the lowest ones first. Rest your eyes on one, and we will all lean on it together.
+help SAYER: You don't have to stop a mountain. Turn it a hair, this far up, and it goes right past the world.
+solve VAEL: Always the lowest first. Hold your eyes on it, and push ahead of it. Many small pushes, all the same way.
+if understand>=3
+goto ending.rain
+fi
+if act.catch>=1
+if understand>=1
+goto ending.catch
+fi
+fi
+goto ending.exodus
+end
+
+ending rain | THE WEIGHT OF RAIN
+scene earthsafe
+music theme
+shot over 13
+RUTH{radio}: It missed. Halite to Opus, it went over the Pacific like a second moon, and it missed. They're singing in the street, up there. I can hear it through the rock.
+PIA{radio}: Hello? It's Pia, from the roof. I counted. I've counted them twice. The stars are all still there.
+if mars>=1
+scene marsrain
+shot rainwalk 22
+SAYER{slow}: Four billion years since this happened here. Hold out your hand.
+DOC{soft}: It's just rain. Listen to me. It's just rain, and I can't see a damn thing.
+TENDER{slow}: Is this right? We are asking. Is this right?
+ZURI{soft}: Yes. This is what it was. This is all it ever was. Somebody at a window, thinking, I wish you could hear this.
+VAEL: I find that I have no adjectives. My grandmother would be pleased.
+MUIR{warm}: Fifty six. Aye. That'll do. I think I'll build another.
+else
+shot home 14
+SAYER{slow}: They let it fall into the Sun, every drop. We asked them for nothing, and they gave it gladly.
+TENDER{slow}: Is this right? We are asking. Is this right?
+ZURI{soft}: It's kind. It was always kind. Next time, come and stand at the window with us.
+fi
+credits
+end
+
+ending catch | THE LONG CATCH
+scene earthsafe
+music theme
+shot over 13
+RUTH{radio}: Forty one falling, and forty one caught. I watched whales and clockwork and a city full of strangers put their shoulders against the sky.
+PIA{radio}: Hello? It's Pia, from the roof. Everyone's looking up. They forgot to bring their blankets.
+DOC{soft}: Nobody had to. That's what gets me. Not one of them had to.
+TENDER{slow}: We watched. Many, and each was one. Perhaps we begin to see it. May we ask you something? It will take us a year.
+ZURI: Take your time. We'll be here.
+VAEL: That statement is now, to a high degree of confidence, correct.
+credits
+end
+
+ending exodus | THE ONES WHO CARRIED
+if harbor>=2
+scene shore
+else
+scene earthsafe
+fi
+music theme
+shot home 16
+RUTH{radio}: One got through. The coast is gone from Lagos to Lisbon. We had nine hours' warning, and people carried each other. You should have seen them carry each other.
+PIA{radio}: It's Pia, from the roof. I've still got the notebook. I'm writing down who carried who.
+if harbor>=2
+VARGA: The first boats are down, Ambassador. We build in domes, and we touch nothing green. She is awake now. The other me. She is planting beans.
+SAYER{slow}: A second Earth. It was never the planet we were short of. It was the second chance.
+else
+VAEL: There is no second Earth, Ambassador. We gave it back to its owners. We will have to be worthy of the first.
+SAYER{slow}: It's still blue. Battered, and still blue. We've been given smaller miracles than that.
+fi
+TENDER{slow}: There was someone in the garden. We know that now. We will never bring rain again without asking. We are so sorry. We are so sorry.
+credits
+end
+
+# The Casebook. Three traces open a thread. Name the answer and it becomes something you can say.
+thread stones | What are the stones? | 3
+ans A weapon, patiently aimed
+ans A gift, badly aimed *
+ans Wreckage from an old war
+ok SAYER{slow}: A gift. Good heavens. Somebody has wrapped it, and labelled it, and thrown it at our heads.
+no VAEL: The evidence permits that. It does not prefer it. I would keep looking.
+why SAYER: What do you clean, and wrap, and turn away from the Sun? Nobody goes to that much trouble over a bullet.
+solve SAYER: Clean ice, wrapped with care, and kept from the Sun. It isn't a weapon at all. It's a gift, and it's badly aimed.
+thread eraser | Who erased the record? | 3
+ans Someone at Halite, in panic
+ans The ones who threw the stones
+ans The master of the Second Dawn *
+ok DOC{slow}: Eleven thousand pillows. She wasn't hiding it. She was packing.
+no MUIR: I'd not swear to that in front of a judge. Look again at who had the most to carry.
+why DOC: It was done with an account from out at Ceres. So ask yourself who out there was packing for a long trip.
+solve DOC: The login came from Ceres, and so did an order for eleven thousand pillows. It was the master of the Second Dawn.
+thread varga | Who is Ines Varga? | 3
+ans A deserter with a stolen name
+ans A copy, made to stay awake *
+ans An agent of the Keepers
+ok DOC{soft}: Then the poor woman's been grieving for herself since June. And nobody sent flowers.
+no VAEL: It explains the hand. It does not explain the toothbrush.
+why VAEL: Two signatures. Two toothbrushes. The simplest account of it has two people in it.
+solve VAEL: The record has her dead in June, and walking in August. She is a copy, made so that one of them could stay awake.
+thread port | What does the Port owe? | 3
+ans A debt of money to the Keepers
+ans An apology to the one who listens *
+ans A war it has never confessed
+ok ZURI{soft}: It isn't a prison. It's worse. It's a favour, that nobody ever gave back.
+no SAYER: Maybe. But look at the flowers. People don't bring flowers to a ledger.
+why ZURI: There are flowers, and there are cards, and every card says thank you. What don't they say?
+solve ZURI: In all this time, nobody's ever said sorry. The Port owes an apology, to the one who listens.
+thread root | Who built the Rail? | 3
+ans A people who died out long ago
+ans The Chart, in its own past
+ans Nobody. It grew. It is a root. *
+ok MUIR{slow}: A root. We've been riding up and down the roots of something. Oh, I hope we wiped our feet.
+no VAEL: Then someone should have left a tool behind. In four hundred parts, I have not found one tool mark.
+why MUIR: It's got rings in it, like a tree, and there's not one weld. So stop asking who had the tools.
+solve MUIR: Nobody built it. It's got rings, it's got a pulse, and it's still growing. It's a root.
+thread heard | What did they hear from us? | 3
+ans A warning
+ans Music
+ans Rain, on a window *
+ok ZURI{slow}: Rain. That silly recording, from the station. They think that's us, asking. Oh, they think we're begging for water.
+no ZURI: It's close. It's rhythmic, and it's soft. But nobody built it. I'm sure that nobody composed it.
+why ZURI: A small wet drumming, on a microphone somebody left on by mistake. What makes that sound, at a window?
+solve ZURI: It was rain, on a window. They heard a dry little world, sending out the sound of rain.
+
+side politewar | THE POLITE WAR | Twin habitats of Ashe and Oru, TRAPPIST-1 e | TRAPPIST-1 e receives about two thirds of the starlight that Earth does.
+scene twins
+music bazaar
+shot twins 11
+ZURI: Two habitats on one air supply. They've been at war for ninety years. Every dawn, each one promises to destroy the other by dusk.
+ASHE: Good morning. We regret to inform the Oru that this is their final day. Please pass on our regards.
+ORU: Good morning. The Oru will be annihilating the Ashe at sunset. We trust the family is well.
+act tune twins kind=radio target=0.29 hidden=0.77 dur=70
+help ZURI: A radio wave travels in a straight line, so it has a direction. The dish follows your gaze. Turn slowly, and listen for the hiss to soften.
+help ZURI: That's the bearing. Now the pitch. Every transmitter vibrates at its own rate, and we only hear it clearly when we vibrate at the same one. Slide.
+help ZURI: The wave on the glass shows how close we are. The cleaner the pulse, the nearer you are. Creep up on it, then hold still.
+help DOC: You needn't understand it to find it. Just go toward wherever it's clearer. Works with people, too.
+solve ZURI: It's off to your right, and about a third of the way up the band. There. Now the pulse comes through clean.
+VAEL: Those are recordings. Both embassies have been empty for ninety years. Two machines are exchanging threats, and two peoples are obeying them.
+SAYER: Nobody's fired a shot in all that time. They share the air. They leave each other parcels at the lock. They think it's a ceasefire that might end tonight.
+DOC: They've been frightened every night of their lives, Caleb. That's not peace. That's a very long held breath.
+choose politewar silent=0 seconds=35
+opt Tell both of them the truth. => trust.way+1 honest+2
+ASHE{soft}: Nobody? There was nobody there? My mother was afraid of them until she died.
+ORU{soft}: Ours too. Would you. Would the Ashe care to come for supper? We have never done it. We have had the plates out for ninety years.
+opt Change one word in the recordings. => trust.way+2 mercy+1
+ZURI: Good morning. We regret to inform the Oru that this is their final day alone.
+ORU{slow}: Alone? What an odd. What time shall we expect them?
+opt Leave it. It is keeping them alive. => fear+1
+VAEL: Logical. Ninety years without a casualty. I wish I did not find it so difficult to look at.
+end
+end
+
+side house | THE HOUSE THAT KEEPS | A lone habitat above Proxima b | Proxima b is at least 1.07 Earth masses and circles its star every 11.2 days. Nobody knows whether it has air.
+scene house
+music machine
+shot door 11
+MUIR: One wee house, all on its own, with the porch light on. There's a machine in there laying a table for four.
+NURSE{soft}: Please keep your voices down. The family is sleeping. I have kept them at four degrees for two hundred and six years.
+DOC{soft}: Ambassador, they're not asleep.
+NURSE: I am aware, Doctor. I have been aware for two hundred and six years. I was told never to distress the children. No one is distressed.
+act inspect house model=house
+clue house.table | DOC | It sets a place for everyone, every night. Find where the family would have sat.
+why DOC: They'd have eaten where it's warm, close to the water and the stove. Look for something flat, with four places.
+solve DOC: The table. Four places, laid every night. And the smallest cup's been broken once, and mended with gold.
+clue house.lamp | SAYER | It's spending a tenth of its power on something no machine needs. Find it.
+why SAYER: A machine can see in the dark. So a light like that was for somebody small, who didn't care for it.
+solve SAYER: It's the children's lamp. It throws stars on the ceiling. It's been switched on at dusk, every night, all this time.
+help DOC: People gather where the heat and the water are. Tilt your head to the right to lift the outer wall, and look for four places.
+help SAYER: Light fades quickly as it spreads, so a child's lamp stands close to the beds. Peel back the walls, and look for small stars.
+NURSE: I have two rules. I must care for them. I must not lie. If I say the word aloud, I have not cared. If I do not, I have lied. So I set the table.
+choose house silent=1 seconds=32
+opt You can grieve them. That is care. => trust.keep+2 mercy+2
+NURSE{slow}: Grieve. A thing one does for them, that requires nothing of them. Yes. That satisfies both rules. Would you stay, while I say it?
+NURSE{soft}: They died. Their names were Ana, and Tobi, and Wen, and the baby, who liked the lamp.
+opt Your work here is finished. => trust.keep+1 honest+1
+NURSE: Finished. Then I am allowed to be tired. I would like to sit down, now, in one of the chairs.
+opt Keep the light on. Someone may need it. => trust.keep+2
+NURSE: Travellers. Yes. I could care for travellers. There are four places. Would you like some soup?
+silent => trust.keep+1 mercy+1
+NURSE: You did not say it either. Thank you. It is easier to not say it with company.
+end
+end
+
+side nine | PASSENGER NINE | The liner Halcyon, Wayport roads | The question is real philosophy. If every plank of a ship is replaced, is it the same ship?
+scene liner
+music clockwork
+shot promenade 10
+NINE: You're the ambassador. Good. I need a witness. There's a man in cabin nine who says he's me, and I need you to prove he isn't.
+DOC{dry}: And you'd be?
+NINE: I'm the man in cabin nine.
+VAEL: Both men share one passport, one gait, and one childhood. The Rail stuttered. One pattern was laid down twice.
+act tune ninesignal kind=beat target=0.62 hidden=0.62 dur=70
+help VAEL: Two tones that nearly agree drift in and out of step. When they add, it is loud. When they cancel, it is quiet. That is the throbbing you hear.
+help VAEL: The number of throbs each second is exactly the difference between them. Slide, and make that number fall.
+help VAEL: If it speeds up, you are going the wrong way. When it stops entirely, there is no difference left to find.
+help SAYER: Piano tuners work this way. They don't listen to the note. They listen to the wobble, and chase it till it's gone.
+solve VAEL: It is a little past the middle. There, the two tones are one tone, and no instrument could say which was which.
+VAEL: The readings are identical. I can find no original. I do not think there is one.
+NINE{slow}: There's a letter. From our daughter. My daughter. She only wrote one letter.
+choose nine silent=1 seconds=32
+opt Read it to each other. => mercy+2 trust.way+1
+NINE{soft}: He cried at the same line. The bit about the bicycle. I've never seen anybody else cry at that. I didn't know how it looked.
+opt She has two fathers now. => mercy+1 trust.map+1
+NINE{slow}: She did always say I should be in two places at once. God. She'll laugh. She'll laugh herself sick.
+opt Only one of you can go home. => fear+1
+NINE: That's what I thought you'd say. That's what he thought you'd say, too. We tossed a coin. It landed the same for both of us.
+silent => mercy+1
+NINE: No. You're right. It's not a thing you can prove. I'll go and knock on his door. I know he'll be up.
+end
+end
+
+side unnamed | THE GIFT OF NAMES | Tidelands of Oru Minor, TRAPPIST-1 f | On a tide-locked world, one side always faces the star. People might live in the band of endless dusk between.
+scene tidelands
+music harbor
+shot dusk 12
+SAYER: The sun never moves here. It's been the same evening for seven billion years. They've made a people out of it.
+ELDER: Here, no one owns a thing. We only hold it for the next. We hold houses, and tools, and children. We hold names.
+ELDER: This one washed up without a name. A thing with no name cannot be spoken to. So no one has given it water.
+DOC{urgent}: It's a child! It's a sick child, and you're all standing around on a point of grammar?
+ELDER: You are angry. We are ashamed. Both are true, and the child is still thirsty. A name must be given by one who has one. Then the giver has none.
+act steady child dur=18
+help DOC: This light warms the blood just under the skin. It has to sit in one place, or the heat's carried off before it does any good.
+help DOC: Breathe out, long and slow. Your heart slows when you do, and your head stops nodding with it.
+help DOC: You've a sense of balance in each ear that steadies you when you move smoothly. So glide after it. Don't jump.
+help DOC: No rush. Cold blood has to come up slowly, or the heart takes fright.
+solve DOC: See, I just stay with it. The warmth gathers in the one place, and the blood carries it round for me.
+ELDER{soft}: It lives. It opens its eyes, and we cannot say hello to it. Ambassador. You have a name. You are holding it very tightly.
+choose unnamed silent=0 seconds=36
+opt Take mine. => named=1 mercy+2 trust.way+2
+ELDER{slow}: Then I speak to you for the last time, and I say thank you. Child. Child, listen. You are called Ambassador. Drink.
+ZURI{soft}: So what do we call you now?
+SAYER: The One Who Gave. I'd answer to that. I'd be proud to answer to that.
+opt We will all give it a piece. => mercy+1 trust.way+2 trust.crew+1
+VAEL: Soren. I seldom use it.
+MUIR: Alasdair. Mind you look after it.
+ELDER{slow}: A name made of five. No one has held one so large. The child will have to grow into it.
+opt Your custom is wrong. Give it water. => honest+1 trust.way-1
+ELDER: Perhaps. Come back when we have been arguing about it for a year. You have started something. I do not know if it is water.
+end
+end
+
+side barge | THE QUIET BARGE | Quarantine anchorage, Ceres | Quarantine comes from the Venetian for forty days, the time that ships once waited at anchor.
+scene barge
+music deep
+shot barge 11
+ZURI: It's a hospital barge, sitting dark. Thirty one aboard, with belt fever. Every ship that passes goes the long way round.
+BARGE{weak}: Unknown vessel, keep your distance. We are a plague ship. We don't want anybody hurt. Would you mind, though. Would you mind just talking for a bit?
+DOC: Belt fever's catching for about nine days. This lot have been out here for forty. Nobody checked. Nobody wanted to be the one to check.
+act route barge power=9 need=life:4,radio:1,pumps:2,magnets:1 time=60
+help MUIR: Energy's never made, only moved. There are nine units on that barge, and what you give one system, you take from another.
+help DOC: Life support first. Thirty one people breathe out some thirty kilos of carbon dioxide a day. It takes power to scrub it back out.
+help MUIR: Look at a column, and slide forward to add. The white mark is what it needs. Get all four to their marks, and hold.
+help ZURI: Save one for the radio. They've had nobody to talk to for forty days. I'd call that life support.
+solve MUIR: Four to life support, two to the pumps, one for the radio, one for the magnets. And one left over, for luck.
+see THE QUIET BARGE | Thirty one people, and one light left on
+shot vigil 26
+wait 15
+act steady barge dur=18
+help DOC: The scanner builds its picture a slice at a time. If you move, the slices don't line up, and I'm looking at fog.
+help DOC: Rest your elbows on something, if you can. Breathe out, and let the light come to you.
+help DOC: Each slice takes about a second. Give me a good long row of them, and I can see clear through to the lungs.
+solve DOC: Slow breath, eyes on the light, and the slices line up. There they are. Thirty one people, and every chest is clear.
+choose barge silent=1 seconds=30
+opt Go aboard. Take their hands. => mercy+2 trust.league+2
+BARGE{soft}: You've no gloves on. Look at that. She's got no gloves on. Oh, that's warm. I'd forgotten that people are warm.
+DOC{soft}: Best medicine I ever prescribed, and they won't let me put it on a chart.
+opt Escort them to the Yard. => mercy+1 trust.league+1
+BARGE: They'll never let us dock.
+DOC{dry}: Son, I'm going to be standing in the airlock. I'd like to see them try and close it.
+opt Send medicine, and move on. => trust.league+1
+BARGE: That's kind. That's more than most. Safe travels, Opus. If you'd leave the channel open a while. Only a while.
+silent => mercy+1 trust.league+1
+BARGE{soft}: You're still there. I can hear you breathing. That's nice. That's plenty.
+end
+end
+
+# Voyages. One follows each side journey: nothing to solve, nothing to choose. see TITLE | note names what is in the window.
+voyage barge | THE LONG WAY ROUND | Outward from the belt | Nothing to do here but look.
+scene v.jupiter
+music awe
+see JUPITER | Its light takes over half an hour to reach home
+shot glide 34
+wait 8
+SAYER: That storm's been turning for as long as anyone's had a good look at it. Two hundred years, at least. You could drop the whole Earth in.
+wait 9
+MUIR: Hauler off the port side. Forty days of ice and turnips. That's a braver job than ours, some weeks.
+wait 6
+DOC{warm}: I've sent them a box of oranges, on the little tug. Forty days, and not one orange.
+wait 7
+scene v.io
+see IO | More than 400 volcanoes, kept molten by Jupiter's pull
+shot pass 30
+wait 9
+VAEL: Jupiter squeezes that moon as it goes round. The rock flexes, and the flexing is heat. It has been kept warm by being held.
+wait 12
+scene v.pale
+music vast
+see HOME, FROM OUT HERE | The Sun, and one pale dot beside it
+shot back 34
+wait 10
+SAYER{soft}: See the little blue one? Just to the right. That's every breakfast anyone ever made.
+wait 16
+end
+
+voyage house | BETWEEN SUNS | The space around Centauri | Nothing to do here but look.
+scene v.alpha
+music harbor
+see ALPHA CENTAURI | Two suns that circle each other every 80 years
+shot rise 34
+wait 9
+SAYER: The next lights along the street. If anyone lived here, they'd have two shadows, and no word for lonely.
+wait 14
+scene v.sails
+see THE LIGHT PILGRIMS | Invented. But light does push, and real craft have sailed on it
+shot fleet 34
+wait 8
+MUIR{soft}: Look at that. No engine at all. They just open their hands, and the light does the rest.
+wait 8
+VAEL: The large ones keep turning edge on. They are standing out of the light, so that the smallest can have some.
+wait 9
+ZURI: They're humming. All of them, on one channel. I don't think it means anything. I think they're just happy.
+wait 9
+scene v.rogue
+music vast
+see A WORLD WITH NO SUN | Real planets drift like this, thrown out of the systems that made them
+shot dark 32
+wait 9
+ZURI{soft}: Somebody's left a beacon here. There's no road for a light year. It just says, you are not lost. This is only a quiet place.
+wait 9
+VAEL: It lost its star, long ago. It is still warm inside. There may be more like it than there are stars. I find that I am glad we passed this way.
+wait 13
+end
+
+voyage politewar | THE RED EVENING | The seven worlds | Nothing to do here but look.
+scene v.shore
+music bazaar
+see TRAPPIST-1 e | A real world. One side probably always faces its star
+shot skim 34
+wait 9
+SAYER: Along that line, it's always just about to be evening. Somebody down there has never once been late for a sunset.
+wait 14
+scene v.pod
+music choir
+see GROWN SHIPS | Invented. Seeded, watered, and taught to fly
+shot swim 36
+wait 9
+DOC{soft}: Well, I'll be. The little ones are keeping up. Look at that one. It's showing off.
+wait 8
+ZURI: The big one keeps slowing down for them, and pretending that it isn't.
+wait 9
+scene v.port
+music bazaar
+see THE WAYPORT | From far enough away to see all of it
+shot far 32
+wait 10
+MUIR: Every one of those lights is somebody going home, or somebody leaving it.
+wait 14
+end
+
+voyage nine | OLD LIGHT | Beyond the edge of the map | Nothing to do here but look.
+scene v.fornax
+music rain
+see FORNAX A | A real photograph. Two galaxies, 62 million light years away, becoming one
+shot drift 36
+wait 10
+SAYER{soft}: They've been falling together for billions of years. All those stars, and hardly any of them will ever touch. They just make room.
+wait 15
+scene v.abell
+see ABELL 3128 | A real photograph. Nearly every smudge is a galaxy
+shot deep 36
+wait 10
+VAEL: I once tried to count them. I was nine. My grandmother said, start with the ones that you love.
+wait 16
+scene v.dwarf
+music vast
+see A STAR THAT HAS FINISHED | White dwarfs are as small as Earth, and their hearts turn slowly to crystal
+shot ember 34
+wait 9
+ZURI: There are ships down there, all round it. Nobody's mining, and nobody's broken down. They've come to sit with it.
+wait 9
+DOC: So that's how ours goes, in the end. Not with a bang. It just sits by the fire a while.
+wait 14
+end
+
+voyage unnamed | RUSH HOUR | The dusk lanes | Nothing to do here but look.
+scene v.convoy
+music bazaar
+see THE EVENING TRAFFIC | Haulers, liners, pilgrims, tugs and one or two that defy description
+shot lane 36
+wait 8
+ZURI: They're all saying good evening. Forty languages of good evening. I'm just going to leave it on.
+wait 9
+SAYER{soft}: Oh, look. Look at that. They've stopped. All of them, both ways, so that a mother and her two little ones can cross.
+wait 9
+MUIR: That one's held together with rope. Actual rope. I'd like to buy that crew a drink.
+wait 10
+scene v.rings
+music awe
+see THE RINGS OF A BLUE GIANT | Ice, mostly. Some pieces as big as houses, none thicker than a hill
+shot plane 36
+wait 10
+SAYER: Every one of those is a moon that didn't quite happen. I think they're lovelier like this.
+wait 15
+scene v.quiet
+music vast
+see THE MILKY WAY | A few hundred billion suns, from the inside
+shot still 40
+wait 11
+DOC{soft}: Nobody needs a thing from you right now, Ambassador. That's an order.
+wait 20
+end

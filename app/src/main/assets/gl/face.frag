@@ -1,0 +1,16 @@
+in vec3 vW,vN,vO,vEn; in vec4 vC; flat in int vMat; layout(location=0) out vec4 o;
+uniform vec3 uEye,uKey,uKeyC,uRimC,uAmb,uGaze; uniform float uHolo,uWet,uLift; uniform sampler2D uMeter;
+void main(){vec3 N=normalize(vN),V=normalize(uEye-vW),L=normalize(uKey);vec3 c=vC.rgb*vC.rgb;float nv=max(dot(N,V),0.);vec3 H=normalize(L+V);vec3 col;
+ if(vMat==15){float por=n3(vO*31.)*.6+n3(vO*63.)*.4;vec3 n=normalize(N+nv(vO*27.)*.16);float nl=dot(n,L);vec3 wrap=clamp((nl+vec3(.38,.18,.12))/(1.+vec3(.38,.18,.12)),0.,1.);c*=.86+.28*por;
+  float sp=pow(max(dot(n,H),0.),22.)*.16+pow(max(dot(n,H),0.),90.)*.16*(1.+uWet*5.);col=c*wrap*uKeyC+sp*uKeyC*step(0.,nl);col+=c*uAmb*(.6+.4*N.y);float r=pow(1.-nv,3.);col+=(c*.9+.03)*uRimC*r*clamp(dot(N,-L)*.5+.7,0.,1.);}
+ else if(vMat==16){vec3 e=normalize(vEn);float a=acos(clamp(dot(e,normalize(uGaze)),-1.,1.));float ir=smoothstep(.56,.52,a),pu=smoothstep(.24,.21,a);vec3 t=cross(normalize(uGaze),vec3(0.,1.,0.));float an=atan(dot(e,t),e.y);float fib=.65+.5*n3(vec3(an*1.4,a*.6,.2));
+  vec3 w=vec3(.60,.55,.52)*(1.-.35*smoothstep(.6,1.4,a));c=mix(w*.72,c*.75*fib+.004,ir);c=mix(c,vec3(.002),pu);c*=1.-.55*smoothstep(.50,.56,a)*smoothstep(.66,.56,a);float nl=clamp((dot(N,L)+.3)/1.3,0.,1.);col=c*nl*uKeyC*.8+c*uAmb*.9+pow(max(dot(N,H),0.),260.)*uKeyC*2.2+c*uRimC*.1;}
+ else if(vMat==17){float k=vC.a;float s=n3(vec3(vO.x*34.,vO.y*8.,vO.z*34.));if(k>.01&&(s<.30+.34*k||k>.62&&nv<.30))discard;s=s*.9+.4*n3(vec3(vO.x*70.,vO.y*14.,vO.z*70.));c*=(.25+1.2*s)*(k>.01?.45+.75*k:1.);vec3 T=normalize(cross(N,vec3(1.,.2,0.)));float th=dot(T,H);float sp=pow(sqrt(max(1.-th*th,0.)),28.)*.30;col=c*(clamp(dot(N,L)*.7+.3,0.,1.)*uKeyC+uAmb)+sp*uKeyC*(min(c,.25)+.03)*s*2.+(min(c,.2)*.7+.015)*uRimC*pow(1.-nv,2.5);}
+ else if(vMat==5){col=c*3.;}
+ else if(vMat==0&&vO.y<-.25){vec2 q=(vO.xy-vec2(.095,-.32))/.022;float r=length(q);float dr=length(vec2(q.x,q.y+.12))-.38;float tp=max(abs(q.x)*1.5+q.y*.62-.40,-q.y-.05);float dp=min(dr,tp);vec3 a=mix(vec3(.02,.06,.11),vec3(.30,.78,1.),smoothstep(.05,-.05,dp));a=mix(a,vec3(.62,.45,.14),smoothstep(.10,.06,abs(r-.86)));if(r>.98)discard;col=a*(.35+.65*max(dot(N,L),0.))*uKeyC+a*uAmb;}
+ else{float w=1.;if(vMat==14){float ax=abs(vO.x);float ln=smoothstep(.0035,.0015,abs(ax-.0))*step(vO.y,-.17);ln=max(ln,smoothstep(.004,.002,abs(vO.y+.262-.30*ax)));ln=max(ln,smoothstep(.004,.002,abs(ax-.150-.02*sin(vO.y*20.)))*step(vO.y,-.24));float yk=smoothstep(-.002,.002,vO.y+.262-.30*ax);c*=mix(1.,1.45,yk)*(1.-.75*ln);float bd=smoothstep(.010,.008,abs(vO.y+.405))*step(.168,ax);c=mix(c,vec3(.50,.34,.09),bd);float q=step(.055,ax)*step(ax,.125)*smoothstep(.003,.001,abs(vO.y+.345));c*=1.-.6*q;w=.7+.6*n3(vO*40.)+.10*sin(vO.y*420.)*sin(vO.x*420.);vec3 bn=nv(vO*5.);N=normalize(N+bn*.55);}float sp=vMat==1?pow(max(dot(N,H),0.),40.)*.9:pow(max(dot(N,H),0.),12.)*.05;c*=w;col=c*max(dot(N,L),0.)*uKeyC+sp*uKeyC+c*uAmb+(c+.04)*uRimC*pow(1.-nv,3.);}
+ float ao=smoothstep(-.50,-.1,vO.y)*.6+.4;col*=ao;
+ if(uHolo>0.){float ln=.86+.14*sin(gl_FragCoord.y*2.1);col*=ln;col+=vec3(.02,.06,.08)*pow(1.-nv,2.);}
+ // a portrait is a call, not part of the scene: undo the iris, so a face stays readable against a bright nebula
+ if(uLift>0.){float lum=dot(texture(uMeter,vec2(.5)).rgb,vec3(.3,.5,.2));col*=clamp(.5/(clamp(pow(uLift/max(lum,1e-4),.8),.10,1.35)),1.,8.);}
+ col*=smoothstep(-.50,-.36,vO.y);o=vec4(col,1.);}

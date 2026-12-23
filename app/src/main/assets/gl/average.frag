@@ -1,0 +1,1 @@
+in vec2 vP; uniform sampler2D uTex,uImg; uniform float uWide; out vec4 o; void main(){vec3 c=vec3(0.);if(uWide>.5){vec2 u=vP*.5+.5;for(int i=0;i<4;i++)c+=min(texture(uImg,u+vec2(float(i&1)-.5,float(i>>1)-.5)/vec2(128.,64.)).rgb,vec3(3.));c*=.25;}else{for(int y=0;y<8;y++)for(int x=0;x<16;x++)c+=texture(uTex,(vec2(float(x),float(y))+.5)/vec2(16.,8.)).rgb;c/=128.;}o=vec4(c,1.);}

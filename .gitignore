@@ -1,0 +1,16 @@
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+.DS_Store
+*.jks
+__pycache__/
+film/takes/
+film/work/
+recordings/
+*.aar
+film/*.mp4
+film/intro/lines/
+film/intro/preview.mp4

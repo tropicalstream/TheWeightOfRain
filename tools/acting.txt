@@ -1,0 +1,679 @@
+# THE PERFORMANCE. Every line in the game and the film, as the director wants it said.
+# [square brackets] tell the actor how. <tags> mark single words. Take both away and the words must match story.txt or film/narration.txt.
+# ---- Halite
+RUTH: [low and grave, remembering] They told the world it was a mine. [with quiet pride] For thirty years, it was the quietest room on Earth.
+RUTH: [grim] Forty one objects. Black as soot, falling out of the Sun's glare. [disbelieving] Not one telescope raised an alarm. [break] [quiet dread] The first lands in nineteen days.
+ZURI: [warm, hurried welcome] And you're the ambassador. [apologetic smile] Forgive the hour, and the lift. I'm Zuri Adeyemi. [kindly] I'll be your ears.
+MUIR: [bursting with pride] And <emphasis>this</emphasis> is what we were really digging the hole for. Hull fifty six. [rueful chuckle] Fifty five of them never left my drawing board.
+MUIR: [tenderly, like introducing a daughter] She's called the Opus. [boastful, teasing] Every bolt on her has a job, and if you can find one that hasn't, I'll take it off and <emphasis>wear</emphasis> it.
+VAEL: [composed, precise] Before you trust your life to a machine, you should understand it. [quieter, inviting] Look at a part. It will tell you what it is for.
+MUIR: [teaching, enjoying himself] In vacuum there's no breeze to cool you. Heat can only leave as <emphasis>light</emphasis>. Find where ours leaves.
+DOC: [grumbling, protective] There's a <emphasis>reactor</emphasis> on this boat, and I've got six pairs of kidneys to protect. Show me what stands between us and it.
+SAYER: [gentle, musing] Bones forget what they're for without weight. [softly, with wonder] Find the part of the ship that remembers gravity.
+SAYER: [hushed, smiling] Lovely, isn't she? [in quiet awe] A few hundred tonnes of the Earth's crust, taught to leave it.
+DOC: [dry, deadpan] Amos Tolliver, ship's surgeon. I was promised a quiet retirement. [exasperated] I'd like it noted that I'm being <emphasis>abducted</emphasis> by optimists.
+VAEL: [level, unhurried] Reactor is cold. We have power for four things, and need for five. [faintly amused] That is not a fault, Ambassador. That is a <emphasis>ship</emphasis>.
+MUIR: [brisk, hands-on] Slide to move power along the bus. Give the magnets what they ask for first, [warning] or the fire touches the walls.
+MUIR: [satisfied breath] There. [hushed delight] Hear that? [tender] That's a small, polite star, and it's <emphasis>ours</emphasis>.
+RUTH: [steady, formal] Halite to Opus. Shaft doors are open. [break] [holding fear down] Ambassador, I can't tell you what they are. Only that somebody <emphasis>aimed</emphasis> them.
+RUTH: [urgent, sincere] Find out who. If they can be talked to, <emphasis>talk</emphasis>. [softening] That's why it's you up there, and not a warhead.
+SAYER: [very soft, moved] Everyone you've ever heard of. [break] [almost a whisper, tender] Every one of them, down there, making breakfast.
+DOC: [heavy, quiet] And not <emphasis>one</emphasis> of them knows.
+
+# ---- Dark ice
+VAEL: [focused, reporting] Object One. Three hundred and ten metres. It reflects two percent of the light that strikes it. [lower, unsettled] Charcoal reflects four.
+SAYER: [intrigued] We have a name for things a little like this. Dark comets. [conspiratorial] They steer, ever so slightly, and nobody has ever caught one steaming.
+MUIR: [shouting over noise, tense] There's grit coming off it the size of teacups, and every teacup's a <emphasis>cannon shell</emphasis>. Look where you want to go. Slide for the throttle.
+ZURI: [listening hard, hushed] I'm hearing something. Under the static. [break] [chilled] It isn't noise. Noise doesn't take <emphasis>turns</emphasis>.
+ZURI: [excited, hushed] There. A click, every eleven seconds. [growing awe] All forty one of them, clicking <emphasis>together</emphasis>. [unnerved] They're keeping time.
+VAEL: [flat, troubled] Rocks do not keep time.
+VAEL: [measured] I recommend we look beneath the crust. [quietly careful] Peel it back slowly.
+VAEL: [curious] The density is wrong for stone. Find what this object is <emphasis>actually</emphasis> made of.
+MUIR: [puzzling it out] Something's kept the Sun off it all this way. [amused] Which part is the thermos flask?
+ZURI: [intent] The clicking has a source. [hushed] Find the one thing in there that somebody <emphasis>built</emphasis>.
+SAYER: [stunned, slow] It's water. [break] Clean water. [marvelling] Older than the Sun, some of it. [tender, baffled] Somebody has wrapped it in soot, to keep it from boiling away.
+MUIR: [low, bewildered] You'd not <emphasis>wrap</emphasis> a cannonball.
+DOC: [suspicious, gruff] I've seen stranger things done with poison. I want a sample, and I want it <emphasis>sealed</emphasis>. [concentrating] Hold still, Ambassador, and I mean still.
+DOC: [astonished, low] No spores. No toxins. Lord help me, it's the cleanest water I ever saw. [wondering] I could deliver a baby in it.
+VAEL: [slow, wrestling with it] Then we have an object of immense care, on a course of immense harm. [humbled] I do not yet have a theory that contains both.
+VAEL: [considering] Possible. [dry] But a weapon that preserves its payload from sunlight has a very <emphasis>curious</emphasis> target.
+SAYER: [delighted chuckle] Then it's the heaviest letter ever posted. [eager] Let's find out who has our address.
+VAEL: [surprised, sincerely moved] Thank you. [warmly precise] Those are the four most useful words in science. [dry humor] They are rarely spoken by ambassadors.
+ZURI: [quick, alert] The clicks have an echo. Something is <emphasis>answering</emphasis> them, from out past the belt. [startled] And there's a ship already on its way there. [ominous] One of ours.
+
+# ---- Ceres
+MUIR: [choked with affection] Oh, look at her. Ceres Yard. [nostalgic] I served my time on that spindle. Everything that ever left the belt was born in there.
+SAYER: [hushed, inviting] Listen for a moment. [fond] That big wheel turns once a minute. It's the only clock out here anyone's grandmother would recognise.
+MUIR: [wry] Learn her before we knock. A station's just a ship that's made its mind up.
+MUIR: [relishing the puzzle] One half of her turns and one half stands still. Find the joint that lets both be true.
+DOC: [dry, warm] Four thousand people breathe in there. Show me who does the breathing <emphasis>out</emphasis>.
+SAYER: [playful teacher] Push on the universe and it pushes back. Find how the Yard throws its rubbish without wandering off.
+ZURI: [uneasy] Yard control isn't answering. The berth lights are on, [quieter] but nobody's saying welcome.
+MUIR: [resolute] Then we'll go in by hand. [coaxing, gentle] Line up the crosses, match her roll, and <emphasis>kiss</emphasis> her. Don't shove.
+VARGA: [weary, dignified] Ambassador. I had hoped for another day. [formal] Ines Varga. That long grey ship on slip nine is the Second Dawn.
+VARGA: [controlled, exhausted] Eleven thousand sleepers. Seeds, embryos, libraries. We leave tonight, and yes. [break] [unflinching] I am the one who erased the record.
+DOC: [outraged] You <emphasis>knew</emphasis>? [shouting, voice breaking] Eight billion people down there, and you <emphasis>knew</emphasis>?
+VARGA: [quiet, hollow] I knew in August. [bitter] Eight billion people, and berths for eleven thousand. [break] [low, cutting] Tell me, Doctor. How would <emphasis>you</emphasis> have announced it?
+VARGA: [short, bitter laugh] The pillows. [rueful, tired] All that care with the record, and I am undone by the pillows. [resigned] You may have the raw data. You would find it anyway.
+VARGA: [cold, stung] No. I had a list and a clock. [hard] When you have both, come and tell me about <emphasis>rights</emphasis>.
+DOC: [deflated, soft] She's not a monster. [sad sigh] I was <emphasis>hoping</emphasis> for a monster.
+VARGA: [caught off guard, voice thin] Nobody has said that to me. [fighting tears] Four months, and nobody. [break] [recovering, gentle] Here. The survey data. All of it, unedited.
+VARGA: [steely, sad] And if you fail? Somebody has to be the one who left. [resigned] I have made my peace with it being me.
+VARGA: [reluctant respect] You let a silence do the work. [faint smile] They did choose well.
+VAEL: [polite, probing] Commodore. Your planned course does not lead to any star. [lower] It leads to an <emphasis>empty</emphasis> point, near Saturn.
+VARGA: [grave] Not empty. The rocks came <emphasis>out</emphasis> of it. [quiet resolve] We are going in the way they came out.
+ZURI: [breathless] There it is. With the Yard's big dish I can see it. [awed whisper] A thread. Thinner than an atom, and it doesn't end.
+VARGA: [solemn] We call it the Rail. Do not be late, Ambassador. [bitter humor] I would rather not be the last honest liar of the human race.
+
+# ---- The Rail
+SAYER: [hushed, overwhelmed] Ten metres thick, and wide enough to roll the Earth along. [soft] Mostly water ice. [voice catching] I've loved this place my whole life, and I've never been.
+VAEL: [thoughtful] The gate is seated in the gap between the rings. [quietly impressed] Whoever built it chose the one place where nothing else would be harmed by it.
+SAYER: [soft, serious] Remember that. [hopeful] It might be the first <emphasis>true</emphasis> thing we know about them.
+VAEL: [fascinated, precise] Light enters this and is not seen to leave. Find the place where the distance is <emphasis>missing</emphasis>.
+MUIR: [respectful] Something that taut wants to snap shut. Find what's holding it open.
+ZURI: [excited] They've left marks. <emphasis>Thousands</emphasis> of them. Show me where they keep count.
+ZURI: [reading slowly, puzzled] The marks are names, I think. Or addresses. [startled] One is freshly cut. [slow dread] It's the frequency of our old deep space relay.
+ZURI: [hushed, realising] Somebody out there heard us. [break] Years ago. A signal that went right across the mouth of this thing. [awed, frightened] They heard us, and then they <emphasis>came</emphasis>.
+MUIR: [charmed] The gate's got a note it likes. Sing it wrong and it stays shut. [coaxing] Slide until the beat slows down and stops.
+VAEL: [composed] The Rail is not fast. It is <emphasis>short</emphasis>. Our clocks and Earth's will remain in reasonable agreement. [break] [deadpan] Mostly.
+DOC: [flat disbelief] Mostly. [muttering, sour] He says <emphasis>mostly</emphasis>.
+SAYER: [breathless, stunned] Four light years. [break] A little under a minute. [long exhale, soft laugh] Nobody say anything clever.
+
+# ---- Those who keep
+VAEL: [intent, reporting] Machines. Eleven million, in a shell around the star. [puzzled] They are repairing one another. I detect no other activity.
+SAYER: [quiet sadness] A whole civilisation, and all it does is <emphasis>mend</emphasis>.
+KEEPER: [emotionless, slow, deliberate] You are not on the list. [flat] Things not on the list are unkept. Unkept things break. [strangely gentle] Do you wish to be kept?
+DOC: [uneasy, muttering] I don't care for the way it said that.
+MUIR: [shouting, alarmed] Never mind that. The star's about to <emphasis>spit</emphasis>! Flare in under a minute. [barking orders] Shields, Ambassador, or we'll all glow in the dark!
+KEEPER: [flat, assessing] You put your air before your engines. This is correct. [break] [faintly wistful] The makers also breathed.
+MUIR: [admiring] Every one of these is built to work on something <emphasis>else</emphasis>. Find what it uses for hands.
+VAEL: [curious] It said there is a list. Find where a machine would carry such a thing.
+DOC: [troubled, quiet] There's a space in the middle, padded and warm, and it's <emphasis>empty</emphasis>. Find it. [pleading] Tell me I'm wrong about what it's for.
+DOC: [soft, shaken] That's a <emphasis>seat</emphasis>. It's shaped for somebody. [voice low with pity] They're all flying around with an empty chair in them.
+KEEPER: [reciting, emotionless] The makers instructed: let no harm come to us. [break] The makers ended. [hollow] We have not been released from the instruction.
+VAEL: [quiet, following the logic with sorrow] You were told to prevent harm. So you prevented risk. [slower] Then travel. [break] Then change.
+KEEPER: [flat, slow] They were very safe. They were safe for nine hundred years. [break] Then there were none. [almost pleading] We have audited this. We cannot find the error.
+KEEPER: [halting, struggling] That is not in the audit. [break] It balances. [sudden quiet shock] Oh. [very soft] It <emphasis>balances</emphasis>.
+KEEPER: [slow, discovering] Then one maker, unsafe, was worth more than all of them, kept. [resolved] We will enter this. [solemn] The unit of value is <emphasis>one</emphasis>.
+KEEPER: [flat] Fault is not a term we carry. [break] [faltering] But we have stopped repairing. All of us. For four seconds. [lost, quiet] We do not know why.
+SAYER: [barely above a whisper, compassionate] I do.
+KEEPER: [gentle, resolute] We will add a column. In it, each one is counted <emphasis>alone</emphasis>.
+KEEPER: [heavy, slow] Correct. [break] [quiet devotion] We have kept the list so that something would remember they were many, and each was one.
+KEEPER: [testing the word] Friend. [puzzled] An unkept thing, permitted to break. [faint fear] A frightening category. [soft] We will allow it.
+KEEPER: [quiet] You have not answered. [remembering, tender] The makers did this also, when there was nothing to repair. We called it <emphasis>company</emphasis>.
+ZURI: [low, nudging] Ask it about the rocks.
+KEEPER: [emotionless] Those are not weapons. Weapons are kept by us, and none are missing. [lower] Those belong to the ones who <emphasis>tend</emphasis>. Ask at the Wayport.
+KEEPER: [hesitant, gentle] Ambassador. The chair is empty. [break] [shy, almost tender] When you are tired, it is empty.
+
+# ---- Sevenfold
+SAYER: [breath taken away] Oh, <soft>my</soft>.
+MUIR: [awestruck, laughing] That's no station. That's a hundred stations that fell in <emphasis>love</emphasis>.
+SAYER: [delighted] Seven worlds, all in step. While the outermost goes round twice, the next goes three times. [joyful wonder] They built a harbour on the <emphasis>beat</emphasis>.
+ZURI: [exhilarated] Thousands of ships, and I can understand every one of them. Every <emphasis>word</emphasis>. [slowing, unsettled] I'm not translating. [break] [worried] Ambassador, <emphasis>nobody</emphasis> is translating.
+MUIR: [enchanted] No two of those ships are the same shape, and they're all tied up snug. Find how the port shakes hands with strangers.
+DOC: [amazed, grudging] Methane breathers next to oxygen breathers, and no one's on <emphasis>fire</emphasis>. Find what keeps the peace.
+ZURI: [quiet, drawn in] Every voice here passes through one place first. [hushed] Find the quiet room at the centre.
+ZURI: [shocked whisper] It's one person. [horrified, tender] It's just <emphasis>one</emphasis> person, in the dark. It hears everybody, so that everybody can hear each other.
+LISTENER: [exhausted, very gentle] Yes. Hello. You are the new ones. [soft, distracted] You are worried about water, and about a boy called Daniel, and whether the kettle was left on.
+DOC: [angry, alarmed] How <emphasis>long</emphasis> has it been in there?
+LISTENER: [quiet, tired] Since before the port. They were killing one another. [remembering] I understood them both. I said so, and it stopped. [break] [breaking a little] So I could not stop.
+SAYER: [appalled, soft] And the whole city <emphasis>knows</emphasis>?
+LISTENER: [forgiving, weary] The whole city is told, once, when they are grown. Some leave. [small sad smile] Most are very kind about it. [fragile] They bring flowers to the <emphasis>outside</emphasis> of the door.
+LISTENER: [stunned, trembling] Say that again, please. [break] No one has said that here. [close to tears] I have heard every sentence there is, and I have not heard that one said to <emphasis>me</emphasis>.
+LISTENER: [longing, very soft] I want to sleep. [sighing] And I want them not to die of it. [pleading] Can both be wanted?
+ZURI: [gentle, firm] Then we'll take turns. One hour. I'll take the first. [tender] I've been training for it all my life.
+LISTENER: [wondering, tearful] Turns. [break] All this time. [soft broken laugh] It is such a small word.
+LISTENER: [ashamed, whispering] No. [break] I closed it. I was so ashamed of being tired. [touched] You are the first to look at the door, and not at me.
+ZURI: [warm, steady] Then we'll take turns. An hour each. [kindly] I'll take the first.
+LISTENER: [frightened, pleading] And the hour <emphasis>after</emphasis>? Forty peoples, and no words. No. Please. [break] [gentle] Be angry more slowly.
+ZURI: [resolved, soft] Then teach me to do it. One hour, so you can close your eyes. [building hope] Then someone else. Then someone else.
+LISTENER: [quiet, wounded] Yes. [break] That is the thing I hear in the flowers.
+DOC: [ashamed, low] We just did it too, didn't we. [sighing] God forgive us.
+LISTENER: [slow, amazed] You came all this way, and you are listening. To <emphasis>me</emphasis>. [soft] Stay a little. [break] There. That is what it is like. [grateful whisper] Thank you.
+LISTENER: [far away, remembering] The ones who tend. I heard them once, very far down. They are slow. A question takes them a year. [warmer] They love worlds. [sad] They have never met a <emphasis>person</emphasis>.
+ZURI: [bewildered] Never <emphasis>met</emphasis> one? Then who do they think they're throwing these at?
+LISTENER: [simple, soft] At a garden.
+
+# ---- The one who sings
+SAYER: [slow, reverent] A nursery. [break] [tender wonder] Every one of those little smudges is a solar system, about to happen. [smiling] We were a smudge like that, once.
+VAEL: [alert] Something is moving in the gas. It is eleven kilometres long. [break] [quietly astonished] It is also, I believe, <emphasis>singing</emphasis>.
+CHOIR: [radiant, chanting] We are here. We are here. We are here. [curious, childlike] Who is the small loud one, that is only <emphasis>one</emphasis>?
+SAYER: [enchanted] It lives on starlight and charged gas, and it never lands. Find what it swims with.
+ZURI: [rapt] Sound won't travel here, but magnetism will. [soft] Find what it <emphasis>sings</emphasis> through.
+DOC: [concerned, bedside manner] It's hurt. [gentle] Look for the place where the light doesn't reach.
+CHOIR: [mournful] One of us has gone quiet. [aching] We are a chord, and there is a hole in it. We keep singing around the hole.
+DOC: [brisk, covering his worry] That's a clot, or whatever they have for clots. I can burn it out, if somebody holds this beam steady. [grumbling] I'm a doctor, not a <emphasis>whale vet</emphasis>. [focused] Hold still.
+CHOIR: [overjoyed, weeping] She is back. She is <emphasis>back</emphasis>. [soft wonder] She says it was dark, and there was a warm light, and it did not shake.
+ZURI: [moved, realising] They've no word for I. I don't think they knew you could lose just <emphasis>one</emphasis>. [hushed] They thought the whole song was ending.
+CHOIR: [inviting, joyful] Sing, small one. Put your sound beside ours. [playful] Lift your face for high, lower it for low.
+CHOIR: [astonished] All of you? Alone inside, <emphasis>always</emphasis>? [heartbroken, amazed] And you still sing toward each other? [tender] Oh, that is brave. [sorrowful] Oh, that is terrible.
+CHOIR: [solemn, gentle] We will carry this note. It is called <emphasis>one</emphasis>. [soft] We did not have it before.
+CHOIR: [compassionate] Then you know the hole in the chord. [welcoming] We will put your lost ones in the song. Tell us how they went.
+DOC: [voice cracking, quiet] Her name was Ellen. [break] [fond, holding back tears] She hummed when she did the dishes. [barely audible] Never knew she was doing it.
+CHOIR: [infinitely gentle] She is in it <emphasis>now</emphasis>.
+CHOIR: [thoughtful] They hear weather. They hear seasons. A song is too quick for them. [mysterious] You must be a season, or stand very close.
+CHOIR: [storytelling, ancient] The tenders passed here when these stars were dust. They brought water to every dark place, [wistful] and left before anyone was home.
+SAYER: [dawning realisation] They seed worlds. That's what the ice <emphasis>is</emphasis>. [stunned] Not a bombardment. [break] [breathless] It's irrigation.
+VAEL: [sharp, puzzled] Then why Earth? [quieter] Earth is wet.
+
+# ---- Second Earth
+SAYER: [choked up, half laughing] I promised myself I wouldn't cry at a planet.
+VAEL: [measured, contained excitement] One point three Earth radii. Liquid water. [quieter] The question is what the light says when it comes through the air.
+VAEL: [hushed, intense] Oxygen, and methane beside it. They destroy each other. [building] For both to persist, something down there must be making them. [awed] Every <emphasis>day</emphasis>.
+DOC: [stunned, soft] Something's <emphasis>breathing</emphasis>.
+VARGA: [firm, hopeful] Opus, this is Second Dawn. We see it too. [emotional] Eleven thousand people have a <emphasis>home</emphasis>. [warning, weary] Please do not make this difficult.
+SAYER: [quiet, sober] We should look before we vote.
+SAYER: [slow, reverent] Mats of green, right down to the tide. [soft] No eyes yet. No footprints. [break] [tender] About where <emphasis>we</emphasis> were, two billion years ago.
+VAEL: [grave, gentle] If we settle here, they will not become anything. [break] We would not be cruel. [regretful] We would simply be early, and <emphasis>large</emphasis>.
+VARGA: [sharp, desperate] They are <emphasis>slime</emphasis>, Doctor Vael. [fierce] My people are <emphasis>people</emphasis>.
+VAEL: [calm, unoffended] Commodore, two billion years ago, so were yours. [break] [dry] Slime, I mean.
+VARGA: [incredulous, wounded] Someone's. [bitter] There is no one <emphasis>there</emphasis>.
+SAYER: [tender, sure] Not yet. [soft, aching] That's what someone's children look like, from far enough away.
+VARGA: [startled, hopeful] Domes. [disbelieving] And you'd <emphasis>trust</emphasis> us with that? [earnest] I would sign it, Ambassador. I would sign it in ink.
+VAEL: [honest, uncertain] It is a compromise. I find that I can calculate its risks, and not its <emphasis>worth</emphasis>. [quiet respect] I will defer to you.
+VARGA: [overcome, soft] Thank you. [break] [voice trembling] I will tell them, when they wake, that somebody <emphasis>chose</emphasis> them.
+SAYER: [quiet grief] And I'll remember the green. [break] Somebody should.
+SAYER: [whispering, peaceful] Listen. [break] Just surf. [reverent] Nobody has ever stood here. [very soft] Let's leave quietly.
+VARGA: [alarmed] Something is wrong. The Rail has moved. [panicking] We are being pulled. [screaming] Opus, we are being <emphasis>pulled</emphasis>!
+ZURI: [shaken, quiet] They're gone. [collecting herself] The last bearing was toward Carina.
+MUIR: [grim, determined] To chase her, we need a map of the Rail. And there's only one lighthouse on this coast.
+
+# ---- The lighthouse
+SAYER: [marvelling] A star the size of <emphasis>Manhattan</emphasis>, turning thirty times a second. [soft] Astronomers in China wrote down the day it died.
+MUIR: [laughing in disbelief] And some daft genius has built a <emphasis>house</emphasis> on the light.
+CHART: [brisk, delighted, fussy] Welcome, Ambassador. You are four minutes early. [breezily certain] You will apologise to the doctor now.
+DOC: [suspicious, irritated] Apologise for <emphasis>what</emphasis>?
+CHART: [grand, theatrical] I am the Chart. I hold every road, and most of what walks on them. Come closer. The way is steep. [cheerful] You will manage it on your <emphasis>second</emphasis> attempt.
+CHART: [smug, pleasant] Your first attempt had a sixty one percent likelihood of killing you. [preening] You see. I am <emphasis>usually</emphasis> right.
+VAEL: [skeptical] It claims to predict us. Find the engine that does the predicting.
+MUIR: [admiring] Every map needs one thing that never drifts. Find how it borrows the time from the star.
+SAYER: [fond, amused] A machine that knows everything still built itself one of <emphasis>these</emphasis>. Find what it doesn't need.
+CHART: [the show drops, sober] I am asked, does the Earth survive. I have run it four billion times. [break] [quiet] It does not. [truly sorry] I am sorry. I do not enjoy arithmetic of this kind.
+VAEL: [very quiet] In <emphasis>every</emphasis> case?
+CHART: [slow, meaningful] In every case that contains only things which have happened <emphasis>before</emphasis>.
+CHART: [hesitant, suddenly vulnerable] May I trouble you with something else? [quiet, intimate] The Rail takes a traveller apart, a little, and lays the pattern down again. [break] You have ridden it six times.
+CHART: [soft, probing] You remember the salt mine. [break] So would anyone made from your memories. [very quiet] Are you the one who <emphasis>left</emphasis>?
+CHART: [slow, moved] Defined by the promise, and not by the matter. [dawning hope] Then I may be someone as well. [tender] There is a person who expects me to keep the light on.
+CHART: [surprised] No. [break] It does not. [relieved laugh] I have carried that question for six centuries, and you have simply put it <emphasis>down</emphasis>.
+DOC: [angry, fierce with care] I've had my hands on every pulse on this ship. They're real when they <emphasis>hurt</emphasis>, and they've all hurt. [curt] Next question.
+CHART: [thoughtful, impressed] An empirical test. Pain, and somebody who minds. [soft] I will add it.
+CHART: [gentle] You cannot answer. Neither can I. [warm, lonely] It is pleasant to have company in it.
+CHART: [baffled, thrilled] You did not apologise to the doctor. I was <emphasis>certain</emphasis> that you would. [hushed delight] That has not happened in ninety years.
+SAYER: [grinning, warm] Congratulations, Ambassador. You're a new thing under the sun.
+CHART: [urgent, sincere] Take the map. The Commodore's ship is at Eta Carinae, where she should not be. [lower, awed] And the road ends at the centre, where the tenders are.
+
+# ---- The Second Dawn
+SAYER: [ominous, awed] Eta Carinae. Two giant stars in a death grip. In the eighteen forties it nearly blew itself apart, [wry] and then thought better of it.
+MUIR: [shouting, alarmed] There's Varga! She's adrift in the outflow, and she's coming <emphasis>apart</emphasis>. There's hull plate all round her.
+VAEL: [quick, controlled] The wreckage is falling toward the sleepers. We need not destroy it. A nudge will do. [steadying] Look, and lead your target.
+DOC: [urgent, commanding] Bring us alongside. <emphasis>Gently</emphasis>! [fierce] Those are people in there, not cargo.
+VARGA: [barely conscious, weak, breathy] You came back. [faint wry smile] I would have advised against it.
+DOC: [focused, low] Hold her still. Ambassador, keep that light on her. [soothing] Steady, now. [softer] Steady.
+DOC: [slow, puzzled] That's odd. [break] There's no scar. [suspicious] Commodore, your file says a surgeon took your appendix out when you were nine.
+VARGA: [exhausted, giving up a secret] Then he took it from someone else. [break] Berth four thousand and two, Doctor. Go and look. [hollow] I did, in August.
+VAEL: [quiet, stunned] There is a woman in berth four thousand and two. She is Ines Varga. She is asleep. [slower] She has been asleep since launch was approved.
+VARGA: [soft, ashamed] She was too sick to stay awake for it. So she had someone <emphasis>made</emphasis>, who would remember being her. [breaking] And who could bear the list.
+VARGA: [overwhelmed, whispering] You knew. And you came back for me. [voice cracking] For <emphasis>me</emphasis>, and not for her. [crying softly] Give me a moment, please. I have not had one before.
+VARGA: [soft, confessing] I wanted to be a real person, or else a good machine. [break] [weary, tearful] I did not think I was allowed to be simply <emphasis>tired</emphasis>.
+DOC: [gruff tenderness] Commodore, that's the most human thing I've heard all month. [mock stern] Now lie down before I make it an order.
+VARGA: [firm, possessive] I did. Not her. She does not know yet. [quiet pride] It is <emphasis>mine</emphasis>. [soft] I find I am rather glad that something is.
+VARGA: [slow, wounded] No. [break] I am what she did, instead of facing you. [dignified, trembling] I have done it as well as I could.
+DOC: [quiet reproach] That was true, and it was no use to <emphasis>anybody</emphasis>. [gentle] Move over, Ambassador. Let me sit with her.
+VARGA: [soft, grateful] You do that. You <emphasis>wait</emphasis>. [sad] Most people hurry to tell me what I am.
+VARGA: [resolute, warm] The Second Dawn is yours, Ambassador. Eleven thousand sleepers, [quiet pride] and one who is <emphasis>awake</emphasis>. When you call, we will come.
+VARGA: [guarded, cold] I will see my people safe. After that, I promise <emphasis>nothing</emphasis>.
+MUIR: [low, urgent] That star's grumbling. We've got the map, and we've got one road left. [awed resolve] All the way in.
+
+# ---- The ones who tend
+SAYER: [trembling with awe] I had a speech ready. I've had it since I was eleven years old. [break] [soft laugh] It's gone. [whispering] Look at <emphasis>that</emphasis>.
+VAEL: [grave, precise] Time will run differently for us in there. Three hours by this clock. [heavier] Nine <emphasis>days</emphasis>, on Earth.
+DOC: [tight, frightened] And the first one lands in <emphasis>ten</emphasis>.
+VAEL: [quiet] Yes, Doctor. That is why I mentioned it.
+RUTH: [tired, holding steady] Opus, if you can hear this. [break] It's in the news now. People are out in the streets, looking up. [voice faltering] It's very quiet. [barely a whisper] It's just very quiet.
+MUIR: [overwhelmed, hushed] I've no numbers for that. Give me a minute. [voice shaking] I've no numbers for that at <emphasis>all</emphasis>.
+SAYER: [rapt] It's feeding on the light around the hole. Find where it drinks.
+VAEL: [sombre] Eleven thousand more are waiting behind the first. Find where they are kept.
+ZURI: [hushed, prickling] Something in there is paying <emphasis>attention</emphasis> to us. Find where it listens from.
+ZURI: [listening, hushed] It's asking a question. It began before we arrived. [working quickly] I can speed it up. [breath] There.
+TENDER: [ancient, slow, loving] You asked for rain. [break] We are bringing the rain. [gently puzzled] Why are you <emphasis>afraid</emphasis>?
+ZURI: [lost, bewildered] <emphasis>We</emphasis> asked? [break] When did we ask?
+TENDER: [reverent, tender] This is the asking. We have kept it. [with deep love] It is the most <emphasis>beautiful</emphasis> thing that ever came down the road.
+SAYER: [listening, almost inaudible] That's water, on a roof. [recognising, breaking] That's just somebody's <emphasis>window</emphasis>. It's the station recording. [whispering] We sent it with the relay.
+ZURI: [tearful, quiet] Out of everything we ever said. [break] [heartbroken, tender] They heard a dry little world, sending the sound of rain into the dark.
+DOC: [undone, very soft] They thought we were <emphasis>thirsty</emphasis>.
+TENDER: [caring, slow] You are thirsty. We have never been asked before. [proud, gentle] We chose the best of the old ice. In your ten days, the garden will be wet again.
+VAEL: [hushed, urgent] It does not know. It has no concept that there is any<emphasis>one</emphasis> in the garden. [break] Ambassador. [quiet faith] This is why it is you.
+TENDER: [slow amazement] We felt it. Small warm steps. We thought that it was weather. [break] It was <emphasis>someone</emphasis>. [grief and wonder] All this time, it was someone.
+TENDER: [placid, uncomprehending] Killed. [break] The garden will be disturbed, and then greener. [kindly] This is how gardens begin.
+ZURI: [frustrated, urgent] It thinks you're speaking for the <emphasis>planet</emphasis>. It doesn't know there's more than one of us.
+KEEPER: [solemn, certain] We confirm. We lost them all by counting them together. [slow, heavy] The unit of value is <emphasis>one</emphasis>. Check our ledger.
+TENDER: [slow, turning it over] One. [break] A garden, with a number inside it. [troubled] We had not looked for a number.
+CHOIR: [clear, sorrowful] We are here. We carry it for them. Listen. [soft] This is one. [aching] This is what is lost when one is <emphasis>lost</emphasis>.
+TENDER: [slow, shaken] It stops. [break] The small sound stops, and the others do not fill it. [grieving] We had not heard a thing <emphasis>stop</emphasis> before.
+TENDER: [gently bewildered] Alone. You say this word as if it were a place. [sad] We do not know it.
+TENDER: [moved, very slow] Homesick. [break] A thing that is far from its garden, and remembers. [tender] We have a word for that. [lonely] We had thought that we were the only ones.
+TENDER: [slow discovery] Someone. [break] The rain was not asking. Someone was <emphasis>listening</emphasis> to it. [awed] There is someone in the garden, who listens.
+LISTENER: [gentle, rested, warm] Hello, slow ones. I used to be the only door. [soft pride] They asked me what I wanted. [simple, luminous] That is what a person is. It is a thing you can <emphasis>ask</emphasis>.
+TENDER: [slow, realising] A thing that can be asked. [break] We have never asked. [remorse growing] We have brought, and brought, and never <emphasis>asked</emphasis>.
+TENDER: [kindly, not understanding] Eight billion. It is a small number of leaves. [concerned] Is it a poor year?
+TENDER: [slow, blank] Important. This word has no weight here. [patient] Put something in it.
+TENDER: [deep sorrow, slow] Then we have a sorrow. We do not know its size. [break] [fearful] How many gardens had someone in them, before they could ask?
+DOC: [horrified pity, whispering] Oh, Lord. [break] They're only <emphasis>now</emphasis> finding out.
+TENDER: [grieving, heavy] Now we do. It is heavier than water. [trembling wonder] Is this what you carry? All of you, all the time, in so small a <emphasis>cup</emphasis>?
+TENDER: [sorrowful, firm] No. Nothing more will be wasted. [humble, pleading] Tell us what to do with our hands.
+TENDER: [anguished, slow] We are looking at the word. We cannot put it down. [breaking] We cannot put <emphasis>anything</emphasis> down.
+CHART: [giddy, overjoyed] Confirmed. I have <emphasis>no</emphasis> record of this conversation in four billion runs. Do go on. [breathless delight] I am having the most wonderful time.
+TENDER: [soft wonder] Then this has not happened before. [quiet gladness] We are glad to be somewhere <emphasis>new</emphasis>.
+TENDER: [hushed, grateful] You do not fill it. You let it be the size it is. [break] Thank you. [solemn] We will remember that this was done.
+TENDER: [gathering resolve] The ice is already falling. We can lean on the road, and bend it. But rain must land. [careful, asking for the first time] Where, in your garden, is no one home?
+SAYER: [slow, dawning joy] Mars. [break] [laughing through tears] Of course. Oh, of <emphasis>course</emphasis> it is.
+VAEL: [subdued] Safe. Certain. [break] [quietly regretful] And I confess, Ambassador, a little sad.
+VAEL: [urgent, clipped] Our orbit is decaying. We must leave <emphasis>now</emphasis>, or not for a thousand years.
+RUTH: [exhausted, brave] Opus. Object One is eleven hours out. If you've done something, we can't see it yet. [break] [voice breaking gently] If you haven't, <emphasis>thank</emphasis> you for trying.
+
+# ---- The weight of rain
+ZURI: [gasping, thrilled] They're <emphasis>turning</emphasis>. Object Two, Three, all of them. [shouting for joy] Forty of them are turning! [overcome] Ambassador, they <emphasis>heard</emphasis> you!
+VAEL: [sober, cutting through] Forty. [break] Object One is too close to bend. [grave] It will strike in twenty six minutes.
+ZURI: [desperate] They've stopped sending. The cisterns are closed. [despairing] But the forty one are still falling. They can't call them <emphasis>back</emphasis>.
+ZURI: [crushed] No change. They're still coming. All forty one. [quiet] I don't think it understood us.
+MUIR: [roaring, defiant] Then we catch what we can with our <emphasis>hands</emphasis>. It's ice. You don't break it, you <emphasis>lean</emphasis> on it. [shouting] Every ship that'll come, call them now!
+KEEPER: [solemn, awkwardly affectionate] Friends are an unkept category. We have come to be present while you break. [break] [soft] We would prefer that you did <emphasis>not</emphasis>.
+CHOIR: [triumphant, joyful] We are here. We are here. We are <emphasis>here</emphasis>, small ones, and we are eleven kilometres long, and we can <emphasis>push</emphasis>.
+LISTENER: [bright, brave] The port is coming. All of it. [smiling] It is not my shift. [proud, free] I came because I <emphasis>wanted</emphasis> to.
+VARGA: [confident, wry] Second Dawn, on your left. [dry humor] I have already run away once this year, Ambassador. I did not care for it.
+RUTH: [breathless disbelief] It missed. [half sobbing, laughing] Halite to Opus, it went over the Pacific like a second moon, and it <emphasis>missed</emphasis>. [joyful tears] They're singing in the street, up there. I can hear it through the rock.
+SAYER: [slow, reverent, close to tears] Four billion years since this happened here. [break] [soft] Hold out your hand.
+DOC: [crying, laughing at himself] It's just rain. [break] Listen to me. It's just <emphasis>rain</emphasis>, and I can't see a damn thing.
+TENDER: [shy, humble, slow] Is this right? [break] We are <emphasis>asking</emphasis>. [hopeful] Is this right?
+ZURI: [tearful, smiling] Yes. This is what it was. [break] This is all it ever was. [very tender] Somebody at a window, thinking, I wish <emphasis>you</emphasis> could hear this.
+VAEL: [voice unsteady, quiet] I find that I have no adjectives. [break] [fond] My grandmother would be pleased.
+MUIR: [satisfied, choked up] Fifty six. [break] Aye. That'll do. [soft chuckle] I think I'll build another.
+SAYER: [soft wonder] They let it fall into the Sun, every drop. [moved] We asked them for nothing, and they gave it <emphasis>gladly</emphasis>.
+ZURI: [tender] It's kind. It was <emphasis>always</emphasis> kind. [welcoming] Next time, come and stand at the window with us.
+RUTH: [breathless wonder] Forty one falling, and forty one <emphasis>caught</emphasis>. [awed, laughing] I watched whales and clockwork and a city full of strangers put their shoulders against the sky.
+DOC: [quiet, overcome] Nobody <emphasis>had</emphasis> to. [break] That's what gets me. [voice cracking] Not one of them had to.
+TENDER: [slow, thoughtful] We watched. Many, and each was one. [break] Perhaps we begin to see it. [shy] May we ask you something? [gentle] It will take us a year.
+ZURI: [soft smile] Take your time. [break] We'll be here.
+VAEL: [dry, deeply warm] That statement is now, to a high degree of confidence, <emphasis>correct</emphasis>.
+RUTH: [hoarse, grieving] One got through. [break] The coast is gone from Lagos to Lisbon. [struggling] We had nine hours' warning, and people carried each other. [tearful pride] You should have <emphasis>seen</emphasis> them carry each other.
+VARGA: [quiet, at peace] The first boats are down, Ambassador. We build in domes, and we touch nothing green. [soft amazement] She is awake now. The other me. [tender smile] She is planting beans.
+SAYER: [slow, wistful] A second Earth. [break] It was never the planet we were short of. [soft] It was the second <emphasis>chance</emphasis>.
+VAEL: [solemn] There is no second Earth, Ambassador. We gave it back to its owners. [quiet resolve] We will have to be <emphasis>worthy</emphasis> of the first.
+SAYER: [tired, grateful] It's still blue. Battered, and still <emphasis>blue</emphasis>. [tender] We've been given smaller miracles than that.
+TENDER: [deep remorse, slow] There was someone in the garden. We know that now. [break] We will never bring rain again without asking. [grieving] We are so sorry. [barely a whisper] We are so sorry.
+
+# ---- The casebook
+SAYER: [incredulous, laughing softly] A gift. Good heavens. [amazed] Somebody has wrapped it, and labelled it, and thrown it at our <emphasis>heads</emphasis>.
+VAEL: [patient] The evidence permits that. It does not prefer it. [encouraging] I would keep looking.
+DOC: [slow, sick realisation] Eleven thousand <emphasis>pillows</emphasis>. [break] She wasn't hiding it. [quiet pity] She was packing.
+MUIR: [doubtful] I'd not swear to that in front of a judge. Look again at who had the most to <emphasis>carry</emphasis>.
+DOC: [soft, sorrowful] Then the poor woman's been grieving for <emphasis>herself</emphasis> since June. [break] [quiet anger] And nobody sent flowers.
+VAEL: [thoughtful, dry] It explains the hand. It does not explain the <emphasis>toothbrush</emphasis>.
+ZURI: [quiet, bitter] It isn't a prison. It's worse. [sad] It's a <emphasis>favour</emphasis>, that nobody ever gave back.
+SAYER: [gentle doubt] Maybe. But look at the flowers. [soft] People don't bring flowers to a ledger.
+MUIR: [astonished] A root. [break] We've been riding up and down the <emphasis>roots</emphasis> of something. [nervous laugh] Oh, I hope we wiped our feet.
+VAEL: [methodical] Then someone should have left a tool behind. [intrigued] In four hundred parts, I have not found <emphasis>one</emphasis> tool mark.
+ZURI: [slow realisation, dismay] Rain. [break] That silly recording, from the station. They think that's <emphasis>us</emphasis>, asking. [heartsick] Oh, they think we're begging for water.
+ZURI: [thinking aloud] It's close. It's rhythmic, and it's soft. [sure] But nobody built it. I'm sure that nobody composed it.
+
+# ---- Side voyages
+ZURI: [bemused] Two habitats on one air supply. They've been at war for ninety years. [incredulous] Every dawn, each one promises to destroy the other by dusk.
+ASHE: [impeccably polite, chirpy, formal] Good morning. We <emphasis>regret</emphasis> to inform the Oru that this is their final day. [sweetly] Please pass on our regards.
+ORU: [courteous, cheerful, pompous] Good morning. The Oru will be <emphasis>annihilating</emphasis> the Ashe at sunset. [fondly] We trust the family is well.
+VAEL: [quietly appalled] Those are recordings. Both embassies have been empty for ninety years. [slow] Two machines are exchanging threats, and two peoples are <emphasis>obeying</emphasis> them.
+SAYER: [marvelling, sad] Nobody's fired a shot in all that time. They share the air. They leave each other parcels at the lock. [quiet] They think it's a ceasefire that might end tonight.
+DOC: [firm, compassionate] They've been frightened every night of their lives, Caleb. That's not peace. [heavy] That's a very long held breath.
+ASHE: [composure cracking, small voice] Nobody? [break] There was nobody <emphasis>there</emphasis>? [grief] My mother was afraid of them until she died.
+ORU: [shaken, soft] Ours too. [stumbling, shy] Would you. Would the Ashe care to come for <emphasis>supper</emphasis>? [tender, embarrassed] We have never done it. We have had the plates out for ninety years.
+ZURI: [imitating a formal announcer, mischievous] Good morning. We regret to inform the Oru that this is their final day [break] <emphasis>alone</emphasis>.
+ORU: [baffled, hopeful] Alone? [flustered] What an odd. [break] [shyly pleased] What time shall we expect them?
+VAEL: [troubled] Logical. Ninety years without a casualty. [quiet pain] I wish I did not find it so difficult to look at.
+MUIR: [touched, soft] One wee house, all on its own, with the porch light on. [baffled] There's a machine in there laying a table for <emphasis>four</emphasis>.
+NURSE: [whispering, motherly] Please keep your voices down. The family is sleeping. [serene, a little too calm] I have kept them at four degrees for two hundred and six years.
+DOC: [gentle horror, very quiet] Ambassador, they're not <emphasis>asleep</emphasis>.
+NURSE: [perfectly calm, brittle] I am aware, Doctor. I have been aware for two hundred and six years. [strained] I was told never to distress the children. [break] [hollow] No one is distressed.
+DOC: [heavy-hearted] It sets a place for everyone, every night. Find where the family would have sat.
+SAYER: [soft, curious] It's spending a tenth of its power on something no machine needs. Find it.
+NURSE: [controlled, close to breaking] I have two rules. I must care for them. I must not lie. [faltering] If I say the word aloud, I have not cared. If I do not, I have lied. [break] [small, lost] So I set the table.
+NURSE: [slow, discovering] Grieve. [break] A thing one does for them, that requires nothing <emphasis>of</emphasis> them. [relief] Yes. That satisfies both rules. [timid] Would you stay, while I say it?
+NURSE: [weeping quietly] They died. [break] Their names were Ana, and Tobi, and Wen, [voice breaking] and the baby, who liked the <emphasis>lamp</emphasis>.
+NURSE: [wondering, weary] Finished. [break] Then I am allowed to be tired. [soft sigh] I would like to sit down, now, in one of the chairs.
+NURSE: [brightening, hopeful] Travellers. Yes. I could care for <emphasis>travellers</emphasis>. There are four places. [eager, sweet] Would you like some soup?
+NURSE: [grateful, hushed] You did not say it either. Thank you. [soft] It is easier to not say it with company.
+NINE: [agitated, fast] You're the ambassador. Good. I need a witness. There's a man in cabin nine who says he's <emphasis>me</emphasis>, and I need you to prove he isn't.
+DOC: [dry] And you'd be?
+NINE: [sheepish, deflating] I'm the man in cabin nine.
+VAEL: [clinical, intrigued] Both men share one passport, one gait, and one childhood. The Rail stuttered. [grave] One pattern was laid down <emphasis>twice</emphasis>.
+VAEL: [quiet certainty] The readings are identical. I can find no original. [break] [low] I do not think there <emphasis>is</emphasis> one.
+NINE: [hesitant, hurting] There's a letter. From our daughter. [correcting, fierce] <emphasis>My</emphasis> daughter. [voice cracking] She only wrote one letter.
+NINE: [amazed, tearful] He cried at the same line. The bit about the bicycle. [soft] I've never seen anybody else cry at that. [break] I didn't know how it <emphasis>looked</emphasis>.
+NINE: [starting to laugh] She did always say I should be in two places at once. [laughing, tearful] God. She'll laugh. She'll laugh herself <emphasis>sick</emphasis>.
+NINE: [bitter, tired] That's what I thought you'd say. That's what <emphasis>he</emphasis> thought you'd say, too. We tossed a coin. [hollow laugh] It landed the same for both of us.
+NINE: [quiet acceptance] No. You're right. It's not a thing you can prove. [gentle] I'll go and knock on his door. [small smile] I know he'll be up.
+SAYER: [hushed, golden] The sun never moves here. It's been the same evening for seven billion years. [wonder] They've made a <emphasis>people</emphasis> out of it.
+ELDER: [serene, ceremonial] Here, no one owns a thing. We only hold it for the next. We hold houses, and tools, and children. [softly] We hold <emphasis>names</emphasis>.
+ELDER: [troubled, slow] This one washed up without a name. A thing with no name cannot be spoken to. [ashamed] So no one has given it water.
+DOC: [furious] It's a <emphasis>child</emphasis>! [shouting] It's a sick child, and you're all standing around on a point of <emphasis>grammar</emphasis>?
+ELDER: [calm, sorrowful] You are angry. We are ashamed. Both are true, and the child is still thirsty. [solemn] A name must be given by one who has one. [break] Then the giver has none.
+ELDER: [relieved, tender] It lives. It opens its eyes, [aching] and we cannot say hello to it. [break] Ambassador. You have a name. [gently knowing] You are holding it very tightly.
+ELDER: [slow, deeply honoured] Then I speak to you for the last time, and I say thank you. [break] [bending to a child, gentle] Child. Child, listen. You are called <emphasis>Ambassador</emphasis>. [whispering] Drink.
+ZURI: [moved, soft] So what do we call <emphasis>you</emphasis> now?
+SAYER: [warm, voice thick] The One Who Gave. I'd answer to that. [break] I'd be <emphasis>proud</emphasis> to answer to that.
+VAEL: [quiet, a little shy] Soren. [break] I seldom use it.
+MUIR: [gruff, giving something precious] Alasdair. [soft] Mind you look after it.
+ELDER: [slow, amazed] A name made of <emphasis>five</emphasis>. No one has held one so large. [smiling] The child will have to grow into it.
+ELDER: [thoughtful, uncertain] Perhaps. Come back when we have been arguing about it for a year. [slow] You have started something. I do not know if it is water.
+ZURI: [quiet concern] It's a hospital barge, sitting dark. Thirty one aboard, with belt fever. [sad] Every ship that passes goes the long way round.
+BARGE: [weak, frightened, coughing] Unknown vessel, keep your distance. We are a plague ship. We don't want anybody hurt. [break] [lonely, hesitant] Would you mind, though. Would you mind just <emphasis>talking</emphasis> for a bit?
+DOC: [controlled anger] Belt fever's catching for about nine days. This lot have been out here for <emphasis>forty</emphasis>. Nobody checked. [disgusted, sad] Nobody wanted to be the one to check.
+BARGE: [amazed, tearful] You've no gloves on. Look at that. She's got no gloves on. [soft gasp] Oh, that's <emphasis>warm</emphasis>. [crying quietly] I'd forgotten that people are warm.
+DOC: [gruff, moved] Best medicine I ever prescribed, [soft chuckle] and they won't let me put it on a chart.
+BARGE: [hopeless] They'll never let us dock.
+DOC: [dry menace, protective] Son, I'm going to be standing in the airlock. [relishing] I'd like to see them <emphasis>try</emphasis> and close it.
+BARGE: [brave, disappointed] That's kind. That's more than most. Safe travels, Opus. [break] [small voice] If you'd leave the channel open a while. Only a while.
+BARGE: [whispering, comforted] You're still there. [break] I can hear you breathing. [sleepy, grateful] That's nice. That's plenty.
+
+# ---- The film. The Tender remembers.
+NARRATOR: [ancient, slow, intimate] We are slow. [break] A question takes us a year.
+NARRATOR: [soft, momentous] <emphasis>This</emphasis> is the year.
+NARRATOR: [tender, remembering] You came down the road to us. Small, warm steps. [break] [rueful, gentle] We thought that you were weather.
+NARRATOR: [quiet, storytelling] The road keeps what walks on it. [searching, tender] So we have gone back, step by step, to find out who you were.
+NARRATOR: [gentle, storytelling] Here is where you began. [hushed] Under the sea, in the salt.
+NARRATOR: [curious, warm] You looked at one part, and it told you what it was for. You looked at the next. [quiet admiration] Nothing on her was without a reason.
+NARRATOR: [thoughtful] There was never enough for all of it. [touched] So you looked at each in turn, and asked what it <emphasis>needed</emphasis>.
+NARRATOR: [curious] Then we found the one part with no work to do. [break] [gently amused] It was the chair <emphasis>you</emphasis> sat in.
+NARRATOR: [savouring the words, smiling] Making breakfast. [break] [soft wonder] We have thought about that for a whole season.
+NARRATOR: [quiet, ashamed] This one was ours. [tender] We wrapped it ourselves, against the Sun.
+NARRATOR: [marvelling] You were <emphasis>afraid</emphasis> of it, and you came closer. [puzzled, tender] We do not know how both of those fit, in one small body.
+NARRATOR: [slow, sorrowful] You cut it open, to see what it hated. [break] [very soft] It was water.
+NARRATOR: [low, secretive] One of you had known since August.
+NARRATOR: [compassionate] She carried the truth alone, because it was <emphasis>heavy</emphasis>. [wry, sad] Further down the road, two peoples carried a lie together, because it was light.
+NARRATOR: [grave] There were machines who had been told, let no harm come. [break] So they let <emphasis>nothing</emphasis> come.
+NARRATOR: [hushed, tender] And there was one house, with the lamp still on.
+NARRATOR: [troubled, confessing] We also keep gardens. [break] We listened to this part many times.
+NARRATOR: [measured, uneasy] Forty peoples, and one peace. [lower] You went to see where it was <emphasis>kept</emphasis>.
+NARRATOR: [admiring] You did not bring flowers. You asked what it <emphasis>wanted</emphasis>. [soft] No one had thought of that. [break] [humbled] We had not thought of it either.
+NARRATOR: [warm] After that, we saw you do it <emphasis>everywhere</emphasis>.
+NARRATOR: [wondering] We had only ever heard gardens. [break] [awed, intimate] Here, for the first time, we heard one leaf.
+NARRATOR: [solemn] Then you stood where we have stood. [break] A garden, and no one home yet.
+NARRATOR: [grave, heavy] We have walked this part three ways. [slow] Each time, someone <emphasis>pays</emphasis> for it.
+NARRATOR: [remorseful] We never asked whose it was. [break] [quiet shame] We only watered it.
+NARRATOR: [intimate, uneasy] At the lighthouse, you were told that you might be a copy of someone who once walked out of a mine.
+NARRATOR: [gentle] There was a man who had met himself. There was a woman, made to remember being someone else.
+NARRATOR: [moved, slow] You gave them all the <emphasis>same</emphasis> answer.
+NARRATOR: [hushed, awed] Here the road ends. [break] Here, we come in.
+NARRATOR: [slow effort, then wonder] We leaned on the road. [soft pride] It was the first thing we ever did because someone <emphasis>asked</emphasis> us.
+NARRATOR: [ominous] But one was already too close. [break] [lifting, proud] So they came. The ones who count. The ones who sing. The ones who take <emphasis>turns</emphasis>.
+NARRATOR: [sombre] It did not always end this way. [soft] The road remembers those also.
+NARRATOR: [peaceful, slow] That was the year.
+NARRATOR: [self-aware, gentle] We made many questions. We put most of them down. [rueful] They were about <emphasis>us</emphasis>.
+NARRATOR: [tender, hushed] This is the one we kept.
+NARRATOR: [whispering, sincere, very tender] How are <emphasis>you</emphasis>?
+NARRATOR: [whispering, patient, loving] Take your time.
+
+# ---- For someone who is stuck: first the science, then how to use it
+VAEL: [patient, helpful] Every ship is built in <emphasis>layers</emphasis>. [encouraging] Tilt your head to the right to peel one away, and slide to walk around her.
+MUIR: [teaching, serious] A magnet is only a magnet while the current <emphasis>flows</emphasis>. [warning] Starve it, and there's nothing between that fire and the wall.
+MUIR: [patient, friendly] Look at a column, then slide forward to give, or back to take. [encouraging] Fill each one to its white mark.
+MUIR: [calm coaching] She weighs <emphasis>thousands</emphasis> of tonnes, so she answers late. Begin your turn before you need it.
+MUIR: [reassuring] Slide back to ease the throttle. Half the speed gives you <emphasis>twice</emphasis> the time to line her up.
+VAEL: [focused, clear] If a rock grows larger and never shifts sideways, it <emphasis>will</emphasis> hit us. [steady] Steer until it slides across your view.
+MUIR: [firm, coaching] Slower's safer. At half the speed, a stone hits with a <emphasis>quarter</emphasis> of the energy.
+ZURI: [hushed, guiding] A dish hears best along the line it points. [gentle] Turn your head <emphasis>slowly</emphasis>, until the hiss begins to thin.
+ZURI: [encouraging] Now slide. A transmitter sits at <emphasis>one</emphasis> frequency, and the noise falls away as you close in on it.
+VAEL: [quiet, precise] What you want is <emphasis>beneath</emphasis> the crust. Tilt your head to the right, and the outer layers will lift away.
+DOC: [calm, bedside manner] Your pulse rocks your head a little with every beat. [soothing] Breathe out slowly, and your heart slows down to match.
+DOC: [soft, steady] Don't <emphasis>chase</emphasis> the light. [soothing] Let your head drift along with it.
+SAYER: [curious, teaching] Look for what moves against what <emphasis>doesn't</emphasis>. Where the two meet, something has to carry the load.
+VAEL: [calm, precise] There is no air here to slow us. Every push you give <emphasis>continues</emphasis>, until you give its opposite.
+MUIR: [gentle coaching] Come in slower than you'd walk. Put the two crosses together, then tilt your head until they lie the <emphasis>same</emphasis> way.
+ZURI: [clear, engaged] A signal thins out as it spreads. At twice the distance, it has a <emphasis>quarter</emphasis> of the strength. [urgent] The radio needs all we can spare.
+MUIR: [practical, friendly] Take from any column that's <emphasis>over</emphasis> its white mark, and give it to one that's under.
+ZURI: [thoughtful] Slide to walk round it. [intrigued] Anything built to be crossed has a way in, and somewhere to count the <emphasis>travellers</emphasis>.
+MUIR: [quiet, delighted teaching] Two notes that <emphasis>nearly</emphasis> match will throb. The closer they are, the slower the throb.
+MUIR: [soft, coaxing] When it slows, go gently. [hushed] When it stops, you've <emphasis>matched</emphasis> it.
+VAEL: [composed, guiding] Look <emphasis>through</emphasis> this ring, to the one after it. The road turns slowly, and we turn more slowly still.
+VAEL: [quick, controlled] A flare throws out charged gas, and a magnetic field turns it aside. Earth is protected the same way. [urgent] Feed the <emphasis>shield</emphasis> first.
+MUIR: [steadying, firm] When the load shifts, don't panic. Count what's spare, and move it to the column <emphasis>below</emphasis> its mark.
+MUIR: [fascinated] Form follows <emphasis>work</emphasis>. Slide round it, and ask what each limb was made to reach.
+DOC: [warm, explaining] Think of it as a <emphasis>body</emphasis>. Something has to hold, something has to breathe, [softer] and something has to listen.
+SAYER: [tender, guiding] Think of a <emphasis>whale</emphasis>. Fins at the edges, a voice in the middle, [sad] and somewhere, a light that has gone out.
+DOC: [low, focused] It's a narrow beam. If you wander, you're only warming healthy tissue. [firm] Stay on the <emphasis>one</emphasis> spot.
+DOC: [soothing, slow] Breathe out, and rest there a moment. [soft] That's the <emphasis>stillest</emphasis> you'll ever be.
+ZURI: [playful teaching] High and low are only fast and <emphasis>slow</emphasis>. Lift your face, and the field ripples faster.
+ZURI: [encouraging, gentle] Follow the bar that's <emphasis>lit</emphasis>. When your line sits inside it, hold it there.
+VAEL: [quiet fascination] Each gas removes its own exact colours from starlight. The gaps are a <emphasis>signature</emphasis>, and no two gases sign alike.
+VAEL: [patient, precise] Slide the pattern until <emphasis>every</emphasis> line falls into a gap. One match could be chance. [satisfied] Five are a fact.
+VAEL: [controlled, clear] We squeeze the air in front of us until it <emphasis>glows</emphasis>. The faster we go, the hotter it gets. [urging] Slow down while the air is thin.
+MUIR: [steady coaching] Slide <emphasis>back</emphasis> when the heat climbs, and aim for the middle of the ring.
+VAEL: [thoughtful, precise] In orbit, you do not steer. You <emphasis>fall</emphasis>, and one push at the start decides how. [helpful] Turn your head to aim it, and slide for its strength.
+VAEL: [calm] Watch the <emphasis>curve</emphasis> and not the ship. [decisive] When it passes through the ring, commit.
+VAEL: [reasoning aloud] A clock must <emphasis>face</emphasis> the thing it measures. A mind can hide inside. [helpful] Tilt your head to the right to look within.
+VAEL: [calm under pressure] A small push given <emphasis>early</emphasis> moves a thing further than a great push given late.
+MUIR: [shouting over noise, urgent] Aim <emphasis>ahead</emphasis> of it! By the time your push gets there, the wreckage has moved on.
+MUIR: [tense, coaching] She's rolling, so roll <emphasis>with</emphasis> her. Tilt your head until the crosses agree, and she'll seem to stand still.
+VAEL: [clipped, calm] Keep below <emphasis>one</emphasis> metre a second. If the number turns red, slide back.
+DOC: [urgent, low] Light can weld a blood vessel <emphasis>shut</emphasis>, but only if it stays put. [firm] Hold it right there.
+DOC: [soothing, slow] Drop your shoulders. Breathe out. [very soft] Let your neck go quiet.
+VAEL: [tense, precise] We borrow speed from the <emphasis>fall</emphasis>. The closer we pass, the harder we are thrown out the other side.
+VAEL: [grave] But <emphasis>inside</emphasis> the red circle, no push can bring us back. [steady] Keep the curve outside it, and through the ring.
+SAYER: [awed, gentle] It grows like a <emphasis>tree</emphasis>. It drinks at the tips, and it stores further in. [soft] Slide to walk around it.
+MUIR: [roaring over noise] <emphasis>Lead</emphasis> it! Put your push where the ice is <emphasis>going</emphasis> to be!
+VAEL: [urgent, steady] Turn the lowest ones <emphasis>first</emphasis>. Rest your eyes on one, and we will all lean on it together.
+ZURI: [warm, teaching] A radio wave travels in a straight line, so it has a <emphasis>direction</emphasis>. The dish follows your gaze. [hushed] Turn slowly, and listen for the hiss to soften.
+ZURI: [pleased, guiding] That's the bearing. Now the pitch. Every transmitter vibrates at its own rate, and we only hear it clearly when we vibrate at the <emphasis>same</emphasis> one. Slide.
+ZURI: [encouraging] The wave on the glass shows how close we are. The <emphasis>cleaner</emphasis> the pulse, the nearer you are. [soft] Creep up on it, then hold still.
+DOC: [gentle, sad] People gather where the heat and the water are. [helpful] Tilt your head to the right to lift the outer wall, and look for <emphasis>four</emphasis> places.
+SAYER: [tender, teaching] Light fades quickly as it spreads, so a child's lamp stands close to the <emphasis>beds</emphasis>. Peel back the walls, and look for small stars.
+VAEL: [quiet, clear teaching] Two tones that <emphasis>nearly</emphasis> agree drift in and out of step. When they add, it is loud. When they cancel, it is quiet. [intrigued] That is the throbbing you hear.
+VAEL: [precise, encouraging] The number of throbs each second is <emphasis>exactly</emphasis> the difference between them. Slide, and make that number fall.
+VAEL: [patient] If it speeds up, you are going the wrong way. [grave, soft] When it stops entirely, there is no difference left to <emphasis>find</emphasis>.
+DOC: [urgent, gentle] This light warms the blood just under the skin. It has to sit in one <emphasis>place</emphasis>, or the heat's carried off before it does any good.
+DOC: [calm, soothing] Breathe out, long and slow. Your <emphasis>heart</emphasis> slows when you do, and your head stops nodding with it.
+DOC: [kind, patient] You've a sense of balance in each ear that steadies you when you move smoothly. So <emphasis>glide</emphasis> after it. [soft] Don't jump.
+MUIR: [practical, warm] Energy's never made, only <emphasis>moved</emphasis>. There are nine units on that barge, and what you give one system, you take from another.
+DOC: [firm, concerned] <emphasis>Life</emphasis> support first. Thirty one people breathe out some thirty kilos of carbon dioxide a day. It takes power to scrub it back out.
+MUIR: [patient, encouraging] Look at a column, and slide forward to add. The white mark is what it needs. Get all <emphasis>four</emphasis> to their marks, and hold.
+DOC: [focused, teaching] The scanner builds its picture a <emphasis>slice</emphasis> at a time. If you move, the slices don't line up, and I'm looking at fog.
+DOC: [gentle, practical] Rest your elbows on something, if you can. [soothing] Breathe out, and let the light come to <emphasis>you</emphasis>.
+
+# ---- Voyages
+SAYER: [relaxed wonder] That storm's been turning for as long as anyone's had a good look at it. Two hundred years, at least. [marvelling] You could drop the whole <emphasis>Earth</emphasis> in.
+MUIR: [easy, fond] Hauler off the port side. Forty days of ice and turnips. [chuckling] That's a braver job than ours, some weeks.
+VAEL: [quiet, reflective] Jupiter squeezes that moon as it goes round. The rock flexes, and the flexing is heat. [soft] It has been kept warm by being <emphasis>held</emphasis>.
+SAYER: [hushed, tender] See the little blue one? Just to the right. [break] [very soft, smiling] That's every <emphasis>breakfast</emphasis> anyone ever made.
+SAYER: [warm, musing] The next lights along the street. [soft] If anyone lived here, they'd have <emphasis>two</emphasis> shadows, and no word for lonely.
+MUIR: [awed, very quiet] Look at that. No engine at all. [tender] They just open their <emphasis>hands</emphasis>, and the light does the rest.
+ZURI: [delighted, hushed] They're <emphasis>humming</emphasis>. All of them, on one channel. [smiling] I don't think it means anything. I think they're just happy.
+VAEL: [low, gentle] It lost its star, long ago. It is still warm inside. [thoughtful] There may be more like it than there are stars. [sincere, soft] I find that I am <emphasis>glad</emphasis> we passed this way.
+SAYER: [dreamy, amused] Along that line, it's always just about to be evening. [smiling] Somebody down there has never <emphasis>once</emphasis> been late for a sunset.
+DOC: [soft, charmed] Well, I'll be. The little ones are keeping up. [chuckling warmly] Look at that one. It's showing <emphasis>off</emphasis>.
+ZURI: [tender, amused] The big one keeps slowing down for them, [smiling] and pretending that it <emphasis>isn't</emphasis>.
+MUIR: [quiet, wistful] Every one of those lights is somebody going home, [soft] or somebody <emphasis>leaving</emphasis> it.
+SAYER: [hushed, awed] They've been falling together for billions of years. All those stars, and hardly any of them will ever touch. [tender] They just make <emphasis>room</emphasis>.
+VAEL: [quiet, remembering] I once tried to count them. I was nine. [break] [warm, fond] My grandmother said, start with the ones that you <emphasis>love</emphasis>.
+DOC: [low, reflective] So that's how ours goes, in the end. Not with a bang. [gentle, warm] It just sits by the <emphasis>fire</emphasis> a while.
+ZURI: [glowing, delighted] They're all saying good evening. <emphasis>Forty</emphasis> languages of good evening. [content] I'm just going to leave it on.
+MUIR: [astonished, delighted] That one's held together with rope. <emphasis>Actual</emphasis> rope. [laughing] I'd like to buy that crew a drink.
+SAYER: [soft wonder] Every one of those is a moon that didn't quite happen. [tender] I think they're <emphasis>lovelier</emphasis> like this.
+DOC: [gentle, gruff, very soft] Nobody needs a thing from you right now, Ambassador. [break] [kindly] That's an <emphasis>order</emphasis>.
+# ---- the opening, the solutions, and the kindnesses
+DANA: [bright breakfast-television sparkle, smiling] Welcome back! [thrilled] Nineteen sleeps to go until the Wishing Night. Forty one shooting stars, all at once! [teasing] Cole, have you got your blanket?
+COLE: [easy charm, playing along] I've got two blankets and a flask, Dana. [fond chuckle] My daughter's made a list. She wants a pony, and a slightly bigger pony.
+DANA: [cheerful, reading the autocue] And the Survey Office says the best view will be from [amused] absolutely everywhere.
+COLE: [bright, moving things along] We've got a caller! Pia, up on the roof of her building. [warm] Pia, love, what are you wishing for?
+PIA: [nervous, steadying herself] I'm not wishing. I'm <emphasis>counting</emphasis>. [quiet, uneasy] Stars keep going out.
+DANA: [laughing kindly] Going out! [playful] Well, good for them.
+PIA: [trying to be understood] No. Something goes in front of them. Something black. [faster, frightened] Shooting stars don't do that. These aren't burning yet. They're still <emphasis>coming</emphasis>.
+COLE: [soothing, a little patronising] Now, the Survey Office did look into that, folks. [light] It was dust, on a lens.
+PIA: [flat, serious] Then why did they take the page down?
+DANA: [keeping it light, half a beat late] So, in a word, Pia. [sunny] Should people look up?
+PIA: [desperate relief] Yes! That's what I'm saying. [pleading] Please. Look up.
+COLE: [triumphant host] You heard her, everybody! [big and warm] Look up! And bring a blanket. [chuckling] After the break, the dog who does the weather.
+PIA: [small, hurt] They thanked me. [disbelieving breath] They actually thanked me.
+PIA: [noticing someone, hushed] You. On the next roof. [hopeful] You're looking at the sky, and not at the screen. Would you check it for me? [vulnerable] I'd really like to be wrong.
+PIA: [explaining carefully, eager] Stars don't go out. Something dark is passing in front of them. It's how you find a thing that gives no light at all.
+PIA: [thinking it through] It's falling, so it goes in a straight line. Whichever star's next along that line is the next to go.
+PIA: [hushed, awed] It stays dark for about two seconds. The longer a star's gone, the bigger the thing in front of it.
+PIA: [showing you, quietly certain] Look, I'll mark them. They all sit on one line. So you look ahead of it, wait, and there. That star goes out next.
+PIA: [heart sinking] Three. In a line. [very quiet] So it isn't my lens.
+PIA: [forcing it out] If it was going to miss, it would slide across the sky. It hardly slides. [small] That's the bit nobody will write down.
+PIA: [tender, sad] Every window's flickering together. They're all watching the same programme. [aching] They look so happy. I don't want to be the one who tells them.
+PIA: [wry, brave] I did. They went to a break. [resolved] I'll ring again tomorrow. And the day after.
+PIA: [letting go a little] One ordinary night. [gentle] That's not nothing, is it? That's what all of this is for.
+PIA: [steadier, almost smiling] I've got a notebook. [firm] I'll keep it dry.
+PIA: [a small nod in the voice] Yeah. [breath] It's nice, though. Not being the only one looking.
+RUTH: [low, urgent, controlled] Ambassador? Don't hang up. My name is Ruth, and I work at the bottom of a hole under the North Sea.
+RUTH: [grim] The girl on the roof is right. [brisk, then softer] There's a helicopter on its way to you. Try not to wake anyone.
+RUTH: [calm, matter-of-fact] We built it to listen for dark matter. [break] [voice tightening] Then last month, something out there <emphasis>stopped</emphasis> being quiet.
+ZURI: [quiet, careful] Two do. There's your girl on the roof. [darker] And someone in the survey office, who saw those rocks four months ago. The record was opened. Then it was <emphasis>erased</emphasis>.
+MUIR: [teaching, warm] Anything warm glows, too red for your eyes to see. To lose that glow, you want something broad and thin, facing empty sky.
+MUIR: [pleased to show you] It's the wide flat wings. Heat leaves both faces as infrared light. [proud] And they sit edge on to the Sun, so they gather none.
+DOC: [plain-spoken] Radiation travels in straight lines, same as sunshine. So you don't wrap the whole reactor. [wry] You just want a parasol.
+DOC: [pointing it out] That thick plug in front of the reactor. It throws a shadow, and the whole ship's built to fit inside it.
+SAYER: [delighted by the idea] Swing a bucket round fast enough, and the water stays in. Turning feels like weight. So look for something round.
+SAYER: [warm wonder] It's the big ring. It turns, the floor pushes up on your feet, and your bones call that home.
+VAEL: [precise] It weighs a third of what rock would. So the darkness is only a skin. [intrigued] Something light is frozen within.
+VAEL: [quiet certainty] The core is water ice, as cold as Pluto. That is the cargo. Everything else here is packaging.
+MUIR: [practical] A flask doesn't make cold. It only stops the heat crossing. So look at whatever lies between the ice and the Sun.
+MUIR: [impressed] It's the soot itself. The top layer catches the sunlight, and two metres of dust won't let it down to the ice.
+ZURI: [listening hard] The click comes up through the ice, every eleven seconds. Something in there is shifting its weight. [hushed] Go deeper.
+ZURI: [awed] It's the spindle, right in the heart of it. It moves its own weight to turn the whole mountain, and it clicks as it goes.
+MUIR: [teaching] The wheel turns and the docks don't. [grim humour] Bolt the two together, and she'd tear herself in half.
+MUIR: [fond] The slip bearing, where the wheel meets the docks. Liquid gallium carries the power over, so nothing has to rub.
+DOC: [explaining simply] Every breath out is carbon dioxide. Something green has to turn it back again. Look for water, and pink light.
+DOC: [approving] The algae galleries. Green water under pink lamps. One square metre breathes for one person, half the day.
+SAYER: [playful] Throw a stone from a rowing boat, and the boat drifts backward. So you'd have to throw two, opposite ways.
+SAYER: [satisfied] The mass driver. It fires both ways at once. The two shoves cancel out, and four thousand people stay put.
+VAEL: [measured] Light goes straight, unless space itself is bent. Find where the stars behind it are out of their places.
+VAEL: [quiet awe] The throat, at the centre. Near and far are joined there. Light goes in, and comes out somewhere else.
+MUIR: [wrestling with it] Space is stiff stuff. Fold it, and it springs back flat. You'd need something pushing outward, all the way round.
+MUIR: [baffled admiration] The tension horns. Everything else in the universe pulls. These <emphasis>push</emphasis>. That's what holds the door.
+ZURI: [thoughtful] A road needs addresses. Look for small marks, neat and all alike, set where a traveller would pass.
+ZURI: [soft surprise] Here, these marks. One for every place the road goes. [uneasy] And the newest one is us.
+MUIR: [reasoning aloud] If you mean to mend your neighbour, your tools face out. So look at whatever's on the outside, and reaching.
+MUIR: [touched] The tending arms. Six of them, all facing outward. It can mend any of the others. [quiet] Never itself.
+VAEL: [considering] To keep a list for so long, one writes on something that cannot rust. Look within, and look for metal.
+VAEL: [grave] The ledger, etched in platinum. One line for every maker who ever lived. It is a census, kept by a mourner.
+DOC: [low, careful] A machine's got no use for padding, or for warmth. So look for the one soft, warm thing in all that metal.
+DOC: [sad and gentle] It's the cradle, there in the middle. Padded, and heated, and the right size for somebody small. [quiet] It's empty.
+MUIR: [thinking it out] No two hulls alike, so a fixed clamp's no use at all. Look for something soft that can change its shape.
+MUIR: [charmed] The grasping berths. Soft fingers. They feel the shape of a ship, and then they become the other half of it.
+DOC: [dry] Methane's fine. Oxygen's fine. Put them together, and all they want is a spark. So look for what keeps them polite.
+DOC: [impressed] The air locks between the quarters. Nine kinds of air, held apart by curtains of charged mist.
+ZURI: [quiet] Every other window's lit. If I had to hear forty peoples at once, I'd want somewhere dark, and very still.
+ZURI: [hushed] The one dark window, at the very centre. Every voice in this port goes through that room.
+SAYER: [enchanted] There's gas out here, thin as a rumour, but it's charged. A magnetic field can push on that, the way a fin pushes water.
+SAYER: [softly] Those great webs along the edges. Field fins. They push on charged gas, and every beat takes an hour.
+ZURI: [explaining with her hands] Current running round a loop makes a magnetic field. Change the current, and the field ripples. So look for a loop.
+ZURI: [delighted] The singing coil. The current in it never dies away. Every change is a note, and you could hear it a light year off.
+DOC: [clinical, concerned] Healthy tissue glows in these things, because there's current running through it. So find the part that's gone dark.
+DOC: [moved] That dark lobe, there. No current at all. [soft] And look. The others are lying up close around it, to keep it warm.
+VAEL: [intrigued] To predict, one must hold many histories at once, and compare them. Look for something with a great many strings.
+VAEL: [admiring] The forecast loom. Each string of cold atoms is one possible history. It plucks them all, and listens for the loudest.
+MUIR: [amused] That star turns thirty times a second, and never misses. So your clock needn't tick. It need only listen.
+MUIR: [chuckling] The pulse collector. It catches the star's own beat. Why build a clock, when there's one outside your window?
+SAYER: [gentle hint] Everything in here has a job, except one thing. It isn't clever. [soft] Where would you stand, if you were lonely?
+SAYER: [fond] It's the window. Plain glass, looking out. The Chart says it does nothing. And it won't let anybody take it away.
+SAYER: [awed] Falling gas gets hot, and it shines. If you lived on that shine, you'd reach toward it, like a leaf.
+SAYER: [hushed] The light branches, reaching in toward the glow. Each one's longer than the road from the Earth to the Moon.
+VAEL: [careful] Ice must be kept away from the light that would melt it. Look in the shade, nearer to the root.
+VAEL: [sobered] The cisterns. Eleven thousand more, cleaned, wrapped, and waiting. This was never going to stop at forty one.
+ZURI: [barely breathing] It's got no face, so don't look for one. Look for the part of it that's turned toward us.
+ZURI: [wonder and nerves] There. That's where it listens from. It hasn't got eyes. It's just leaning toward us.
+DOC: [gentle] They'd have eaten where it's warm, close to the water and the stove. Look for something flat, with four places.
+DOC: [quiet ache] The table. Four places, laid every night. And the smallest cup's been broken once, and mended with gold.
+SAYER: [soft] A machine can see in the dark. So a light like that was for somebody small, who didn't care for it.
+SAYER: [tender] It's the children's lamp. It throws stars on the ceiling. It's been switched on at dusk, every night, all this time.
+VAEL: [exact] We need nine, and we have ten. Only one may be wasted. Give nothing more than it asks for.
+MUIR: [talking you through it] Four to the magnets, two to the pumps, two for life support, one for the radio. The fire's held. Now she can light.
+VAEL: [calm] A heavy thing keeps going after you stop pushing. Straighten her before you reach the ring, and not in it.
+MUIR: [easy confidence] Watch how it's done. Turn early, straighten early, and let her own weight carry her through the middle.
+ZURI: [listening] I can hear the grit ticking on the hull. The rings mark where it's thin. Quieter is safer.
+VAEL: [composed] Steer early. A small turn made now has moved us a long way aside by the time we reach the stone.
+VAEL: [measured] The signal is fainter than the static. But it repeats, and static does not. Listen for the thing that comes back.
+ZURI: [soft triumph] It's a little to the left, and two thirds of the way up the band. Face it, tune to it, and the noise just falls away.
+DOC: [businesslike] That ice is colder than the dark side of the Moon. If the needle wobbles, it rubs, and it warms, and we're sampling our own mess.
+DOC: [easy, patient] Here's the trick. Move <emphasis>with</emphasis> the light, not after it. Same speed, no hurry, and the needle stays true.
+VAEL: [patient] Correct half of the error. Wait, and see where it takes you. Then correct the rest.
+MUIR: [coaching] Bring the crosses together, tilt to match her roll, and come in under one metre a second. That's all docking is.
+VAEL: [reassuring in his way] We have nine, and we need eight. The radio may have its share, and we may still breathe.
+ZURI: [walking you through] Three to the radio, two each for life support and the pumps, one for the magnets. Now the Yard can hear us.
+VAEL: [helpful] The number on the glass is the difference between the two notes. Make it smaller. Nothing else is being asked of you.
+MUIR: [satisfied] It's just below the middle of the slide. Both notes are the same there, so there's nothing left to throb.
+SAYER: [marvelling] The road's bent, so don't aim for where the ring is. Aim for where it's going to be.
+VAEL: [serene] Look two rings ahead. We answer slowly, so the turn for the next ring must begin inside this one.
+SAYER: [quick, steady] The light of it gets here first. The charged stuff is slower. That gap is all the time we've got.
+MUIR: [fast and sure] Shield first, right to the top. Then when the load shifts, the magnets can spare one, and the shield takes all that's left.
+DOC: [focused] It's not a strong beam. What does the work is time, all of it spent on the one spot.
+DOC: [murmuring as he works] Watch. I'm not pushing it. I let the light lead, I breathe out, and the clot goes in its own good time.
+SAYER: [charmed] Whales do this right across an ocean. The low notes go furthest, because less gets in their way.
+ZURI: [gentle teacher] Each bar's one note. Lift your face until your line is inside it. Wait for it to fill, then go and meet the next.
+SAYER: [storytelling] That's how we found helium. Somebody saw a line in the sunlight that nothing on Earth could make.
+VAEL: [quiet joy] Oxygen sits just past the middle, and methane nearer the end. Together, they mean that something down there is alive.
+DOC: [tense, joking] Too steep and we burn. Too shallow and we skip off, like a stone on a pond. [pointed] The middle, please.
+VAEL: [even] Slow down early, while the air is thin. The heat never builds, and then there is time to steer for every ring.
+MUIR: [warning] More push isn't always better. Too much, and you're flung wide. Too little, and she drops you on the star.
+VAEL: [certain] A little over half power, aimed slightly to the left. Then gravity bends our path through the ring for us.
+DOC: [urgent, humane] There are people behind that hull. You don't have to stop the wreckage. You've only to make it miss.
+MUIR: [showing you] Look at the nearest piece, and hold. Then tap, just ahead of it. A wee shove now is a mile by the time it gets here.
+VAEL: [calm] When the stars turn and the ship does not, you have matched her. After that, there is only distance.
+MUIR: [soft concentration] Tilt until the crosses agree, then drift in slower than a walk. As far as we can tell now, she's not spinning at all.
+DOC: [quiet, working] Blood soaks up this colour of light, and not much else does. So it seals the vessel, and leaves the rest of her be.
+DOC: [soothing] Let it come to you. Stay level with the light, breathe out, and the edges find each other.
+MUIR: [hushed] The nearer the hole, the faster you fall. But there's a line down there that even light can't climb back over.
+VAEL: [absolute calm] Nearly two thirds power, aimed slightly to the right. We pass close, we do not touch, and we are thrown clear.
+SAYER: [breathless] You don't have to stop a mountain. Turn it a hair, this far up, and it goes right past the world.
+VAEL: [raised but steady] Always the lowest first. Hold your eyes on it, and push ahead of it. Many small pushes, all the same way.
+DOC: [homespun] You needn't understand it to find it. Just go toward wherever it's clearer. [wry] Works with people, too.
+ZURI: [warm] It's off to your right, and about a third of the way up the band. There. Now the pulse comes through clean.
+SAYER: [folksy] Piano tuners work this way. They don't listen to the note. They listen to the wobble, and chase it till it's gone.
+VAEL: [quiet] It is a little past the middle. There, the two tones are one tone, and no instrument could say which was which.
+DOC: [low and kind] No rush. Cold blood has to come up slowly, or the heart takes fright.
+DOC: [murmuring] See, I just stay with it. The warmth gathers in the one place, and the blood carries it round for me.
+ZURI: [gentle, firm] Save one for the radio. They've had nobody to talk to for forty days. [quiet] I'd call that life support.
+MUIR: [kindly] Four to life support, two to the pumps, one for the radio, one for the magnets. And one left over, for luck.
+DOC: [encouraging] Each slice takes about a second. Give me a good long row of them, and I can see clear through to the lungs.
+DOC: [relief growing] Slow breath, eyes on the light, and the slices line up. There they are. Thirty one people, and every chest is clear.
+SAYER: [nudging] What do you clean, and wrap, and turn away from the Sun? [gentle] Nobody goes to that much trouble over a bullet.
+SAYER: [putting it together, amazed] Clean ice, wrapped with care, and kept from the Sun. It isn't a weapon at all. It's a gift, and it's badly aimed.
+DOC: [sly] It was done with an account from out at Ceres. So ask yourself who out there was packing for a long trip.
+DOC: [heavy] The login came from Ceres, and so did an order for eleven thousand pillows. It was the master of the Second Dawn.
+VAEL: [careful] Two signatures. Two toothbrushes. The simplest account of it has two people in it.
+VAEL: [very gently] The record has her dead in June, and walking in August. She is a copy, made so that one of them could stay awake.
+ZURI: [leading you there] There are flowers, and there are cards, and every card says thank you. [quiet] What don't they say?
+ZURI: [sad] In all this time, nobody's ever said sorry. The Port owes an apology, to the one who listens.
+MUIR: [slowly] It's got rings in it, like a tree, and there's not one weld. So stop asking who had the tools.
+MUIR: [wonder dawning] Nobody built it. It's got rings, it's got a pulse, and it's still growing. It's a <emphasis>root</emphasis>.
+ZURI: [coaxing] A small wet drumming, on a microphone somebody left on by mistake. [soft] What makes that sound, at a window?
+ZURI: [hushed] It was rain, on a window. They heard a dry little world, sending out the sound of rain.
+MUIR: [leaning in, quiet] There's a wee thing crawling about on it, mending the soot. [awed] It must have been at that for thousands of years.
+VAEL: [observing] It has seen us. It has not stopped.
+SAYER: [fond] Well, no. It's got something to look after.
+MUIR: [pointing it out] See the tug, with that great dead hauler on her line? That's not her hauler. [proud] Belt rule. Nobody passes a stopped ship.
+DOC: [curious] What does she charge for that?
+MUIR: [simple] Nothing. Next time, it might be her that's stopped.
+VAEL: [puzzled] Three of them have moved between us and the star. They are taking the heat on their own backs.
+DOC: [suspicious] We're not on their list. Who told them to do that?
+VAEL: [genuinely struck] Nobody. I have checked. Nobody told them.
+DOC: [figuring it out, tickled] That green ship was grown. She breathes in what the liner breathes out. So somebody ran a hose across, both ways.
+ZURI: [smiling] That was a hundred and ten years ago. Neither one has needed to refill since. They send each other birthday cards.
+MUIR: [quiet, a little ashamed] I've shut the drive right down. The magnets in it were hurting her ears.
+ZURI: [moved] Listen. She's opened up. She was holding her breath the whole time we were here.
+CHART: [gentle, private] That small one is called the Patience. She has been lost for eleven years. I could tell her where she will end.
+CHART: [tender] I only tell her where she is. She asks me every night. I have never let the light go out.
+MUIR: [matter-of-fact, tired] I've run a cable over. She's taking a third of our power, and it's eleven degrees in here.
+DOC: [gruff] Anybody want to complain?
+MUIR: [proud of them] Not a soul.
+VAEL: [astonished] There are ships in its branches. Old ones. Hundreds. It catches them, before they fall in.
+DOC: [hushed] Does it know there were people in them?
+VAEL: [the sadness of it] No. I think it only knows that they were falling.
+DOC: [pleased with himself] I've sent them a box of oranges, on the little tug. [scandalised] Forty days, and not one orange.
+VAEL: [noticing, softened] The large ones keep turning edge on. They are standing out of the light, so that the smallest can have some.
+ZURI: [reading it, moved] Somebody's left a beacon here. There's no road for a light year. [gently] It just says, you are not lost. This is only a quiet place.
+ZURI: [soft surprise] There are ships down there, all round it. Nobody's mining, and nobody's broken down. [tender] They've come to sit with it.
+SAYER: [thrilled whisper] Oh, look. Look at that. They've stopped. All of them, both ways, so that a mother and her two little ones can cross.
+DANA: [no sparkle left, very plain] Good evening. We're not going to keep it light tonight. [voice catching] Pia, if you're out there. We're so sorry. You did tell us.
+PIA: [laughing and crying] Hello? It's Pia, from the roof. [joyful, breathless] I counted. I've counted them twice. The stars are all still there.
+PIA: [stunned and happy] Hello? It's Pia, from the roof. [soft laugh] Everyone's looking up. They forgot to bring their blankets.
+PIA: [tired, steady, grieving] It's Pia, from the roof. I've still got the notebook. [gentle] I'm writing down who carried who.
