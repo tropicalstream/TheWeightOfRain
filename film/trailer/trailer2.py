@@ -23,13 +23,13 @@ CUT = [
  (71.5, 73, 'n_chart', 9.5, 0, 0, at_(2560, 280, 0)), (73, 74.5, 'n_listen', 4, 0, 0, W), (74.5, 76.2, 'n_keep', 6.2, 0, 0, at_(1600, 760, 330)), (76.2, 77.5, 'n_ember', 4.4, 0, 0, at_(1600, 800, 480)),
  (77.5, 78, 'n_coats', 6.6, 0, 0, at_(2400, 520, 60)), (78, 78.5, 'n_nurse', 9, 0, 0, at_(2240, 500, 100)), (78.5, 79, 'n_war', 6, 0, 0, W), (79, 79.5, 'n_row', 6, 0, 0, W),
  (79.5, 80, 'n_barge', 12.8, 0, 0, at_(1920, 800, 220)),
- (80, 85, 'n_tree', 6, 0, 1, at_(2560, 100, 0)), (85, 86, None, 0, 0, 0, 0), (86, 96, 'title', 0, 0, 0, 0)]
+ (80, 84.8, 'p_hole', 9, 0, 1, W), (84.8, 86, None, 0, 0, 0, 0), (86, 96, 'title', 0, 0, 0, 0)]
 # when, first words of the line, from, to (seconds of the recording), how loud, over a radio?
 SAY = [(1.5, "I'm not wishing", 0, 5.2, 1, 0), (6.9, 'No. Something goes', 0, 10.26, 1, 0), (18.8, "Yes! That's", 2.7, 4.5, 1, 0),
  (22.4, 'And this is what', 0, 2.85, 1.2, 0), (25.8, "She's called the Opus", 0, 3.35, 1.2, 0), (29.8, "And you're the amb", 0, 6.95, 1.15, 0),
  (38.2, 'Before we go, I have', 0, 3.2, 1.15, 0), (41.7, 'The ground remembers', 0, 4.75, 1.15, 0), (46.8, "So that's the patient", 0, 6.6, 1.2, 0),
  (58.7, 'Find out who.', 0, 7.3, 1.35, 0), (66.3, 'We are here. We', 0, 7.9, 1.35, 0), (74.4, 'Then one maker', 0, 5.6, 1.5, 0),
- (80.4, 'You asked for rain. We are', 0, 5.2, 1.25, 0)]
+ (81.3, 'You asked for rain. We are', 5.3, 7.9, 1.35, 0)]
 
 def mix(score, out):
     m, r = sf.read(score, dtype='float64'); assert r == S; T.SAY = SAY; v = T.talk(); e = signal.sosfiltfilt(signal.butter(1, 5, fs=S, output='sos'), np.abs(v)); n = np.arange(len(m)) / S
