@@ -126,11 +126,13 @@ If you move a cut in `make.py`, move the times in `story.txt` too. `make.py` and
 
 ## The trailer
 
-`film/trailer/The Weight of Rain - trailer.mp4` is 98 seconds long (1920×1080, 30 fps). It tells the opening up to Zuri's introduction, then shows 27.5 seconds of other scenes and the title card.
+`film/trailer/The Weight of Rain - trailer 2.mp4` is the current one, 96 seconds long (1920×1080, 30 fps). It keeps only the rooftop and the asteroids from the opening film. The rest is the game: the Opus and Zuri, the drying Earth, the road opening, and each people moving. It ends on a question.
+
+`film/trailer/trailer2.py out.mp4` cuts it and `film/trailer/music2.py` composes its score. `film/trailer/shots.txt` lists its takes, except the black hole at the end, which is in `film/shots.txt`.
+
+The first trailer, `film/trailer/The Weight of Rain - trailer.mp4`, is 98 seconds long (1920×1080, 30 fps). It tells the opening up to Zuri's introduction, then shows 27.5 seconds of other scenes and the title card.
 
 `film/trailer/trailer.py out.mp4` cuts it from the opening film's clips and `film/takes`. `film/trailer/music.py` composes its score on the instruments in `tools/score.py`. Both work to the same beat: 120 a minute, with a downbeat on every even second. The words on the title card are at the top of `trailer.py`. It needs Python with numpy, scipy, soundfile and Pillow, and ffmpeg on a Mac.
-
-`film/trailer/The Weight of Rain - trailer 2.mp4` (96 seconds) keeps only the rooftop and the asteroids from the opening film. The rest is the game: the Opus and Zuri, the drying Earth, the road opening, and each people moving. `trailer2.py out.mp4` cuts it, `music2.py` composes its score, and `film/trailer/shots.txt` lists its takes.
 
 ## A drying world
 
