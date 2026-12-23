@@ -564,7 +564,7 @@ DOC: [impressed] The air locks between the quarters. Nine kinds of air, held apa
 ZURI: [quiet] Every other window's lit. If I had to hear forty peoples at once, I'd want somewhere dark, and very still.
 ZURI: [hushed] The one dark window, at the very centre. Every voice in this port goes through that room.
 SAYER: [enchanted] There's gas out here, thin as a rumour, but it's charged. A magnetic field can push on that, the way a fin pushes water.
-SAYER: [softly] Those great webs along the edges. Field fins. They push on charged gas, and every beat takes an hour.
+SAYER: [softly] Those great webs along the edges. Field fins. They push on charged gas, and one slow beat carries her for miles.
 ZURI: [explaining with her hands] Current running round a loop makes a magnetic field. Change the current, and the field ripples. So look for a loop.
 ZURI: [delighted] The singing coil. The current in it never dies away. Every change is a note, and you could hear it a light year off.
 DOC: [clinical, concerned] Healthy tissue glows in these things, because there's current running through it. So find the part that's gone dark.

@@ -133,7 +133,7 @@ class Inspect(spec: ActSpec, s: Stage) : Act(spec, s) {
     fun pick(): Inst? {
         val base = obj.matrix(); val eye = s.cam.eye; val aim = s.aim(); val ref = max(m.radius, 1f); var best: Inst? = null; var score = 1e9f
         val o = Array(m.groups.size) { V(0f, 0f, 0f) }; val d = Array(m.groups.size) { V(0f, 0f, 0f) }
-        for ((g, q) in m.groups.withIndex()) { val inv = M4.inv(q.matrix(s.scene.time * obj.spinRate)?.let { M4.mul(base, it) } ?: base); o[g] = M4.point(inv, eye); d[g] = M4.dir(inv, aim).unit() }
+        for ((g, q) in m.groups.withIndex()) { val inv = M4.inv(obj.limb(g, q, s.scene.time)?.let { M4.mul(base, it) } ?: base); o[g] = M4.point(inv, eye); d[g] = M4.dir(inv, aim).unit() }
         val cone = s.tanY * .035f
         for (p in m.insts) {
             if (obj.only >= 0 && p.group != obj.only) continue
@@ -161,7 +161,7 @@ class Inspect(spec: ActSpec, s: Stage) : Act(spec, s) {
         if (want !== cur && wantT > if (card != null) .8f else .09f) { cur = want; if (card != null) card = null else s.sfx.fx("tick", .22f, 0f, 1.1f) } // a card stays with its part until you look away
         val c = cur; obj.hiA = c?.a; obj.hiB = c?.b; obj.hi = approach(obj.hi, if (c != null) 1f else 0f, 8f, dt)
         zoom = approach(zoom, if (card != null && c != null && !room) .42f else 0f, 2.2f, dt); dist = approach(dist, far * (1f - zoom), 3f, dt)
-        val blend = ease(t / 2.2f)
+        val blend = ease(t / 2.2f); obj.still = true // it holds as quiet as it can while you look
         val named = if (showing) nearest(card?.key ?: target?.part) else null; lookAt = lerp(lookAt, if (named != null) lerp(c0, named, .85f) else c0, 1f - exp(-dt * 1.5f))
         val goal = if (room) Cam(start.eye, start.eye - V(sin(az), 0f, cos(az)) * 10f + V(0f, (start.look - start.eye).unit().y * 10f, 0f), fov, focus = start.focus)
         else Cam(c0 + V(sin(az) * cos(el), sin(el), cos(az) * cos(el)) * dist, lookAt, fov)
@@ -181,7 +181,7 @@ class Inspect(spec: ActSpec, s: Stage) : Act(spec, s) {
     }
     private var lookAt = c0
     private fun nearest(key: String?): V? = key?.let { q -> m.insts.filter { it.key == q }.map { where(it) }.minByOrNull { (it - s.cam.eye).len } }
-    private fun where(p: Inst): V { val base = obj.matrix(); return M4.point(m.groups[p.group].matrix(s.scene.time * obj.spinRate)?.let { M4.mul(base, it) } ?: base, p.centre) }
+    private fun where(p: Inst): V { val base = obj.matrix(); return M4.point(obj.limb(p.group, m.groups[p.group], s.scene.time)?.let { M4.mul(base, it) } ?: base, p.centre) }
     /** Finds the part for the player, one clue behind another, never ahead of the voice. [heard] is how many answers have begun. */
     var heard = 0; private val rest1 = Intent()
     override fun demonstrate(dt: Float) { if (clue < heard) super.demonstrate(dt) else { rest1.roll = 0f; val mine = s.head; s.head = lastHead; step(dt, rest1); s.head = mine }; if (clue < heard) lastHead = handHead() ?: lastHead }

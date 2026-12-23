@@ -436,6 +436,17 @@ def gate():
         with m.at(0, 1.05, .16): m.ball(.24, 12, sq=(1, 1.2, .7), col=(.95, .95, .92))
     m.save()
 
+def plate():
+    """One new shell plate, a kettle's weight of steel. Faces +z."""
+    m = Model('plate', 5)
+    with m.part('keep.shell'):
+        m.box(1.25, 1.75, .14, col=(.72, .62, .44)); m.box(.95, 1.45, .20, col=(.60, .58, .52))
+        for x in (-1, 1):
+            m.beam((x * .62, -.88, .05), (x * .62, .88, .05), .035, 5, col=(1, .62, .22), glow=1, mat='lamp'); m.beam((-.62, x * .88, .05), (.62, x * .88, .05), .035, 5, col=(1, .62, .22), glow=1, mat='lamp')
+            for y in (-1, 1):
+                with m.at(x * .42, y * .62, .11): m.ball(.06, 8, col=(.3, .3, .32), mat='metal')
+    m.save()
+
 def keeper():
     """One of eleven million. An empty chair that learned to fly."""
     m = Model('keeper', 77); C1, C2 = (.55, .46, .34), (.36, .40, .42)
@@ -627,7 +638,7 @@ def choir():
         t = .3 + k * .05; F = frame(body(t + .01) - body(t)); q = body(t) - F[:, 1] * prof(t) * .9
         with m.at(*q, rx=math.pi / 2), m.part('choir.gut'): m.lathe([(16, 16), (12, 4), (4, -4)], 16, col=(.5, .3, .5), glow=.3, mat='living')
     for k in range(5):
-        with m.at(-190 + k * 80, -130 - 20 * (k % 2), 150 + k * 60, ry=.2), m.part('choir.young'):
+        with m.spin((0, 1, 0), (-190 + k * 80, -130 - 20 * (k % 2), 150 + k * 60), 0), m.at(-190 + k * 80, -130 - 20 * (k % 2), 150 + k * 60), m.part('choir.young'):
             m.tube([(0, 0, -45), (3, 2, -25), (0, 0, 5), (-3, 2, 40)], [2, 11, 9, 1], 14, col=(.2, .4, .55), glow=.45, mat='living')
             for s in (-1, 1): m.raw([[s * 8, 0, -18], [s * 44, 8, 14], [s * 6, 0, 8]], [[0, 1, 2], [0, 2, 1]], col=(.2, .45, .6), glow=.35, mat='living')
     m.save(ao=14)
@@ -648,14 +659,14 @@ def chart():
             if k % 2: m.beam((3.2, 0, 0), (3.2, 5, 0), .16, 4, col=BR, mat='metal')
     with m.part('chart.stair'): m.tube([(math.cos(k * .16) * (50.2 - k * .145), -163 + k * 1.45, math.sin(k * .16) * (50.2 - k * .145)) for k in range(190)], .28, 5, col=BR, mat='metal')
     with m.at(0, 128, 0):
-        with m.part('chart.loom'):
+        with m.spin((0, 1, 0), (0, 128, 0), T / 70), m.part('chart.loom'):
             for k in range(5):
                 with m.at(0, 0, 0, rx=k * .63, ry=k * .8): m.torus(34 - k * 4, 1.0, 64, 6, col=BR, mat='metal')
             for k in range(130):
                 d = norm(m.np.normal(size=3)); e = norm(m.np.normal(size=3)); m.beam(d * 29, e * 29, .13, 3, col=(.6, .85, 1) if k % 9 else (1, .5, .3), glow=.75, mat='lamp')
             m.ball(5, 20, col=(.8, .95, 1), glow=1, mat='lamp')
         with m.at(0, 40, 0), m.part('chart.lamp'): m.lathe([(6, -4), (8, 0), (5, 6), (1, 10)], 16, col=BR, mat='metal') ; m.ball(5, 16, col=(1, .95, .8), glow=1, mat='lamp')
-    with m.at(0, 128, 0, rx=math.pi / 2), m.part('chart.clock'):
+    with m.spin((0, 1, 0), (0, 128, 0), 0), m.at(0, 128, 0, rx=math.pi / 2), m.part('chart.clock'):
         for k in range(48):
             a = T * k / 48
             with m.at(math.cos(a) * 66, math.sin(a) * 66, 0, rz=a): m.box(20, 2.2, 8, col=(.7, .7, .74), mat='metal')
@@ -793,6 +804,40 @@ def house():
         with m.at(s * 5, -2.4, 1, rx=0), m.part('house.tank'): m.cyl(1.5, 9, 18, col=(.62, .66, .7)); m.lathe([(1.54, -1), (1.54, -.4)], 18, col=(.2, .7, .35))
     m.save(ao=30, reach=5)
 
+def nurse():
+    """The one who keeps the house. An apron, a lantern, and two careful arms, each its own group."""
+    m = Model('nurse', 9)
+    with m.part('house.arm'):
+        m.lathe([(.10, -.95), (.62, -.55), (.70, .10), (.52, .50), (.30, .62)], 26, col=(.86, .84, .78), cap=True)
+        with m.at(0, -.15, -.10): m.lathe([(.74, -.34), (.76, .02), (.70, .06)], 26, arc=(math.pi * 1.1, math.pi * 1.9), col=(.30, .52, .60), mat='cloth')
+        with m.at(0, .86, 0): m.ball(.36, 22, sq=(1.1, .85, 1), col=(.88, .86, .80)); m.torus(.37, .035, 26, 5, col=GOLD, mat='metal')
+        for x in (-.13, .13):
+            with m.at(x, .90, -.33): m.ball(.055, 10, col=(.5, 1, .85), glow=1, mat='lamp')
+        with m.at(0, -1.05, 0): m.disc(.34, 0, -1, 18, col=(.4, .7, 1), glow=.7, mat='lamp')
+    for s in (-1, 1):
+        with m.spin((1, 0, 0), (s * .62, .15, 0), 0), m.part('house.arm'):
+            m.tube([(s * .62, .15, 0), (s * .84, -.05, -.42), (s * .60, .0, -.98)], [.10, .08, .06], 9, col=(.62, .64, .66), mat='metal')
+            with m.at(s * .62, .15, 0): m.ball(.14, 12, col=GOLD, mat='metal')
+            for k in range(3): m.beam((s * .60, 0, -.98), (s * .60 + (k - 1) * .09, -.02, -1.20), .028, 5, col=BONE, mat='metal')
+            if s > 0:
+                with m.at(s * .60, -.30, -1.10): m.ball(.15, 14, col=(1, .74, .38), glow=1, mat='lamp'); m.torus(.17, .018, 16, 4, col=GOLD, mat='metal'); m.beam((0, .16, 0), (0, .30, 0), .014, 4, col=GOLD, mat='metal')
+    m.save(ao=24, reach=1)
+
+def holder():
+    """Someone of the Tidelands, seen across the water: a long coat, a hood, and two arms held out, each its own group. Faces +z."""
+    m = Model('holder', 21); COAT = (.20, .10, .09)
+    with m.part('tide.coat'):
+        with m.at(rx=-math.pi / 2): m.lathe([(.44, -.98), (.40, -.60), (.27, -.05), (.25, .30), (.29, .48), (.13, .62)], 22, col=COAT, mat='cloth', cap=True)
+        for k in range(7): a = T * k / 7; m.beam((math.cos(a) * .42, -.95, math.sin(a) * .42), (math.cos(a) * .25, .20, math.sin(a) * .25), .022, 5, col=(.30, .15, .11), mat='cloth')
+        with m.at(0, .78, -.02): m.ball(.20, 20, sq=(.95, 1.2, 1.05), col=(.26, .13, .11), mat='cloth')
+        with m.at(0, .76, .10): m.ball(.125, 16, sq=(.9, 1.15, .9), col=(.46, .27, .20), mat='skin')
+        with m.at(0, .16, 0, rx=math.pi / 2): m.torus(.262, .025, 24, 5, col=(.80, .52, .22), mat='cloth')
+    for q in (-1, 1):
+        with m.spin((0, 1, 0), (q * .22, .40, 0), 0), m.part('tide.coat'):
+            m.tube([(q * .20, .42, 0), (q * .30, .16, .14), (q * .14, .08, .46)], [.095, .085, .060], 10, col=COAT, mat='cloth')
+            with m.at(q * .13, .08, .50): m.ball(.055, 10, col=(.46, .27, .20), mat='skin')
+    m.save(ao=24, reach=.8)
+
 def traffic():
     """Five sorts of passing ship in one file, each in its own spin group so scenes can draw them alone."""
     m = Model('traffic', 88)
@@ -852,7 +897,7 @@ def traffic():
             with m.at(0, 0, z): m.torus(1.5, .22, 24, 6, col=(.75, .45, .18), mat='metal')
     m.save(ao=20, reach=5)
 
-ALL = [opus, umbra, yard, gate, keeper, wayport, choir, chart, dawn, orchard, house, traffic]
+ALL = [opus, umbra, yard, gate, keeper, plate, wayport, choir, chart, dawn, orchard, house, nurse, holder, traffic]
 
 def skiff():
     """The landing craft, seen from behind for a whole descent. Nose is -z."""

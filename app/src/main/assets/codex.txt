@@ -137,7 +137,7 @@ port.mast | Beacon mast | sensors | Beats in time with the seven worlds. Ships s
 port.hull | Settled hulls | structure | The oldest floor is made of warships. Look for the guns, filled with soil. | root: The port was built where three Rails cross. The founders wrote: we found the crossing already here, and warm.
 
 [choir]
-choir.sail | Field fins | thrust | Webs that push on charged gas, as a whale's tail pushes water. Each beat takes an hour.
+choir.sail | Field fins | thrust | Webs that push on charged gas, as a whale's tail pushes water. One slow beat carries her for miles.
 choir.throat | Singing coil | comms | A loop of living superconductor. Its song is a ripple in the magnetic field, heard across a light year.
 choir.scar | Dark lobe | life | No current flows here. The others lie close around it and keep it warm.
 choir.lantern | Memory lantern | memory | One for each who has died. They are still included in the vote. | heard: One lantern repeats a sound they were given by the road. A small wet drumming. They think it is a lullaby.
@@ -202,6 +202,9 @@ town.window | Lit window | crew | They flicker together, because everyone is wat
 town.screen | The big screen | comms | Four million lamps, eleven storeys high. You can see it from the river. From here it hides most of Orion.
 town.lamp | Street lamp | power | It keeps the pavement safe. It also hides all but the brightest two hundred stars.
 town.candle | Wishing candle | power | Beeswax and string, for the nineteenth night. The box says: one wish per household, please.
+[tide]
+tide.coat | Borrowed coat | life | Lined with the wool of three planets. There is a name sewn in the collar, and eleven others crossed out above it.
+
 [traffic]
 ship.beacon | Quiet beacon | repair | A lamp, a battery and one sentence in forty languages. Whoever left it here will never know if it helped.
 ship.hull | Pressure hull | structure | A shape that has forgotten its designer. Trade does that.

@@ -63,7 +63,7 @@ class Pilot {
     private fun seek(a: Inspect, s: Stage, key: String, dt: Float) {
         stuck += dt; if (a.cur?.key == key && a.card?.key != key && rest <= 0f) { dwell += dt; if (!gentle || dwell > .7f) { dwell = 0f; tap(.6f) } }
         val base = a.obj.matrix(); var best = 1e9f; var h = floatArrayOf(0f, 0f, 1f)
-        for (p in a.m.insts) if (p.key == key) { val w = M4.point(a.m.groups[p.group].matrix(s.scene.time)?.let { M4.mul(base, it) } ?: base, p.centre); val q = toward(s, w); val c = (if (a.target == null && seeT > 8f && (p.a.x * 7f + p.a.y * 13f + p.a.z * 29f).let { abs(it) * 10f }.toInt() % 5 != (seeT / 8f).toInt() % 5) 3f else 0f) + hypot(q[0], q[1] * 1.6f) + (if (q[2] < 0) 9f else 0f) + (w - s.cam.eye).len / a.m.radius * .05f; if (c < best) { best = c; h = q } }
+        for (p in a.m.insts) if (p.key == key) { val w = M4.point(a.obj.limb(p.group, a.m.groups[p.group], s.scene.time)?.let { M4.mul(base, it) } ?: base, p.centre); val q = toward(s, w); val c = (if (a.target == null && seeT > 8f && (p.a.x * 7f + p.a.y * 13f + p.a.z * 29f).let { abs(it) * 10f }.toInt() % 5 != (seeT / 8f).toInt() % 5) 3f else 0f) + hypot(q[0], q[1] * 1.6f) + (if (q[2] < 0) 9f else 0f) + (w - s.cam.eye).len / a.m.radius * .05f; if (c < best) { best = c; h = q } }
         val layer = LAYER[s.codex[key]?.system] ?: 0; val r = if (layer > a.peel + .3f) .34f else if (layer < a.peel - .3f) -.34f else 0f; head(h[0], h[1], r, dt, 3.6f)
         if (abs(h[0]) > .5f || stuck % 10f > 7f) slide(if (a.room) (if (h[0] > 0) .02f else -.02f) else .02f * turn)
     }

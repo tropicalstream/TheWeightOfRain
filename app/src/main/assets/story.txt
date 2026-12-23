@@ -306,8 +306,8 @@ help VAEL: The number on the glass is the difference between the two notes. Make
 solve MUIR: It's just below the middle of the slide. Both notes are the same there, so there's nothing left to throb.
 music rise
 see THE ROAD OPENS | Invented. A fold that brings two far places together
-shot opening 26
-wait 15
+shot opening 28
+wait 17
 VAEL: The Rail is not fast. It is short. Our clocks and Earth's will remain in reasonable agreement. Mostly.
 DOC{dry}: Mostly. He says mostly.
 scene rail
@@ -446,7 +446,7 @@ CHOIR: We are here. We are here. We are here. Who is the small loud one, that is
 act inspect choirship model=choir
 clue choir.sail | SAYER | It lives on starlight and charged gas, and it never lands. Find what it swims with.
 why SAYER: There's gas out here, thin as a rumour, but it's charged. A magnetic field can push on that, the way a fin pushes water.
-solve SAYER: Those great webs along the edges. Field fins. They push on charged gas, and every beat takes an hour.
+solve SAYER: Those great webs along the edges. Field fins. They push on charged gas, and one slow beat carries her for miles.
 clue choir.throat | ZURI | Sound won't travel here, but magnetism will. Find what it sings through.
 why ZURI: Current running round a loop makes a magnetic field. Change the current, and the field ripples. So look for a loop.
 solve ZURI: The singing coil. The current in it never dies away. Every change is a note, and you could hear it a light year off.

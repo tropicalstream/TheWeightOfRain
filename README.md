@@ -10,11 +10,13 @@ Thirteen chapters, five side journeys, three endings.
 
 Between tasks there is always time to sit back and look: at least 14 seconds, with a note on what is in the window. A quiet voyage with three views follows every side journey. Tap to move on sooner. While you look, the machines and creatures out there look after one another: a tug tows a ship that is not hers, three Keepers stand in the way of a flare, a convoy stops for a mother and her young.
 
+Two of those places are staged second by second in `Scene.kt`: `road()` opens the Rail (the gate goes dark, its lamps come up horn by horn, the thread strikes, the dark tears, and the Opus flies in), and `Tending` runs the Keepers, who carry plates to one another, weld them on with their tending arms, then change places and are mended in turn. `WorkTest` checks both. `Lives.kt` does the same for everyone else, and each people moves the way it thinks: the Choir's young lie against whoever is hurt and play once she is well, boats give way to one another in the Wayport, the Chart draws every road before you take one, the orchard leans toward you, Ashe and Oru bow and leave each other parcels, Passenger Nine's two boats mirror each other exactly, the house keeps its rounds, the Tidelands hand their lamps along, and everyone goes the long way round the quiet barge except one. Bodies bend in `gl/bend.glsl`, one gait for each kind; parts that move on their own are spin groups in the forge, set through `Obj.limbs`. `LivesTest` fails if any of these places stands still. `python tools/score.py PIANO_DIR fx:rend` remakes the sound of the tear on its own.
+
 The journey opens with a short film: the evening news, and a rooftop. The world has been told to expect forty-one shooting stars, and one student is counting the stars that go out. The film ends with a first look at the Opus. Double tap to skip it, or triple tap to pause it and open the menu.
 
 ## Install
 
-Download [TheWeightOfRain.apk](https://github.com/tropicalstream/TheWeightOfRain/releases/latest/download/TheWeightOfRain.apk) (190 MB). Turn on USB debugging on the glasses, connect them to a computer with `adb`, then run:
+Download [TheWeightOfRain.apk](https://github.com/tropicalstream/TheWeightOfRain/releases/latest/download/TheWeightOfRain.apk) (180 MB). Turn on USB debugging on the glasses, connect them to a computer with `adb`, then run:
 
 ```bash
 adb install -r TheWeightOfRain.apk

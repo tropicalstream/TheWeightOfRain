@@ -1,5 +1,5 @@
 in vec3 vW,vO,vN,vNo; in vec2 vU; in vec4 vC; flat in ivec4 vM; flat in float vLayer; in vec4 vS; layout(location=0) out vec4 o;
-uniform vec3 uEye,uKey,uKeyC,uRimC,uAmb,uFogC; uniform vec4 uPL[4]; uniform vec3 uPC[4]; uniform sampler2DShadow uShadow; uniform float uShadowOn,uPeel,uDet,uGlow,uFog,uHiOn,uScan,uFade; uniform vec3 uHiA,uHiB;
+uniform vec3 uEye,uKey,uKeyC,uRimC,uAmb,uFogC; uniform vec4 uPL[4]; uniform vec3 uPC[4]; uniform sampler2DShadow uShadow; uniform float uWake,uFold,uSlit,uThread,uShadowOn,uPeel,uDet,uGlow,uFog,uHiOn,uScan,uFade; uniform vec3 uHiA,uHiB;
 // one line of a grid, antialiased and faded out before it can shimmer
 float seam(vec2 u,vec2 cell,float w){vec2 g=abs(fract(u/cell)-.5)*cell;vec2 d=cell*.5-g;vec2 f=fwidth(u)+1e-5;vec2 l=1.-smoothstep(vec2(w),vec2(w)+f*1.2,d);return max(l.x,l.y)*(1.-smoothstep(.18,.5,max(f.x/cell.x,f.y/cell.y)));}
 float shadow(){vec3 p=vS.xyz/vS.w*.5+.5;if(uShadowOn<.5||p.x<0.||p.x>1.||p.y<0.||p.y>1.||p.z>1.)return 1.;p.z-=.0016;float s=0.;vec2 t=vec2(1./1024.);
@@ -46,6 +46,11 @@ void main(){
  else if(m==16){rough=.05;c=vec3(.01);}
  else if(m==19){em=c*glow*(1.0+.6*n3(vec3(u*.3/D,uTime*.05)));c*=.5;rough=.3;}
  N=normalize(N+bump*(near*.6+.4));
+#ifdef PEEL
+ if(uWake<1.){float a=fract(atan(vO.x,vO.y)/6.2832+.5);float f=uWake*1.25-a;float w=smoothstep(0.,.10,f);em*=mix(.02,1.,w)+4.*exp(-pow((f-.06)*16.,2.))*step(.001,uWake);}
+ if(m==5&&dot(vO.xy,vO.xy)<2.6){float z=abs(vO.z)/900.;if(uThread<=1.?z<1.-uThread:z>2.-uThread)discard;em*=1.+2.*step(uThread,.999);}
+ if(m==10&&uFold>0.){float q=length(vO.xy/(109.*vec2(max(uSlit,.004),uFold)));if(abs(q-1.)<.12)q+=(fbm(vec3(vO.xy*.012,uTime*.15))-.5)*.10*smoothstep(.12,.05,abs(q-1.));if(q<1.)discard;burn+=vec3(.35,.75,1.)*exp(-(q-1.)*14.)*1.6;}
+#endif
  float sh=shadow();vec3 L=normalize(uKey);float nl=max(dot(N,L),0.)*sh;vec3 H=normalize(L+V);float a2=rough*rough;a2*=a2;float nh=max(dot(N,H),0.);float dd=nh*nh*(a2-1.)+1.;float spec=a2/(3.14*dd*dd+1e-4)*.25;vec3 F0=mix(vec3(.04),c,metal);vec3 dif=c*(1.-metal*.75);
  vec3 F=F0+(1.-F0)*pow(1.-max(dot(N,V),0.),5.);
  vec3 col=(dif*nl+F*spec*nl*2.2)*uKeyC;

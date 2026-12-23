@@ -42,7 +42,7 @@ class Painter(private val assets: AssetManager) {
     fun read(path: String) = assets.open(path).bufferedReader().use { it.readText() }
     private fun shader(type: Int, src: String, name: String): Int { val s = glCreateShader(type); glShaderSource(s, (if (name.endsWith("!")) common.replaceFirst("\n", "\n#define PEEL\n") else if (src.startsWith("//EXTERNAL")) common.replaceFirst("\n", "\n#extension GL_OES_EGL_image_external_essl3 : require\n") else common) + src); glCompileShader(s); val ok = IntArray(1); glGetShaderiv(s, GL_COMPILE_STATUS, ok, 0); check(ok[0] != 0) { "$name: ${glGetShaderInfoLog(s)}" }; return s }
     private fun prog(v: String, f: String): Prog = progs.getOrPut("$v+$f") {
-        val id = glCreateProgram(); glAttachShader(id, shader(GL_VERTEX_SHADER, read("gl/$v.vert"), v)); glAttachShader(id, shader(GL_FRAGMENT_SHADER, read("gl/${f.trimEnd('!')}.frag"), f)); glLinkProgram(id)
+        val id = glCreateProgram(); glAttachShader(id, shader(GL_VERTEX_SHADER, (if (v == "model" || v == "shadow") read("gl/bend.glsl") else "") + read("gl/$v.vert"), v)); glAttachShader(id, shader(GL_FRAGMENT_SHADER, read("gl/${f.trimEnd('!')}.frag"), f)); glLinkProgram(id)
         val ok = IntArray(1); glGetProgramiv(id, GL_LINK_STATUS, ok, 0); check(ok[0] != 0) { "$v+$f: ${glGetProgramInfoLog(id)}" }; Prog(id)
     }
     private fun use(v: String, f: String) { p = prog(v, f); glUseProgram(p.id); f1("uTime", wrapped); glActiveTexture(GL_TEXTURE7); glBindTexture(GL_TEXTURE_3D, noise); glUniform1i(p.at("uNoise"), 7) }
@@ -65,7 +65,7 @@ class Painter(private val assets: AssetManager) {
         shadowTex = gen(::glGenTextures); glBindTexture(GL_TEXTURE_2D, shadowTex); glTexStorage2D(GL_TEXTURE_2D, 1, GL_DEPTH_COMPONENT24, 1024, 1024); param(GL_LINEAR, GL_LINEAR); glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_COMPARE_MODE, GL_COMPARE_REF_TO_TEXTURE); glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_COMPARE_FUNC, GL_LEQUAL)
         shadowFbo = gen(::glGenFramebuffers); glBindFramebuffer(GL_FRAMEBUFFER, shadowFbo); glFramebufferTexture2D(GL_FRAMEBUFFER, GL_DEPTH_ATTACHMENT, GL_TEXTURE_2D, shadowTex, 0); glDrawBuffers(1, intArrayOf(GL_NONE), 0)
         makeDust(); makePlume(); wireVao = gen(::glGenVertexArrays); wireVbo = gen(::glGenBuffers); glBindVertexArray(wireVao); glBindBuffer(GL_ARRAY_BUFFER, wireVbo); glBufferData(GL_ARRAY_BUFFER, 9000 * 28 * 2, null, GL_STREAM_DRAW); attr(0, 3, GL_FLOAT, false, 28, 0); attr(3, 4, GL_FLOAT, false, 28, 12); glBindVertexArray(0)
-        for (q in listOf("model" to "model", "model" to "model!", "shadow" to "shadow", "face" to "face", "full" to "space", "full" to "world", "full" to "hole", "full" to "nebula", "full" to "rail", "full" to "land", "full" to "copy", "full" to "shade", "full" to "blur", "full" to "final", "full" to "average", "dust" to "dust", "wire" to "dust", "plume" to "plume")) prog(q.first, q.second)
+        for (q in listOf("model" to "model", "model" to "model!", "shadow" to "shadow", "face" to "face", "full" to "space", "full" to "world", "full" to "hole", "full" to "nebula", "full" to "rail", "full" to "land", "full" to "copy", "full" to "shade", "full" to "blur", "full" to "final", "full" to "average", "dust" to "dust", "wire" to "dust", "plume" to "plume", "fold" to "fold")) prog(q.first, q.second)
         clean("create")
     }
     private var made = emptyList<Target>()
@@ -162,13 +162,16 @@ class Painter(private val assets: AssetManager) {
             glScissor(e * ew, 0, ew, eh); glDisable(GL_BLEND); glEnable(GL_DEPTH_TEST); glDepthMask(true)
             val vp = M4.mul(M4.proj(tx, l.tanY, max(s.near, s.cut), s.far, shift), M4.view(b, eye))
             val show = s.objs.filter { it.on && seen(it, s, c, b, l) }.sortedBy { (it.pos - c.eye).len }
-            for (cut in 0..1) { val some = show.filter { (it.peel > .01f) == (cut == 1) }; if (some.isEmpty()) continue; use("model", if (cut == 1) "model!" else "model")
+            for (cut in 0..1) { val some = show.filter { (it.peel > .01f || it.wake < 1f || it.fold > 0f || it.thread != 1f) == (cut == 1) }; if (some.isEmpty()) continue; use("model", if (cut == 1) "model!" else "model")
                 m4("uVP", vp); m4("uShadowM", sm); f3("uEye", eye); f3("uKey", s.sun); f3("uKeyC", s.key); f3("uRimC", s.rim); f3("uAmb", s.amb); f1("uFog", s.fog); f3("uFogC", s.fogC); f1("uShadowOn", if (shadow) 1f else 0f); tex("uShadow", 6, shadowTex)
                 for (k in 0..3) { val q = s.lamps[k]; glUniform4f(p.at(PL[k]), q[0], q[1], q[2], if (k < s.lampCount) q[3] else 0f); glUniform3f(p.at(PC[k]), q[4], q[5], q[6]) }
                 // hulls are closed, so their far sides are skipped; rooms and passing traffic have single-sided panels
                 for (o in some) { if (s.room || o.mesh == "traffic" || o.mesh == "skiff") glDisable(GL_CULL_FACE) else glEnable(GL_CULL_FACE); body(o, s, false) }; glDisable(GL_CULL_FACE) }
             if (l.faces.isNotEmpty()) { use("face", "face"); tex("uMeter", 0, meter.tex); f1("uLift", 0f); m4("uVP", vp); f3("uEye", eye); f3("uRimC", s.rim); f3("uAmb", s.amb * 1.6f); for (f in l.faces) { val at = V(f.m[12], f.m[13], f.m[14]); val lamp = near(s, at, f.yaw); f3("uKey", lamp.first); f3("uKeyC", lamp.second); head(f) } }
-            glDepthMask(false); glEnable(GL_BLEND); glBlendFunc(GL_ONE, GL_ONE)
+            glDepthMask(false); glEnable(GL_BLEND)
+            for (o in s.objs) if (o.on && o.fold > .001f) { glBlendFunc(GL_ONE, GL_ONE_MINUS_SRC_ALPHA); use("fold", "fold"); m4("uVP", vp); m4("uModel", o.matrix()); f3("uEye", eye); f1("uFold", o.fold); f1("uSlit", o.slit); f1("uHeat", o.plume); glBindVertexArray(emptyVao); glDrawArrays(GL_TRIANGLES, 0, 6) }
+            glBlendFunc(GL_ONE, GL_ONE)
+            for (o in s.objs) if (o.on && o.plume > .02f && o.mesh == "gate") for (q in intArrayOf(1, -1)) { use("plume", "plume"); m4("uVP", vp); m4("uModel", M4.mul(o.matrix(), floatArrayOf(64f * q, 0f, 0f, 0f, 0f, 64f, 0f, 0f, 0f, 0f, 420f * q, 0f, 0f, 0f, 2f * q, 1f))); f1("uPow", o.plume); f3("uTintP", V(.30f, .62f, 1f)); glBindVertexArray(plumeVao); glDrawArrays(GL_TRIANGLES, 0, plumeN) }
             for (o in s.objs) if (o.on && o.plume > .02f && o.mesh == "opus") { use("plume", "plume"); m4("uVP", vp); m4("uModel", M4.mul(o.matrix(), floatArrayOf(4.2f, 0f, 0f, 0f, 0f, 4.2f, 0f, 0f, 0f, 0f, 30f + 60f * o.plume, 0f, 0f, 0f, 56f, 1f))); f1("uPow", o.plume); f3("uTintP", V(.25f, .55f, 1f)); glBindVertexArray(plumeVao); glDrawArrays(GL_TRIANGLES, 0, plumeN) }
             if (s.dust > 0f || s.rain > 0f) { use("dust", "dust"); m4("uVP", vp); f3("uEye", eye); glBindVertexArray(dustVao); glLineWidth(1.5f * k480)
                 if (s.rain > 0f) { f3("uBox", V(16f, 11f, 16f)); f3("uMove", eye + V(1.2f, 9.5f, .4f) * s.time); f3("uStretch", V(.05f, .42f, .02f)); f3("uTintP", V(.26f, .27f, .31f)); f1("uFadeP", s.rain); f1("uSizeP", 3f) }
@@ -202,9 +205,9 @@ class Painter(private val assets: AssetManager) {
         val front = turn(V(-.62f, .5f, .72f)); if (s.lampCount == 0) return front to s.key; var best = s.key * .55f; var dir = s.sun; var top = .12f; for (k in 0 until s.lampCount) { val q = s.lamps[k]; val d = V(q[0], q[1], q[2]) - at; val a = q[3] * q[3] / ((d dot d) + q[3] * q[3] * .12f); val v = a * (q[4] + q[5] + q[6]); if (v > top) { top = v; val c = V(q[4], q[5], q[6]); val g = max(c.x, max(c.y, c.z)); best = lerp(c * (1f / g), V(1f, .97f, .93f), .55f) * .85f; dir = d } }; return turn(V(if ((dir dot turn(V(1f, 0f, 0f))) > 0f) .62f else -.62f, .5f, .72f)) to best }
     private fun seen(o: Obj, s: Scene, c: Cam, b: FloatArray, l: Shotlist): Boolean { val m = model(o.mesh) ?: return false; if (s.room) return true; val r = m.radius * o.scale * 1.05f; val d = M4.point(o.matrix(), m.centre) - c.eye; val z = -(b[6] * d.x + b[7] * d.y + b[8] * d.z); if (z < -r) return false; val x = abs(b[0] * d.x + b[1] * d.y + b[2] * d.z); val y = abs(b[3] * d.x + b[4] * d.y + b[5] * d.z); return x - r * 1.2f < max(z, 0f) * tx * 1.1f + r && y - r * 1.2f < max(z, 0f) * l.tanY * 1.1f + r }
     private fun body(o: Obj, s: Scene, shadow: Boolean) {
-        val g = mesh(o.mesh) ?: return; val m = g.model!!; m4("uModel", o.matrix()); f1("uPeel", o.peel); glBindVertexArray(g.vao)
-        if (!shadow) { f1("uDet", o.det); f1("uGlow", o.glow); f1("uFade", o.fade); f1("uScan", o.scan); f1("uHiOn", if (o.hiA != null) o.hi else 0f); o.hiA?.let { f3("uHiA", it) }; o.hiB?.let { f3("uHiB", it) } }
-        for ((k, q) in m.groups.withIndex()) { if (q.count == 0 || (o.only >= 0 && k != o.only)) continue; m4("uSpin", q.matrix(s.time * o.spinRate) ?: I); glDrawElements(GL_TRIANGLES, q.count, GL_UNSIGNED_INT, q.first * 4); drawn += q.count / 3 }
+        val g = mesh(o.mesh) ?: return; val m = g.model!!; m4("uModel", o.matrix()); f1("uPeel", o.peel); f1("uFlex", o.flex * o.calm); f1("uBeat", s.time + o.beat); glUniform4f(p.at("uHand"), o.hand.x, o.hand.y, o.hand.z, o.reach); f1("uArm", o.arm); glBindVertexArray(g.vao)
+        if (!shadow) { f1("uWake", o.wake); f1("uFold", o.fold); f1("uSlit", o.slit); f1("uThread", o.thread); f1("uDet", o.det); f1("uGlow", o.glow); f1("uFade", o.fade); f1("uScan", o.scan); f1("uHiOn", if (o.hiA != null) o.hi else 0f); o.hiA?.let { f3("uHiA", it) }; o.hiB?.let { f3("uHiB", it) } }
+        for ((k, q) in m.groups.withIndex()) { if (q.count == 0 || (o.only >= 0 && k != o.only)) continue; m4("uSpin", o.limb(k, q, s.time) ?: I); f1("uGait", o.gait(k)); f3("uPivot", q.origin); glDrawElements(GL_TRIANGLES, q.count, GL_UNSIGNED_INT, q.first * 4); drawn += q.count / 3 }
     }
     private fun head(f: FaceDraw) { val g = face(f.who) ?: return; m4("uModel", f.m); for (k in 0..5) f1(W[k], f.w[k]); f3("uTurn", f.turn); f3("uGaze", f.gaze); f1("uHolo", f.holo); f1("uWet", f.wet); glBindVertexArray(g.vao); glDrawElements(GL_TRIANGLES, g.count, GL_UNSIGNED_INT, 0); drawn += g.count / 3 }
     private var portraitKey = 0f

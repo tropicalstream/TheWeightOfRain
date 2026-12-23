@@ -125,6 +125,9 @@ def fx():
     t = sec(1.4); F['latch'] = (bp(N(1.4), 90, 900) * np.exp(-t * 16) * 2 + np.sin(TAU * 64 * t) * np.exp(-t * 7) * 1.4 + sum(np.sin(TAU * f * t) * np.exp(-t * 9) for f in (311, 467, 733)) * .3 + np.roll(bp(N(1.4, 2), 500, 3000) * np.exp(-t * 40), int(.12 * S)) * 1.3); F['hit'] = np.tanh((lp(N(1.4, 3), 500) * np.exp(-t * 7) * 2 + np.sin(TAU * 48 * t) * np.exp(-t * 5)) * 2); F['ice'] = bp(N(1.4, 4), 1400, 8000) * np.exp(-t * 11) * (1 + 2 * (N(1.4, 5) > 2.4)) + np.sin(TAU * 90 * t) * np.exp(-t * 9)
     t = sec(2.6); F['boom'] = np.tanh((lp(N(2.6, 6), 160) * 3 + np.sin(TAU * 34 * t)) * np.exp(-t * 1.9) * 2); F['push'] = bp(N(2.6, 7), 60, 420) * np.sin(np.pi * t / 2.6) ** 2 * 2; F['jump'] = bp(N(2.6, 8), 200, 2400) * (t / 2.6) ** 3 * 2 + np.sin(TAU * np.cumsum(60 + 700 * (t / 2.6) ** 3) / S) * (t / 2.6) ** 2
     t = sec(1.2); F['alarm'] = np.sin(TAU * np.where((t * 2.5) % 1 < .5, 620, 480) * t) * .35 * (1 - t / 1.2) ** .3; F['drip'] = np.sin(TAU * np.cumsum(900 + 1700 * np.minimum(t * 9, 1) ** 2) / S) * np.exp(-t * 17) * .7; F['pulse'] = np.tanh(np.sin(TAU * np.cumsum(1500 * np.exp(-t * 9) + 90) / S) * np.exp(-t * 8) * 2); F['heart'] = sum(np.sin(TAU * 50 * np.maximum(0, t - o)) * np.exp(-np.maximum(0, t - o) * 17) * (t > o) * a for o, a in ((0, 1), (.26, .7)))
+    t = sec(8.4); T0 = 4.8; u = np.clip(t / T0, 0, 1); w = np.maximum(0, t - T0); after = t >= T0; sweep = np.sin(TAU * np.cumsum(38 + 190 * u ** 3) / S) + .5 * np.sin(TAU * np.cumsum(57.3 + 287 * u ** 3) / S)
+    F['rend'] = np.where(after, 0, (sweep * .5 + bp(N(8.4, 21), 300, 5200) * u * 1.1) * u ** 2.2) + after * (lp(N(8.4, 22), 150) * 7 * np.exp(-w * 1.3) + bp(N(8.4, 23), 700, 7000) * np.exp(-w * 9) * 2.2 + np.sin(TAU * 31 * w) * np.exp(-w * .9) * 1.6 + sum(np.sin(TAU * f * w + f) * np.exp(-w * .8) for f in (98, 147, 220.5, 294)) * .22 * np.minimum(1, w / .5))
+    if ONLY: F = {k: F[k] for k in ONLY}
     L = {}; d = 9; t = sec(d); hum = lambda f, n=6: sum(np.sin(TAU * f * k * t + k) / k ** 1.3 for k in range(1, n))
     L['ship'] = hum(56) * .35 + lp(N(d), 340) * .9 + bp(N(d, 2), 1200, 2600) * .05; L['mine'] = lp(N(d, 3), 180) * 1.3 + hum(41, 3) * .3; L['hall'] = bp(N(d, 4), 180, 900) * (.7 + .3 * np.sin(TAU * t / 3)) + bp(N(d, 5), 900, 2400) * .25 * (1 + np.sin(TAU * 2.3 * t) * np.sin(TAU * .7 * t)); L['machine'] = hum(82, 9) * .22 * (1 + .5 * np.sin(TAU * 4 * t)) + lp(N(d, 6), 500) * .4
     L['port'] = sum(bp(N(d, 10 + k), f, f * 1.7) * (1 + np.sin(TAU * r * t + k)) * .35 for k, (f, r) in enumerate(((210, .9), (420, 1.7), (800, 2.9), (1500, 3.7)))); L['cold'] = lp(N(d, 7), 260) + hum(49, 4) * .3 + np.sin(TAU * 1180 * t) * .012; L['wind'] = bp(N(d, 8), 160, 700) * (1 + .7 * np.sin(TAU * t / 4.5)); L['hole'] = lp(N(d, 9), 70, 3) * 5 + hum(27.5, 4) * .5; L['pulsar'] = np.tanh(3 * np.maximum(0, np.sin(TAU * 30 * t)) ** 6 * (np.sin(TAU * 118 * t) + .5 * lp(N(d, 11), 900))) * .7
@@ -132,13 +135,14 @@ def fx():
     for _ in range(620): i = g.integers(0, len(t) - 900); q = np.arange(900) / S; drops[i:i + 900] += np.sin(TAU * g.uniform(700, 3400) * q) * np.exp(-q * g.uniform(90, 260)) * g.uniform(.1, 1) ** 2
     L['rain'] = bp(r, 900, 9000) * .22 + bp(N(d, 15), 200, 800) * .14 + drops * .55; L['thrust'] = np.tanh(lp(N(d, 16), 240, 3) * 5 + hum(38, 5) * .4) ; L['beam'] = (signal.sawtooth(TAU * 110 * t) * .3 + np.sin(TAU * 440 * t) * .3) * (1 + .3 * np.sin(TAU * 11 * t)); L['rail'] = bp(N(d, 17), 120, 1700) * (1 + .5 * np.sin(TAU * t * 2 / 3)) + hum(73, 8) * .4; L['tone'] = np.sin(TAU * 440 * t); L['static'] = bp(N(d, 18), 500, 5200)
     for k, x in F.items(): sf.write(A / f'fx/{k}.ogg', (np.tanh(x / (np.abs(x).max() + 1e-9) * 1.1) * .62).astype('f4'), S, format='OGG', subtype='VORBIS')
-    for k, x in L.items():
+    for k, x in ({}).items() if ONLY else L.items():
         if k != 'tone': x = loopify(x)
         else: x = x[:S * 4]
         sf.write(A / f'fx/{k}_loop.ogg', (np.tanh(x * .16 / np.sqrt(np.mean(x * x))) * .9).astype('f4'), S, format='OGG', subtype='VORBIS')
     print('effects', len(F) + len(L), flush=True)
 CUES = 'deep rise dread industry awe machine bazaar choir harbor clockwork danger organ vast rain theme'.split()
-def job(n): fx() if n == 'fx' else cue(n)
+ONLY = [n[3:] for n in sys.argv[2:] if n.startswith('fx:')]   # fx:NAME makes that one effect
+def job(n): fx() if n.startswith('fx') else cue(n)
 if __name__ == '__main__':
     want = sys.argv[2:] or ['fx'] + CUES
     with Pool(3) as p: p.map(job, want, chunksize=1)
