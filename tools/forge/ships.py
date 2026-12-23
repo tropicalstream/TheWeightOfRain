@@ -823,6 +823,80 @@ def nurse():
                 with m.at(s * .60, -.30, -1.10): m.ball(.15, 14, col=(1, .74, .38), glow=1, mat='lamp'); m.torus(.17, .018, 16, 4, col=GOLD, mat='metal'); m.beam((0, .16, 0), (0, .30, 0), .014, 4, col=GOLD, mat='metal')
     m.save(ao=24, reach=1)
 
+def strata():
+    """Home, cut open. A block of the Earth's skin, squeezed until everything worth remembering fits on a table. The sea is y = 0; the cut face looks along +z."""
+    m = Model('strata', 12); D = 19.
+    F = lambda x, X, Y: float(np.interp(x, X, Y))
+    GX = [-62, -56, -48, -38, -34, -28, -16, -9, -8, -2, -1, 6, 7, 14, 15, 24, 33, 36, 48, 51, 62]; GY = [-5, -12, -17, -9, -13, -25, -23, -12, -7.5, -6.5, -1.2, -.4, 3, 3.6, 6.6, 7.4, 7.6, 4.6, 4.4, 7.4, 9]
+    wob = lambda x, z: .55 * math.sin(x * .31 + z * .23) + .35 * math.sin(x * .83 - z * .47 + 1)
+    top = lambda x, z: F(x, GX, GY) + wob(x, z) * (.35 if abs(z) < D else .35)
+    def slab(x0, x1, hi, lo, z0, z1, n, col, mat='salt', glow=0., lid=True):
+        """Everything between two heights, closed on all sides."""
+        X = lambda u: x0 + (x1 - x0) * u; Z = lambda v: z0 + (z1 - z0) * v; k = dict(col=col, mat=mat, glow=glow)
+        m.surface(lambda u, v: np.array([X(u), lo(X(u), z1) + (hi(X(u), z1) - lo(X(u), z1)) * v, z1]), n, 4, **k)
+        m.surface(lambda u, v: np.array([X(1 - u), lo(X(1 - u), z0) + (hi(X(1 - u), z0) - lo(X(1 - u), z0)) * v, z0]), n, 4, **k)
+        if lid: m.surface(lambda u, v: np.array([X(u), hi(X(u), Z(1 - v)), Z(1 - v)]), n, 10, **k)
+        m.surface(lambda u, v: np.array([X(u), lo(X(u), Z(v)), Z(v)]), n, 6, **k)
+        for x, s in ((x0, -1), (x1, 1)): m.surface(lambda u, v: np.array([x, lo(x, Z(u if s < 0 else 1 - u)) + (hi(x, Z(u if s < 0 else 1 - u)) - lo(x, Z(u if s < 0 else 1 - u))) * v, Z(u if s < 0 else 1 - u)]), 8, 4, **k)
+    C = lambda y: (lambda x, z: y); base = -40.
+    old_hi = lambda x, z: -25.5 + 3.2 * math.sin((x - 8) / 54 * math.pi) + .4 * math.sin(x * .4); old_lo = lambda x, z: -30.5 - 2.6 * math.sin((x - 8) / 54 * math.pi)
+    dry_hi = lambda x, z: -4.2 + .5 * math.sin(x * .5); dry_lo = lambda x, z: -12.6 + .6 * math.sin(x * .37 + 1); left = lambda x, z: dry_lo(x, z) + .28 + .12 * math.sin(x * .9)
+    under = lambda x, z: min(top(x, z), old_hi(x, z)) if 8 < x < 62 else top(x, z)
+    with m.part('home.rock'):
+        slab(-62, 8, top, C(base), -D, D, 60, (.40, .31, .25))
+        slab(8, 62, old_lo, C(base), -D, D, 30, (.36, .28, .24))
+        slab(8, 62, lambda x, z: dry_lo(x, z), old_hi, -D, D, 30, (.50, .38, .28))
+        slab(8, 28, top, dry_lo, -D, D, 24, (.56, .43, .31)); slab(28, 62, top, dry_hi, -D, D, 36, (.58, .45, .32))
+        slab(28, 62, dry_hi, dry_lo, -D, -D + 9, 20, (.34, .26, .21), lid=False)
+    with m.part('home.rock'):         # the pages of it, on the cut face
+        page = lambda x0, x1, f, w, c: m.surface(lambda u, v: np.array([x0 + (x1 - x0) * u, f(x0 + (x1 - x0) * u) - w * (1 - v) * (.75 + .25 * math.sin(u * 17)), D + .34 + .10 * v]), 44, 1, col=c, mat='salt')
+        for k, (d, w, c) in enumerate(((2.6, .9, (.74, .60, .42)), (4.6, .5, (.34, .24, .19)))): page(8.2, 27.8, lambda x, d=d: top(x, D) - d, w, c)
+        for k, (y, w, c) in enumerate(((-15, 1.1, (.70, .52, .36)), (-17.6, .6, (.33, .23, .18)), (-19.4, 1.3, (.62, .40, .28)), (-22.0, .5, (.80, .68, .50)))): page(8.2, 61.8, lambda x, y=y, k=k: y + .5 * math.sin(x * .16 + k * .4), w, c)
+        for k, (y, w, c) in enumerate(((-28.6, .8, (.58, .44, .34)), (-31.4, 1.5, (.30, .22, .19)), (-34.2, .7, (.60, .46, .36)), (-36.8, 1.2, (.27, .20, .18)))): page(-61.8, 7.8, lambda x, y=y, k=k: y + 1.1 * math.sin(x * .07 + k * .3), w, c)
+        for k, (y, w, c) in enumerate(((-34.6, .8, (.55, .42, .33)), (-37.0, 1.1, (.27, .20, .18)))): page(8.2, 61.8, lambda x, y=y, k=k: y + .6 * math.sin(x * .1 + k), w, c)
+    with m.part('old.rain'):
+        slab(8.02, 61.98, old_hi, old_lo, -D + .1, D - .1, 34, (.16, .42, .62), 'living', .34)
+        for k in range(70): 
+            x = m.r.uniform(10, 60); y = m.r.uniform(old_lo(x, 0) + .7, old_hi(x, 0) - .7)
+            with m.at(x, y, D + .02): m.ball(m.r.uniform(.12, .34), 8, col=(.75, .93, 1), glow=1, mat='lamp')
+    with m.part('dry.well'):
+        slab(28.1, 61.9, left, dry_lo, -D + 9, D - .4, 20, (.14, .34, .48), 'living', .22)
+        for k in range(26): x = m.r.uniform(29, 61); z = m.r.uniform(-D + 10, D - 2); r = m.r.uniform(.35, .9); m.tube([(x, dry_lo(x, z), z), (x + m.r.uniform(-.8, .8), (dry_lo(x, z) + dry_hi(x, z)) / 2, z), (x, dry_hi(x, z), z)], [r, r * .62, r], 8, col=(.62, .50, .36), mat='salt')
+        for x, z in ((38, 9), (43, -3), (47, 12), (54, 4)):
+            y = top(x, z); m.beam((x, y + 4.2, z), (x, -12.2, z), .30, 8, col=(.72, .74, .76), mat='metal')
+            with m.at(x, y + .5, z): m.box(2.2, 1.1, 1.6, col=(.70, .28, .16))
+            with m.at(x + 1.6, y + 2.0, z, rz=.35): m.box(4.6, .34, .34, col=(.80, .62, .20))
+            with m.at(x, y + 4.3, z): m.ball(.34, 10, col=(1, .35, .2), glow=1, mat='lamp')
+        for k in range(16):       # the ground has gone down after the water, and split
+            x = m.r.uniform(35, 49); z = m.r.uniform(-14, D - .5); a = m.r.uniform(-.5, .5); P = [(x + q * 1.3 * math.cos(a) + m.r.uniform(-.3, .3), 0, z + q * 1.3 * math.sin(a) + m.r.uniform(-.5, .5)) for q in range(4)]; m.tube([(p[0], top(p[0], p[2]) + .04, p[2]) for p in P], [.05, .20, .17, .04], 5, col=(.10, .07, .05), mat='dark')
+    with m.part('low.ice'):
+        slab(-61.9, -36, lambda x, z: 11.5 * max(0, 1 - ((x + 53) / 17.5) ** 2) ** .5 + .5 + .6 * wob(x * 2, z * 2), lambda x, z: max(top(x, z) + .05, -20) if x < -39 else max(top(x, z) + .05, -5.5), -D + .3, D - .3, 40, (.70, .84, .92), 'ice')
+        for k in range(9): x = -58 + k * 2.4; m.tube([(x + m.r.uniform(-.4, .4), F(x, [-58, -53, -38], [10, 11.5, 6]) - q * 2.6, D - .25) for q in range(4)], [.10, .16, .13, .04], 5, col=(.30, .62, .85), glow=.6, mat='lamp')
+    with m.part('sea.mud'):
+        for k in range(11):
+            stop = k == 7; lo = lambda x, z, k=k: top(x, z) + .05 + k * .62; hi = lambda x, z, k=k: top(x, z) + .05 + (k + 1) * .62
+            slab(-33 + k * .35, -10.5 - k * .5, hi, lo, -D + 1, D + .25 + .06 * (k % 3), 18, ((.62, .55, .44), (.48, .43, .36), (.70, .64, .52))[k % 3] if not stop else (.10, .10, .13), 'salt')
+        for k in range(46):
+            x = m.r.uniform(-32, -13); q = m.r.randrange(11); y = top(x, D) + .36 + q * .62
+            if q != 7:
+                with m.at(x, y, D + .36): m.torus(.17, .075, 12, 5, col=(.95, .90, .80)); m.ball(.10, 7, col=(1, .95, .85))
+    with m.part('reef.step'):
+        for n, (x0, y0, live) in enumerate(((-5, -6.9, 1), (2.4, -.5, 0), (10.4, 3.5, 0), (17.5, 6.9, 0))):
+            for k in range(30 if n < 3 else 12):
+                x = x0 + m.r.uniform(-2.7, 2.9); z = m.r.uniform(-D + 1, D - .6); y = top(x, z); s = m.r.uniform(.45, 1.05); c = m.r.choice([(1, .45, .38), (.95, .62, .30), (.75, .40, .70)]) if live else (.90, .86, .74)
+                with m.at(x, y + s * .3, z):
+                    if k % 3 == 0: m.ball(s * 1.05, 12, sq=(1.1, .72, 1), warp=lambda d: rock(d, .16, 5, k), col=c, mat='living' if live else 'salt', glow=.35 if live else 0)
+                    else:
+                        for q in range(5): a = q * 1.256 + k; m.tube([(0, 0, 0), (math.cos(a) * s * .5, s * .8, math.sin(a) * s * .5), (math.cos(a) * s * .75, s * 1.6, math.sin(a) * s * .75)], [.20 * s, .15 * s, .08 * s], 5, col=c, mat='living' if live else 'salt', glow=.35 if live else 0)
+    with m.part('storm.rock'):
+        for x, z, s in ((20.5, 10, 2.5), (23.5, 3, 1.9), (22, -7, 2.2)):
+            with m.at(x, top(x, z) + s * .62, z, ry=x, rz=.2): m.ball(s, 16, sq=(1.2, .82, 1), warp=lambda d: rock(d, .26, 2.4, int(x * 7)), col=(.74, .69, .58), mat='salt')
+    with m.part('sea.line'):
+        for z in np.linspace(-D, D, 9): m.beam((-36, 0, z), (-1.5, 0, z), .055, 4, col=(.35, .78, 1), glow=.9, mat='lamp')
+        for x in np.linspace(-36, -1.5, 13): m.beam((x, 0, -D), (x, 0, D), .055, 4, col=(.35, .78, 1), glow=.9, mat='lamp')
+        for k in range(26): x = -36 + k * 2.05; m.beam((x, 7.6, D + .3), (x + 1.25, 7.6, D + .3), .17, 5, col=(1, .72, .30), glow=1, mat='lamp')      # where it stood, a hundred and twenty thousand years ago
+    m.save(ao=26, reach=8)
+
 def holder():
     """Someone of the Tidelands, seen across the water: a long coat, a hood, and two arms held out, each its own group. Faces +z."""
     m = Model('holder', 21); COAT = (.20, .10, .09)
@@ -897,7 +971,7 @@ def traffic():
             with m.at(0, 0, z): m.torus(1.5, .22, 24, 6, col=(.75, .45, .18), mat='metal')
     m.save(ao=20, reach=5)
 
-ALL = [opus, umbra, yard, gate, keeper, plate, wayport, choir, chart, dawn, orchard, house, nurse, holder, traffic]
+ALL = [opus, umbra, yard, gate, keeper, plate, wayport, choir, chart, dawn, orchard, house, nurse, holder, strata, traffic]
 
 def skiff():
     """The landing craft, seen from behind for a whole descent. Nose is -z."""

@@ -51,6 +51,11 @@ class Harbourage(private val s: Scene) {
         k.line3(arc(u), arc(u2), c[n % 5], .95f * sin(w * 3.1416f)) } }
 }
 
+/** The Opus takes a portrait of home on the way out: radar down, and the echoes coming back from what lies under the ground. */
+internal fun survey(k: Ink, ship: Obj, earth: Globe, t: Float) { val on = rise(9f, 13f, t); if (on <= 0f) return; val up = (ship.pos - earth.pos).unit(); val e = (up cross V(0f, 0f, 1f)).unit(); val n = e cross up
+    for (q in 0..6) { val a = -.36f + .12f * q + .10f * sin(t * .5f); val b = .10f * sin(t * .31f + q * .9f) - .10f; val g = earth.pos + (up + e * a + n * b).unit() * (earth.r * 1.002f); val w = wrap(t * .55f + q * .143f); val p = lerp(ship.pos, g, w); val p2 = lerp(ship.pos, g, (w + .07f).coerceAtMost(1f)); k.line3(p, p2, 0x9FE8FF, on); k.line3(ship.pos, g, 0x4DE2FF, .10f * on)
+        val o = (g - earth.pos).unit(); val u = (o cross V(0f, 0f, 1f)).unit(); for (r in 0..1) { val z = wrap(t * .55f + q * .143f + r * .5f); k.ring3(g, u, o cross u, 3f + 26f * z, if (q % 3 == 0) Ink.AMBER else 0x9FE8FF, on * .8f * (1f - z), 26) } } }
+
 /** The Listener. Every voice comes down its own thread, and the ears turn to each. Nothing is ever sent back but understanding. */
 internal fun voices(k: Ink, t: Float) { val c = intArrayOf(0xFFD9A0, 0x9FD8FF, 0xFF8FA8, 0x8CFFC0, 0xCDA8FF); for (n in 0..33) { val a = n * 2.39996f; val y = .12f + .80f * wrap(n * .377f); val q = sqrt(1f - y * y); val d = V(cos(a) * q, y, sin(a) * q); val e = V(0f, .10f, -2.8f) + (d + V(0f, .3f, 0f)).unit() * .50f; val mid = d * 3.6f + V(0f, -.7f, -1.2f)
         fun at(u: Float) = if (u < .5f) lerp(d * 6.6f, mid, u * 2f) else lerp(mid, e, u * 2f - 1f)

@@ -130,6 +130,21 @@ If you move a cut in `make.py`, move the times in `story.txt` too. `make.py` and
 
 `film/trailer/trailer.py out.mp4` cuts it from the opening film's clips and `film/takes`. `film/trailer/music.py` composes its score on the instruments in `tools/score.py`. Both work to the same beat: 120 a minute, with a downbeat on every even second. The words on the title card are at the top of `trailer.py`. It needs Python with numpy, scipy, soundfile and Pillow, and ffmpeg on a Mac.
 
+## A drying world
+
+Before the Opus leaves home, the crew cut a block out of the Earth's skin and read it (`act inspect survey`, model `strata`). It comes back at the end: the ones who tend saw a real drought, and never saw who was causing it. The science is James Hansen's, except where it says otherwise.
+
+| In the ground | What it says | Source |
+|---|---|---|
+| Reefs that climbed | Late in the last warm age, about 120,000 years ago, the sea rose several metres, within a century by Hansen's reading | [Hansen et al. 2025](https://doi.org/10.1080/00139157.2025.2434494), citing Blanchon et al. 2009 |
+| Ice in a hole | West Antarctica's ice sits on rock far below the sea. It is the likely source of that rise | Hansen et al. 2025; [2016](https://acp.copernicus.org/articles/16/3761/2016/) |
+| Old rain | Gases dissolved in ice age groundwater show the land was about 6 °C colder. Hansen takes this as support for 4 to 5 °C of warming for doubled carbon dioxide | Seltzer et al. 2021, discussed in Hansen et al. 2025 and [2023](https://academic.oup.com/oocc/article/3/1/kgad008/7335889) |
+| The sea's diary | Seafloor mud records the Atlantic's great current stopping at the end of that warm age | Hansen et al. 2025, citing Irvali et al. 2016 |
+| A darker Earth | The share of sunlight sent back to space has fallen by about 0.5% of all that arrives, since 2010 | Hansen et al. 2025, from the CERES satellites |
+| Emptied ground | Water pumped from 1993 to 2010 shifted the Earth's axis by about 80 cm | [Seo et al. 2023](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023GL103509), not Hansen |
+
+Hansen's estimate of warming is higher than the central one of the Intergovernmental Panel on Climate Change (3 °C), and many colleagues dispute it, and how soon the ice and the Atlantic current could go. The storm rocks on Eleuthera are [disputed too](https://www.pnas.org/doi/full/10.1073/pnas.1712433114). The game says so. The 203 days without rain, the jingle and the crew's family wells are invented.
+
 ## Real and invented
 
 These notes also appear on the chapter cards.

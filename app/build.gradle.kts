@@ -4,7 +4,7 @@ android {
     compileSdk = 35
     defaultConfig {
         applicationId = "com.rayneo.weightofrain"
-        minSdk = 29; targetSdk = 35; versionCode = 2; versionName = "1.1"
+        minSdk = 29; targetSdk = 35; versionCode = 3; versionName = "1.2"
         ndk { abiFilters += "arm64-v8a" }
     }
     buildFeatures { buildConfig = true }

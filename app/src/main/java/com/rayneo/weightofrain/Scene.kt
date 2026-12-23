@@ -21,7 +21,7 @@ class Obj(val mesh: String, var pos: V = V(0f, 0f, 0f), var yaw: Float = 0f, var
 }
 class Actor(val who: String, var pos: V, var yaw: Float, val home: Float = yaw, val seated: Boolean = false, val scale: Float = 1f) { var tilt = 0f }
 /** kind: 0 mapped, 1 Harbor, 2 rock, 3 gas, 20 star */
-class Globe(val kind: Float, var pos: V, val r: Float, val tex: String = "", val tint: V = V(1f, 1f, 1f), val atm: V = V(0f, 0f, 0f), val cloud: Float = 0f, val night: Float = 0f, val ring: Float = 0f, val axis: V = V(.2f, 1f, .1f), val lit: Float = 1f, val spin: Float = .002f)
+class Globe(val kind: Float, var pos: V, val r: Float, val tex: String = "", val tint: V = V(1f, 1f, 1f), val atm: V = V(0f, 0f, 0f), val cloud: Float = 0f, val night: Float = 0f, val ring: Float = 0f, val axis: V = V(.2f, 1f, .1f), val lit: Float = 1f, val spin: Float = .002f, val dry: Float = 0f)
 
 class Scene(val name: String) {
     var sky = Sky.SPACE; var kind = 0f; var stars = 1f; var milky = .10f; var image = ""; var imageDir = V(0f, .2f, -1f); var imageSize = .6f; var imageOn = 0f
@@ -160,7 +160,7 @@ class Tending(private val s: Scene) {
 }
 private fun orbit(c: V, r: Float, a0: Float, a1: Float, h0: Float, h1: Float, fov: Float = 32f, r1: Float = r): (Float) -> Cam = { t -> val a = lerp(a0, a1, t); val q = lerp(r, r1, t); Cam(c + V(sin(a) * q, lerp(h0, h1, t), cos(a) * q), c, fov) }
 private fun dolly(a: V, b: V, l0: V, l1: V, f0: Float = 32f, f1: Float = f0): (Float) -> Cam = { t -> Cam(lerp(a, b, t), lerp(l0, l1, t), lerp(f0, f1, t)) }
-private val BLUE = V(.22f, .48f, 1f); private val EARTH = { p: V, r: Float -> Globe(0f, p, r, "earth", atm = BLUE, cloud = .8f, night = 1f, lit = .6f, axis = V(.35f, 1f, .1f)) }
+private val BLUE = V(.22f, .48f, 1f); private val EARTH = { p: V, r: Float -> Globe(0f, p, r, "earth", atm = BLUE, cloud = .8f, night = 1f, lit = .6f, axis = V(.35f, 1f, .1f), dry = .75f) }
 val SEATS = mapOf("VAEL" to V(-1.75f, 0f, -2.35f), "SAYER" to V(1.75f, 0f, -2.35f), "ZURI" to V(-2.65f, 0f, -.35f), "MUIR" to V(2.65f, 0f, -.35f), "DOC" to V(.95f, 0f, -3.05f))
 
 /** Every place in the story. Units are metres unless a scene says otherwise. */
@@ -205,6 +205,9 @@ object Places {
                 val safe = name == "earthsafe"; globes += EARTH(V(-130f, -560f, -520f), 560f); globes += Globe(0f, V(560f, 210f, -1500f), 42f, "moon"); objs += Obj("opus", yaw = if (safe) -2.4f else .5f, pitch = .06f).apply { plume = if (safe) 0f else .55f }
                 sun = V(.75f, .50f, -.12f); key = V(3.0f, 2.8f, 2.5f); rim = V(.20f, .42f, .95f); amb = V(.030f, .055f, .11f); milky = .13f
                 shot("earthrise") { t -> val a = 2.5f - 1.5f * ease(t); Cam(V(sin(a) * 120f, 10f + 34f * t, cos(a) * 120f), V(-10f + 10f * t, -14f + 8f * t, 0f), 38f) }
+                if (!safe) { val cut = Obj("strata", V(0f, 330f, 0f), yaw = -.1f, det = .7f).apply { on = false; glow = 1f }; objs += cut; lamp(V(30f, 372f, 80f), 95f, V(.72f, .66f, .58f)); lamp(V(-70f, 350f, 70f), 70f, V(.30f, .42f, .55f))
+                    shot("strata") { t -> cut.on = true; Cam(V(lerp(-88f, 34f, ease(t)), lerp(392f, 374f, t), lerp(196f, 158f, ease(t))), V(lerp(-6f, 2f, t), lerp(322f, 318f, t), 0f), 40f) }
+                    glimmer("earthrise") { k, t -> survey(k, objs[0], globes[0], t) }; live("strata") { t -> cut.fade = .05f + .95f * ease(t / 3f); cut.scan = 1f - ease((t - 5f) / 5f) } }
                 shot("over") { t -> val a = -.75f + .5f * t; Cam(V(sin(a) * 150f, 46f - 10f * t, cos(a) * 150f), V(-24f, -26f, -30f), 40f) }; shot("home") { t -> val a = -.3f + .5f * t; Cam(V(sin(a) * 130f, 30f, cos(a) * 130f), V(-20f, -30f + 10f * t, -30f), 40f) }
             }
             "umbra" -> {
@@ -355,5 +358,5 @@ object Places {
     }
     val ALL = listOf("town", "mine", "shaftrun", "bridge", "earth", "earthsafe", "umbra", "yard", "yardhall", "saturn", "rail", "proxima", "wayport", "listener", "orion", "harbor", "descent", "shore", "pulsar", "carina", "coldhall", "hole", "homefall", "marsrain", "twins", "house", "liner", "tidelands", "barge", "title", "cast") + listOf("jupiter", "io", "pale", "alpha", "sails", "rogue", "shore", "pod", "port", "fornax", "abell", "dwarf", "convoy", "rings", "quiet").map { "v.$it" }
     /** Where each model lives, for the museum. */
-    val HOME = linkedMapOf("town" to "town", "opus" to "earth", "mine" to "mine", "bridge" to "bridge", "umbra" to "umbra", "yard" to "yard", "yardhall" to "yardhall", "gate" to "saturn", "keeper" to "proxima", "wayport" to "wayport", "choir" to "orion", "chart" to "pulsar", "dawn" to "carina", "coldhall" to "coldhall", "orchard" to "hole", "house" to "house", "skiff" to "descent")
+    val HOME = linkedMapOf("town" to "town", "opus" to "earth", "mine" to "mine", "bridge" to "bridge", "umbra" to "umbra", "yard" to "yard", "yardhall" to "yardhall", "gate" to "saturn", "keeper" to "proxima", "wayport" to "wayport", "choir" to "orion", "chart" to "pulsar", "dawn" to "carina", "coldhall" to "coldhall", "orchard" to "hole", "house" to "house", "skiff" to "descent", "strata" to "earth")
 }

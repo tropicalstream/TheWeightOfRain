@@ -11,7 +11,7 @@
 chapter wish | BY ALL MEANS, LOOK UP | Earth, the evening news | Something dark gives itself away when it passes in front of a star. It is called an occultation, and amateurs with small telescopes really do time them.
 scene town
 music harbor
-crawl THE WISHING NIGHT: 19 sleeps to go | Is your blanket warm enough? Take our quiz | Candle prices reach a ten year high | Poll: six in ten would wish for more wishes | Survey Office: page is down for cleaning | Student worried about star. Star not available for comment | Coming up: the dog who forecasts rain
+crawl THE WISHING NIGHT: 19 sleeps to go | Day 203 without rain: another lovely evening | Is your blanket warm enough? Take our quiz | Reservoir walk reopens, longer than ever | Candle prices reach a ten year high | Poll: six in ten would wish for more wishes | Survey Office: page is down for cleaning | Student worried about star. Star not available for comment | Coming up: the dog who forecasts rain, wrong for 203 days
 # The film of this scene (film/intro). Times are in seconds, from film/intro/make.py. After "old" is the same scene played by the game, for when the film cannot be shown.
 reel opening 99.8
 at 0 tag LIVE | 19 SLEEPS TO GO
@@ -70,7 +70,9 @@ see EVERYONE, WATCHING | Nineteen days before the Wishing Night
 shot windows 34
 wait 9
 PIA{soft}: Every window's flickering together. They're all watching the same programme. They look so happy. I don't want to be the one who tells them.
-wait 7
+wait 4
+PIA{slow}: It hasn't rained since the spring. They've got a jingle for it now.
+wait 5
 choose pia silent=1 seconds=30
 opt Tell them the truth anyway. => honest+1
 PIA: I did. They went to a break. I'll ring again tomorrow. And the day after.
@@ -138,6 +140,30 @@ SAYER{soft}: Everyone you've ever heard of. Every one of them, down there, makin
 DOC: And not one of them knows.
 ZURI: Two do. There's your girl on the roof. And someone in the survey office, who saw those rocks four months ago. The record was opened. Then it was erased.
 log redact
+shot strata 14
+VAEL: Before we go, I have taken a portrait of home. Radar, gravity, and a century of other people's drilling. This is a cut through the skin of the Earth.
+SAYER{warm}: The ground remembers things. You only have to know where it keeps them.
+act inspect survey model=strata
+clue reef.step | SAYER | There's old coral in there, high above the sea. Find the reef that had to climb.
+why SAYER: Coral needs light, so it lives near the surface. If the sea comes up fast, the old reef drowns, and a new one starts uphill.
+solve SAYER: Those pale steps. A hundred and twenty thousand years ago, the sea rose by several metres. Perhaps in a single lifetime.
+clue low.ice | VAEL | That water came from somewhere. Find the ice that is standing in a hole.
+why VAEL: Ice on high ground melts from the top, slowly. Ice that sits below the sea can be melted from beneath, by warm water.
+solve VAEL: West Antarctica. Its bed lies hundreds of metres under the sea. It probably went quickly once, and it is warm there again.
+clue old.rain | DOC | There's rain down there that fell in the ice age. Find it. I want to take its temperature.
+why VAEL: Cold water holds more gas than warm. Rain that soaked in long ago still has the air of its own day dissolved in it.
+solve DOC: The deep blue layer. The gas in it says the land was six degrees colder. So a small push moves this patient a long way.
+clue dry.well | MUIR | Now find me the water that isn't there.
+why MUIR: Pump out more than the rain puts back, and the ground goes hollow. Then it sinks. So look where the land has sagged.
+solve MUIR: The empty layer, under the pumps. In seventeen years we moved so much of it that the Earth's axis shifted by near a metre.
+help SAYER: Slide to walk round it. Blue is the sea today, and amber is where it used to stand.
+help VAEL: Tilt your head to the right to lift the rock away. What we want is kept underneath.
+VAEL: One thing more. Half a percent of all the sunlight that reaches the Earth used to be sent back, and now it stays. There are fewer bright clouds, and there is less ice.
+SAYER{slow}: In 1988, a man called James Hansen sat down in front of the Senate, and told them it had begun. It was on all the front pages. And then we carried on.
+VAEL: His numbers are higher than most. His colleagues dispute how much, and how soon. They do not dispute which way.
+MUIR{soft}: Wet gets wetter, and dry gets drier. My gran had a well. It was a good well.
+DOC: So that's the patient. She's running a fever, she's short of water, and now somebody's throwing rocks at her.
+log dry
 end
 
 chapter umbra | DARK ICE | Object One, 2.1 million kilometres from home | Dark comets are real: small bodies that accelerate like comets but show no tail. Their cause is still debated.
@@ -262,6 +288,7 @@ silent => trust.league+1
 VARGA: You let a silence do the work. They did choose well.
 end
 act look hallwalk model=yardhall
+VARGA{slow}: The stones only brought it forward, Ambassador. The wells were failing before I was born. Nobody erased that. Nobody needed to.
 VAEL: Commodore. Your planned course does not lead to any star. It leads to an empty point, near Saturn.
 VARGA: Not empty. The rocks came out of it. We are going in the way they came out.
 act route hail power=9 need=radio:3,life:2,pumps:2,magnets:1 time=60
@@ -712,8 +739,12 @@ music rain
 wait 7
 SAYER{soft}: That's water, on a roof. That's just somebody's window. It's the station recording. We sent it with the relay.
 ZURI{soft}: Out of everything we ever said. They heard a dry little world, sending the sound of rain into the dark.
+SAYER{slow}: I know that recording. It hadn't rained there for seven months. Somebody had opened the window, just to hear it.
 DOC{soft}: They thought we were thirsty.
+VAEL{slow}: They were not entirely wrong. I drew the map myself. The wells are falling. They saw a garden drying at the edges, and they did not see us.
 log rain
+DOC: It is drying. But it's us that's drying it.
+TENDER{slow}: The garden dries itself? Gardens do not do this. There is something here that we have not understood.
 TENDER: You are thirsty. We have never been asked before. We chose the best of the old ice. In your ten days, the garden will be wet again.
 VAEL: It does not know. It has no concept that there is anyone in the garden. Ambassador. This is why it is you.
 choose one silent=0 seconds=45
@@ -760,6 +791,19 @@ silent => understand+1 mercy+1
 TENDER{slow}: You do not fill it. You let it be the size it is. Thank you. We will remember that this was done.
 end
 if understand>=3
+TENDER: Then the garden is still thirsty, and it is not ours to water. Who will tend it?
+choose vow silent=1 seconds=40
+opt We will. We already know how. => honest+1 ev.vow+1
+TENDER{slow}: You know how, and it is not yet done. We did not know that a thing could be both.
+VAEL{soft}: Nor did we, for a long time. It turns out to be the usual case.
+opt Will you teach us how you tend? => wonder+1 ev.vow+1
+TENDER{slow}: Slowly. For a long time. And from now on, we ask first. That part, you have taught us.
+opt I do not know. => mercy+1
+DOC{soft}: That's the first honest answer anybody's given to that in a hundred years.
+TENDER{slow}: Then it is a real question. Take it home with you. Do not put it down.
+silent => mercy+1
+TENDER{slow}: It is a large question, for so small a cup. Carry it home between you.
+end
 TENDER: The ice is already falling. We can lean on the road, and bend it. But rain must land. Where, in your garden, is no one home?
 choose where silent=0 seconds=40
 opt Mars. => mars=1
@@ -824,6 +868,7 @@ music theme
 shot over 13
 RUTH{radio}: It missed. Halite to Opus, it went over the Pacific like a second moon, and it missed. They're singing in the street, up there. I can hear it through the rock.
 PIA{radio}: Hello? It's Pia, from the roof. I counted. I've counted them twice. The stars are all still there.
+PIA{radio}: And it's clouding over! Real cloud. I think it might rain. Just on its own, I mean. Just rain.
 if mars>=1
 scene marsrain
 shot rainwalk 22
@@ -832,6 +877,7 @@ DOC{soft}: It's just rain. Listen to me. It's just rain, and I can't see a damn 
 TENDER{slow}: Is this right? We are asking. Is this right?
 ZURI{soft}: Yes. This is what it was. This is all it ever was. Somebody at a window, thinking, I wish you could hear this.
 VAEL: I find that I have no adjectives. My grandmother would be pleased.
+VAEL{slow}: It will not rain like this at home tonight. The wells are still falling. But that part was always ours to do.
 MUIR{warm}: Fifty six. Aye. That'll do. I think I'll build another.
 else
 shot home 14
@@ -849,6 +895,7 @@ shot over 13
 RUTH{radio}: Forty one falling, and forty one caught. I watched whales and clockwork and a city full of strangers put their shoulders against the sky.
 PIA{radio}: Hello? It's Pia, from the roof. Everyone's looking up. They forgot to bring their blankets.
 DOC{soft}: Nobody had to. That's what gets me. Not one of them had to.
+MUIR{slow}: So now we know what it looks like. Everybody, one shoulder each. There's a few wells at home could use that.
 TENDER{slow}: We watched. Many, and each was one. Perhaps we begin to see it. May we ask you something? It will take us a year.
 ZURI: Take your time. We'll be here.
 VAEL: That statement is now, to a high degree of confidence, correct.

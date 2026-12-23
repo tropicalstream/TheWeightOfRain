@@ -202,6 +202,16 @@ town.window | Lit window | crew | They flicker together, because everyone is wat
 town.screen | The big screen | comms | Four million lamps, eleven storeys high. You can see it from the river. From here it hides most of Orion.
 town.lamp | Street lamp | power | It keeps the pavement safe. It also hides all but the brightest two hundred stars.
 town.candle | Wishing candle | power | Beeswax and string, for the nineteenth night. The box says: one wish per household, please.
+[strata]
+home.rock | The skin of the Earth | structure | Everything you have ever stood on. If the Earth were an apple, this would be the peel.
+old.rain | Old rain | life | Rain that fell in the last ice age and soaked down into the rock. The air dissolved in it still records the cold it fell through: about six degrees colder, on land. The ground has been keeping a recording of rain for twenty thousand years.
+dry.well | Emptied ground | life | Water pumped out faster than rain can put it back. The land above has sunk. From 1993 to 2010 this moved enough weight to shift the planet's axis by about 80 cm. From far enough away, that is what shows of us.
+low.ice | Ice in a hole | structure | Much of West Antarctica's ice rests on rock hundreds of metres below the sea, so warm water can reach underneath it. James Hansen and colleagues think it probably went this way once before.
+sea.mud | The sea's diary | memory | Shells and silt, laid down a layer at a time. The dark band is from the end of the last warm age, when the great Atlantic current stopped.
+reef.step | Reefs that climbed | memory | Coral keeps close to the light. When the sea rose several metres, perhaps inside one century, each reef drowned and a new one started further uphill.
+storm.rock | Storm rocks | memory | Boulders as big as houses, on a cliff in the Bahamas. Some say giant storms threw them there. Others say ordinary storms and a higher sea would do. It is still being argued.
+sea.line | The two sea lines | sensors | Blue is the sea today. Amber is where it stood 120,000 years ago, six to nine metres higher, in a world about as warm as ours is now.
+
 [tide]
 tide.coat | Borrowed coat | life | Lined with the wool of three planets. There is a name sewn in the collar, and eleven others crossed out above it.
 

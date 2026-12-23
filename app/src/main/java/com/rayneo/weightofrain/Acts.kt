@@ -162,7 +162,7 @@ class Inspect(spec: ActSpec, s: Stage) : Act(spec, s) {
         val c = cur; obj.hiA = c?.a; obj.hiB = c?.b; obj.hi = approach(obj.hi, if (c != null) 1f else 0f, 8f, dt)
         zoom = approach(zoom, if (card != null && c != null && !room) .42f else 0f, 2.2f, dt); dist = approach(dist, far * (1f - zoom), 3f, dt)
         val blend = ease(t / 2.2f); obj.still = true // it holds as quiet as it can while you look
-        val named = if (showing) nearest(card?.key ?: target?.part) else null; lookAt = lerp(lookAt, if (named != null) lerp(c0, named, .85f) else c0, 1f - exp(-dt * 1.5f))
+        val named = if (showing) nearest(told1) else null; lookAt = lerp(lookAt, if (named != null) lerp(c0, named, .85f) else c0, 1f - exp(-dt * 1.5f))
         val goal = if (room) Cam(start.eye, start.eye - V(sin(az), 0f, cos(az)) * 10f + V(0f, (start.look - start.eye).unit().y * 10f, 0f), fov, focus = start.focus)
         else Cam(c0 + V(sin(az) * cos(el), sin(el), cos(az) * cos(el)) * dist, lookAt, fov)
         s.cam = if (blend >= 1f) goal else if (obj.mesh != "mine") mix(start, goal, blend) else { val e = came.eye; val a = atan2(e.z, e.x) * (1f - blend); val q = lerp(hypot(e.x, e.z), start.eye.x, blend); mix(came, goal, blend).copy(eye = V(cos(a) * q, lerp(e.y, start.eye.y, blend), sin(a) * q)) } // round the ship, not through it
@@ -184,11 +184,13 @@ class Inspect(spec: ActSpec, s: Stage) : Act(spec, s) {
     private fun where(p: Inst): V { val base = obj.matrix(); return M4.point(obj.limb(p.group, m.groups[p.group], s.scene.time)?.let { M4.mul(base, it) } ?: base, p.centre) }
     /** Finds the part for the player, one clue behind another, never ahead of the voice. [heard] is how many answers have begun. */
     var heard = 0; private val rest1 = Intent()
+    /** What the voice is talking about now. Eyes and markers stay on it until the next answer begins. */
+    private val told1 get() = spec.clues.getOrNull(heard - 1)?.part ?: target?.part
     override fun demonstrate(dt: Float) { if (clue < heard) super.demonstrate(dt) else { rest1.roll = 0f; val mine = s.head; s.head = lastHead; step(dt, rest1); s.head = mine }; if (clue < heard) lastHead = handHead() ?: lastHead }
     private var lastHead = s.head
     override fun draw(k: Ink) {
         val c = cur; val p = c?.let { s.codex[it.key] }; val hot = if (p?.system == "stowaway") PURPLE else CYAN
-        if (showing) nearest(card?.key ?: target?.part)?.let { point(k, it) }
+        if (showing) nearest(told1)?.let { point(k, it) }
         else if (p != null) { k.arc(320f, 240f, 13f, c = hot, a = .9f, n = 24); k.line(329f, 230f, 356f, 203f, hot, .7f); k.line(356f, 203f, 372f, 203f, hot, .7f)
             if (card == null) { k.text(378f, 209f, p.name, 20f, if (p.key in s.rec.seen) WHITE else CYAN, 0, 210f); k.text(378f, 229f, p.system.uppercase() + if (p.key in s.rec.seen) "" else "  \u00B7  new", 16f, DIM) }
         } else { k.line(312f, 240f, 328f, 240f, DIM, .8f); k.line(320f, 232f, 320f, 248f, DIM, .8f) }

@@ -677,3 +677,42 @@ DANA: [no sparkle left, very plain] Good evening. We're not going to keep it lig
 PIA: [laughing and crying] Hello? It's Pia, from the roof. [joyful, breathless] I counted. I've counted them twice. The stars are all still there.
 PIA: [stunned and happy] Hello? It's Pia, from the roof. [soft laugh] Everyone's looking up. They forgot to bring their blankets.
 PIA: [tired, steady, grieving] It's Pia, from the roof. I've still got the notebook. [gentle] I'm writing down who carried who.
+
+# ---- A drying world
+PIA: [quiet, looking at the street] It hasn't rained since the spring. [small bitter laugh] They've got a <emphasis>jingle</emphasis> for it now.
+VAEL: [composed, a private care underneath] Before we go, I have taken a portrait of home. Radar, gravity, and a century of other people's drilling. [quietly] This is a cut through the skin of the Earth.
+SAYER: [warm, inviting] The ground remembers things. [smiling] You only have to know where it keeps them.
+SAYER: [curious, leaning in] There's old coral in there, high above the sea. [soft] Find the reef that had to <emphasis>climb</emphasis>.
+SAYER: [explaining gently] Coral needs light, so it lives near the surface. If the sea comes up fast, the old reef drowns, and a new one starts uphill.
+SAYER: [quiet wonder] Those pale steps. A hundred and twenty thousand years ago, the sea rose by several metres. [sobered] Perhaps in a single lifetime.
+VAEL: [following the logic] That water came from somewhere. [precise] Find the ice that is standing in a <emphasis>hole</emphasis>.
+VAEL: [teaching, even] Ice on high ground melts from the top, slowly. Ice that sits below the sea can be melted from beneath, by warm water.
+VAEL: [grave] West Antarctica. Its bed lies hundreds of metres under the sea. It probably went quickly once, [quieter] and it is warm there again.
+DOC: [gruff, intrigued] There's rain down there that fell in the ice age. Find it. [dry] I want to take its temperature.
+VAEL: [patient] Cold water holds more gas than warm. Rain that soaked in long ago still has the air of its own day dissolved in it.
+DOC: [reading a chart, not liking it] The deep blue layer. The gas in it says the land was six degrees colder. [heavy] So a small push moves this patient a <emphasis>long</emphasis> way.
+MUIR: [low] Now find me the water that <emphasis>isn't</emphasis> there.
+MUIR: [plain, practical] Pump out more than the rain puts back, and the ground goes hollow. Then it sinks. So look where the land has sagged.
+MUIR: [awed and ashamed] The empty layer, under the pumps. In seventeen years we moved so much of it that the Earth's axis shifted by near a <emphasis>metre</emphasis>.
+SAYER: [helpful] Slide to walk round it. Blue is the sea today, and amber is where it used to stand.
+VAEL: [helpful] Tilt your head to the right to lift the rock away. What we want is kept underneath.
+VAEL: [measured, troubled] One thing more. Half a percent of all the sunlight that reaches the Earth used to be sent back, and now it <emphasis>stays</emphasis>. There are fewer bright clouds, and there is less ice.
+SAYER: [remembering, slow] In 1988, a man called James Hansen sat down in front of the Senate, and told them it had begun. It was on all the front pages. [break] [very quiet] And then we carried on.
+VAEL: [scrupulous] His numbers are higher than most. His colleagues dispute how much, and how soon. [break] [firm] They do not dispute which <emphasis>way</emphasis>.
+MUIR: [soft, far away] Wet gets wetter, and dry gets drier. [break] My gran had a well. It was a <emphasis>good</emphasis> well.
+DOC: [worried, covering it with grumbling] So that's the patient. She's running a fever, she's short of water, and now somebody's throwing <emphasis>rocks</emphasis> at her.
+VARGA: [cold, tired truth] The stones only brought it forward, Ambassador. The wells were failing before I was born. [break] Nobody erased that. [quiet] Nobody <emphasis>needed</emphasis> to.
+SAYER: [soft, slowly remembering] I know that recording. It hadn't rained there for seven months. [break] [moved] Somebody had opened the window, just to <emphasis>hear</emphasis> it.
+VAEL: [difficult admission] They were not entirely wrong. I drew the map myself. The wells are falling. [soft] They saw a garden drying at the edges, and they did not see <emphasis>us</emphasis>.
+DOC: [honest, ashamed] It is drying. But it's <emphasis>us</emphasis> that's drying it.
+TENDER: [vast, puzzled, slow] The garden dries itself? Gardens do not do this. [break] There is something here that we have not understood.
+TENDER: [vast, tender, worried] Then the garden is still thirsty, and it is not ours to water. [break] Who will tend it?
+TENDER: [slow, turning it over] You know how, and it is not yet done. [break] We did not know that a thing could be both.
+VAEL: [soft, rueful] Nor did we, for a long time. It turns out to be the usual case.
+TENDER: [slow, warm] Slowly. For a long time. [break] And from now on, we ask first. That part, you have taught <emphasis>us</emphasis>.
+DOC: [soft, startled respect] That's the first honest answer anybody's given to that in a hundred years.
+TENDER: [slow, grave, kind] Then it is a real question. Take it home with you. [break] Do not put it down.
+TENDER: [slow, very gentle] It is a large question, for so small a cup. [break] Carry it home between you.
+PIA: [breathless, delighted] And it's clouding over! Real cloud. [hardly daring] I think it might rain. Just on its own, I mean. [soft laugh] Just <emphasis>rain</emphasis>.
+VAEL: [slow, at peace with it] It will not rain like this at home tonight. The wells are still falling. [break] But that part was always <emphasis>ours</emphasis> to do.
+MUIR: [slow, wondering] So now we know what it looks like. Everybody, one shoulder each. [warm] There's a few wells at home could use that.
