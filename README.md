@@ -12,6 +12,14 @@ Between tasks there is always time to sit back and look: at least 14 seconds, wi
 
 The journey opens with a short film: the evening news, and a rooftop. The world has been told to expect forty-one shooting stars, and one student is counting the stars that go out. The film ends with a first look at the Opus. Double tap to skip it, or triple tap to pause it and open the menu.
 
+## Install
+
+Download [TheWeightOfRain.apk](https://github.com/tropicalstream/TheWeightOfRain/releases/latest/download/TheWeightOfRain.apk) (190 MB). Turn on USB debugging on the glasses, connect them to a computer with `adb`, then run:
+
+```bash
+adb install -r TheWeightOfRain.apk
+```
+
 ## Play
 
 | Do this | To do this |
