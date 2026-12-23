@@ -94,7 +94,7 @@ The finished film (2.4 GB), its takes and the raw voice recordings are too large
 
 `film/Someone in the Garden.mp4` is a 28-minute film made from the game (3440×1440, 30 fps). It gives away every ending.
 
-The ones who tend ask for a year to think of a question. The film is that year: ten chapters, each one question the journey asks, told by them.
+It is told in ten chapters, each one a question the journey asks.
 
 Every picture is the game running on the glasses, played by the automated player from a shot list. Titles, narration captions and the edit were added afterwards.
 
@@ -136,7 +136,7 @@ The first trailer, `film/trailer/The Weight of Rain - trailer.mp4`, is 98 second
 
 ## A drying world
 
-Before the Opus leaves home, the crew cut a block out of the Earth's skin and read it (`act inspect survey`, model `strata`). It comes back at the end: the ones who tend saw a real drought, and never saw who was causing it. The science is James Hansen's, except where it says otherwise.
+Before the Opus leaves home, the crew cut a block out of the Earth's skin and read it (`act inspect survey`, model `strata`). The science is James Hansen's, except where it says otherwise.
 
 | In the ground | What it says | Source |
 |---|---|---|
